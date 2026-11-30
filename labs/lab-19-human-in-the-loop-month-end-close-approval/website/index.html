@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quillmere Close Portal - month-end close and CFO sign-off (Lab 19)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="bar">
+  <div class="logo"><div class="mark">Q</div><div>Quillmere Financial Planners<small>Finance &middot; Close Portal</small></div></div>
+  <nav class="top"><span>Ledger</span><span class="on">Month-end close</span><span>Board pack</span><span>Audit trail</span></nav>
+</div></header>
+<section class="hero"><div class="in">
+  <h1>Six close tasks, one ledger total, one CFO who signs.</h1>
+  <p>Start the June 2026 close: your workflow reads the task list from Excel and creates the tasks in Planner.
+     When the tasks are done, submit the close pack: your second workflow checks that every task is complete and that
+     net profit ties to the ledger, then stops at the CFO. Nothing reaches the board until a person says yes.</p>
+</div></section>
+<main>
+  <details class="config" id="config">
+    <summary>Lab configuration (trainer and learner setup)</summary>
+    <label for="urlStart">HTTP POST URL of <code>Lab 19 - Start Month-End Close</code></label>
+    <input type="url" id="urlStart" placeholder="https://...environment.api.powerplatform.com/.../triggers/manual/paths/invoke?...&amp;sig=...">
+    <label for="urlSign">HTTP POST URL of <code>Lab 19 - CFO Sign-Off</code></label>
+    <input type="url" id="urlSign" placeholder="https://...environment.api.powerplatform.com/.../triggers/manual/paths/invoke?...&amp;sig=...">
+    <label for="me">Your training account (tasks are assigned to it; rework emails come back to it)</label>
+    <input type="text" id="me" placeholder="trainingN@tertiaryinfotech.onmicrosoft.com">
+    <div class="row" style="margin-top:8px">
+      <button class="ghost" id="save" type="button">Save settings</button>
+      <button class="copy" id="copyStart" type="button">Copy sample payload: Start</button>
+      <button class="copy" id="copySign" type="button">Copy sample payload: Sign-off</button>
+    </div>
+    <div class="status" id="status"></div>
+    <label for="demo">Trainer demo data</label>
+    <select id="demo"><option value="">Choose a test case...</option></select>
+    <p class="hint" id="expect"></p>
+    <p class="live">Live page: https://tertiarycourses.github.io/TGS-2026065050-Microsoft-Copilot-for-Finance/labs/lab-19-human-in-the-loop-month-end-close-approval/website/</p>
+  </details>
+
+  <div class="grid2">
+    <div class="card">
+      <h2>1 &middot; Start the close</h2>
+      <p class="sub">The task list lives in Excel (table <code>CloseSettings</code>), so Finance edits it without touching the workflow.</p>
+      <ul class="tasks" id="tasks"></ul>
+      <label for="period">Close period</label>
+      <select id="period"><option>June 2026</option></select>
+      <div style="margin-top:12px"><button class="primary" id="start" type="button">Start the close</button></div>
+      <div id="startOut" class="result muted" style="margin-top:12px">Not started.</div>
+    </div>
+    <div class="card">
+      <h2>2 &middot; Submit for CFO sign-off</h2>
+      <p class="sub">The workflow blocks the pack if any task is open or net profit does not tie to the ledger.</p>
+      <div class="row">
+        <div><label for="np">Net profit in this pack (SGD)</label><input type="number" id="np" step="0.01"></div>
+        <div><label for="ledger">Ledger net profit (SGD)</label><input type="number" id="ledger" step="0.01" readonly></div>
+      </div>
+      <p class="hint" id="tie"></p>
+      <label for="commentary">Preparer's commentary for the board pack</label>
+      <textarea id="commentary" style="min-height:120px"></textarea>
+      <div style="margin-top:12px"><button class="primary" id="submit" type="button">Submit for CFO sign-off</button></div>
+      <div id="signOut" class="result muted" style="margin-top:12px">Nothing submitted yet.</div>
+    </div>
+  </div>
+  <div class="card">
+    <h2>H1 FY2026 at a glance</h2>
+    <p class="sub">From the general ledger; Variance = Actual - Budget, negative is adverse.</p>
+    <table class="data" id="pnl"><thead><tr><th>Line</th><th class="num">Actual</th><th class="num">Budget</th><th class="num">Variance</th></tr></thead><tbody></tbody></table>
+  </div>
+</main>
+<footer class="lab"><strong>Training lab</strong> &mdash; Quillmere Financial Planners is fictitious. No real account, payment or advice.</footer>
+<script src="close-data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

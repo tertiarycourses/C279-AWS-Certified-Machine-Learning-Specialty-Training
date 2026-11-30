@@ -1,0 +1,10 @@
+{
+  "kind": "cost",
+  "item": "Lab 13 - payment requests (workflow + Human review)",
+  "monthlyVolume": 240,
+  "creditsPerUnit": 1.3,
+  "monthlyCredits": 312.0,
+  "monthlySGD": 4.06,
+  "notes": "Planning default",
+  "entry": ""
+}

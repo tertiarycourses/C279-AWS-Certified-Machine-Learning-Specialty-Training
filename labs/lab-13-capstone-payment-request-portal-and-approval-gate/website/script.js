@@ -3,6 +3,8 @@
    POSTs the request as JSON to the Copilot Studio workflow "Lab 13 - Payment Approval Gate"
    (trigger: When a HTTP request is received). The workflow answers at once with a RECEIPT, then parks at a
    Human review node until a person approves in Teams. The page never waits for that decision.
+   v9.0: the page makes the request reference (PAY-yyyyMMddHHmmss) and the submission time, so the workflow needs no
+   formula for them; "Copy sample payload" copies the JSON the trigger's schema is generated from.
 */
 const STORAGE_KEY = "quillmere.lab13.webhookUrl";
 const LEVELS = { FINANCE_OFFICER: "Finance officer", FINANCE_MANAGER: "Finance Manager (Priya Nair)", CFO: "CFO (Daniel Rahman)" };
@@ -35,6 +37,25 @@ function renderStatus() {
   webhookStatus.className = "config-status " + (ok ? "is-ok" : "is-warn");
 }
 
+const pad = (n) => String(n).padStart(2, "0");
+function payReference(d = new Date()) {
+  return "PAY-" + d.getUTCFullYear() + pad(d.getUTCMonth() + 1) + pad(d.getUTCDate()) +
+         pad(d.getUTCHours()) + pad(d.getUTCMinutes()) + pad(d.getUTCSeconds());
+}
+function buildPayload() {
+  const payload = Object.fromEntries(new FormData(form).entries());
+  payload.amountSGD = Number(payload.amountSGD || 0);    // schema: number
+  // payeeChanged stays the TEXT "Yes" / "No": the workflow's condition compares it with a typed Yes.
+  const now = new Date();
+  return Object.assign({ requestId: payReference(now), submittedAt: now.toISOString() }, payload);
+}
+document.getElementById("copySampleBtn").addEventListener("click", async () => {
+  const text = JSON.stringify(window.SAMPLE_PAYLOAD || buildPayload(), null, 2);
+  const status = document.getElementById("copyStatus");
+  try { await navigator.clipboard.writeText(text); status.textContent = "Copied. Paste it into 'Use sample payload to generate schema'."; }
+  catch (e) { window.prompt("Copy this sample payload:", text); }
+});
+
 Object.entries(window.DEMO_CASES || {}).forEach(([key, c]) => {
   const o = document.createElement("option");
   o.value = key; o.textContent = c.label; demoSelect.appendChild(o);
@@ -60,9 +81,7 @@ form.addEventListener("submit", async (e) => {
   if (!validate()) return;
   const url = webhookInput.value.trim();
   if (!url) { webhookInput.classList.add("invalid"); errorBox.textContent = "Paste your HTTP POST URL in the Lab configuration panel first."; errorBox.hidden = false; return; }
-  const payload = Object.fromEntries(new FormData(form).entries());
-  payload.amountSGD = Number(payload.amountSGD);          // schema: number
-  payload.payeeChanged = payload.payeeChanged === "Yes";  // schema: boolean (strings fail with TriggerInputSchemaMismatch)
+  const payload = buildPayload();
   setLoading(true);
   try {
     const r = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload) });
@@ -83,7 +102,8 @@ function show(d, raw) {
   document.getElementById("resultMessage").textContent = d?.message || "Request received. Open the workflow's Activity tab to follow it.";
   document.getElementById("resultRef").textContent = d?.requestId || "—";
   document.getElementById("resultApprover").textContent = LEVELS[d?.approverLevel] || d?.approverLevel || "—";
-  const cb = d?.callbackRequired;
+  const cbRaw = d?.callbackRequired;
+  const cb = typeof cbRaw === "string" ? ["yes", "true"].includes(cbRaw.toLowerCase()) : cbRaw;
   document.getElementById("resultCallback").textContent = cb === true ? "Yes — to the client's number on file, before release" : cb === false ? "No" : "—";
   document.getElementById("resultRaw").textContent = raw;
   form.hidden = true; result.hidden = false;

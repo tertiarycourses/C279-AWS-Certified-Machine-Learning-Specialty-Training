@@ -81,7 +81,7 @@
         <div><label for="kStructural">Structural? (Yes/No)</label><select id="kStructural"><option>Yes</option><option>No</option></select></div>
         <div><label for="kEvidence">Evidence</label><input type="text" id="kEvidence" placeholder="RT-01; C-10"></div>
       </div>
-      <div class="actions"><button class="btn" type="submit">Submit risk for second-line review</button></div>
+      <div class="actions"><button class="btn" type="submit">Submit risk to the register</button></div>
     </form>
 
     <div class="result" id="result"></div>
@@ -93,6 +93,11 @@
       <label for="webhookUrl">HTTP POST URL of <code>Lab 17 - Log Risk</code> (from the published trigger)</label>
       <input type="url" id="webhookUrl" placeholder="https://...environment.api.powerplatform.com/.../triggers/manual/paths/invoke?...&sig=...">
       <div id="webhookStatus" class="config-status"></div>
+      <div class="demo-row">
+        <button class="btn secondary" type="button" id="copySample">Copy sample payload</button>
+        <span class="hint" id="copyNote">For the trigger's <b>Use sample payload to generate schema</b>.</span>
+      </div>
+      <pre id="sampleBox" class="sample-box" hidden></pre>
     </div>
   </details>
 </main>
@@ -101,6 +106,8 @@
   <div class="inner">Quillmere Financial Planners Pte Ltd is a fictitious company created for a Tertiary Infotech Academy training course. Record synthetic test results only.</div>
 </footer>
 <script src="portal-data.js"></script>
+<script src="sample-payload.js"></script>
 <script src="script.js"></script>
+<script src="lab-tools.js"></script>
 </body>
 </html>

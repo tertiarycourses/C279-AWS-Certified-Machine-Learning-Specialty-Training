@@ -2,65 +2,65 @@
 // Items must match the Item column of your workbook's CostModel and Recommendation tables exactly,
 // because the Lab 21 workflow finds each row with Excel 'Update a row' (Key Column = Item).
 window.COST_ITEMS = [
- "Lab 12 - client onboarding decisions (Agent node runs)",
- "Lab 13 - payment requests (Agent node + Human review)",
+ "Lab 12 - client onboarding applications (workflow actions only)",
+ "Lab 13 - payment requests (workflow + Human review)",
  "Lab 14 - advice chatbot messages (Agent node with knowledge)",
- "Lab 15 - client messages triaged (Classify + Agent node)",
+ "Lab 15 - client messages triaged (Classify node)",
  "Lab 16 - fraud intake agent conversations (agent + tool)",
- "Lab 18 - client review packs (multi-agent)",
- "Lab 19 - month-end commentary drafts (Agent node)",
+ "Lab 18 - AI finance team variance reviews (connected agents)",
+ "Lab 19 - month-end close workflows and CFO Human review",
  "Lab 20 - robo-adviser questions (Agent node + Pinecone)",
  "Workflow actions (all workflows)",
  "Total"
 ];
 window.COST_DEFAULTS = {
- "Lab 12 - client onboarding decisions (Agent node runs)": {
+ "Lab 12 - client onboarding applications (workflow actions only)": {
   "volume": 300,
-  "cpu": 2.91,
+  "cpu": 1.17,
   "unit": "application",
-  "basis": "Assumption: 300 new-client applications a month. 7 flow steps x 0.13 + 1 Agent node x 2"
+  "basis": "Assumption: 300 new-client applications a month. 9 flow steps x 0.13; conditions decide, no model call"
  },
- "Lab 13 - payment requests (Agent node + Human review)": {
+ "Lab 13 - payment requests (workflow + Human review)": {
   "volume": 240,
-  "cpu": 3.3,
+  "cpu": 1.3,
   "unit": "payment request",
-  "basis": "Data: 240 payment requests in June 2026 (quillmere-client-payments.csv). 10 steps x 0.13 + Agent node 2"
+  "basis": "Data: 240 payment requests in June 2026. 10 flow steps x 0.13 (Human review included); no model call"
  },
  "Lab 14 - advice chatbot messages (Agent node with knowledge)": {
   "volume": 4000,
-  "cpu": 2.65,
+  "cpu": 2.78,
   "unit": "chat turn",
-  "basis": "Assumption: 4,000 chat turns a month. 5 steps x 0.13 + Agent node 2 (adviser referrals add a few steps)"
+  "basis": "Assumption: 4,000 chat turns a month. 6 flow steps x 0.13 + 1 Agent node x 2"
  },
- "Lab 15 - client messages triaged (Classify + Agent node)": {
+ "Lab 15 - client messages triaged (Classify node)": {
   "volume": 1500,
   "cpu": 2.78,
   "unit": "client message",
-  "basis": "Assumption: 1,500 portal messages a month. 6 steps x 0.13 + Classify node 2"
+  "basis": "Assumption: 1,500 portal messages a month. 6 flow steps x 0.13 + 1 Classify node x 2"
  },
  "Lab 16 - fraud intake agent conversations (agent + tool)": {
   "volume": 40,
   "cpu": 11.52,
   "unit": "conversation",
-  "basis": "Assumption: 40 reports a month. 3 generative answers x 2 + 1 tool call x 5 + 4 flow steps x 0.13. No charge for staff licensed with Microsoft 365 Copilot in Teams"
+  "basis": "Assumption: 40 reports a month. 3 generative answers x 2 + 1 tool call x 5 + 4 flow steps x 0.13; budgeted at the full rate even where a staff licence may cover it"
  },
- "Lab 18 - client review packs (multi-agent)": {
-  "volume": 1267,
-  "cpu": 23,
-  "unit": "review pack",
-  "basis": "15,200 clients / 12 months. 3 connected-agent hops x 5 + 4 generative answers x 2"
+ "Lab 18 - AI finance team variance reviews (connected agents)": {
+  "volume": 20,
+  "cpu": 22,
+  "unit": "variance review",
+  "basis": "Assumption: 20 review runs a month (close plus reruns by team). 2 connected-agent hops x 5 + 6 generative answers x 2"
  },
- "Lab 19 - month-end commentary drafts (Agent node)": {
+ "Lab 19 - month-end close workflows and CFO Human review": {
   "volume": 2,
-  "cpu": 3.04,
-  "unit": "close run",
-  "basis": "One close a month plus one rework. 8 steps x 0.13 + Agent node 2"
+  "cpu": 3.9,
+  "unit": "close",
+  "basis": "One close a month plus one rework. About 30 flow steps per close (6 tasks created and logged, the sign-off checks and Human review) x 0.13; no model call"
  },
  "Lab 20 - robo-adviser questions (Agent node + Pinecone)": {
   "volume": 6000,
   "cpu": 2.65,
   "unit": "chat turn",
-  "basis": "Assumption: 6,000 Quill chat turns a month. 5 steps x 0.13 + Agent node 2"
+  "basis": "Assumption: 6,000 Quill chat turns a month. 5 flow steps x 0.13 + 1 Agent node x 2"
  },
  "Workflow actions (all workflows)": {
   "volume": 0,
@@ -70,7 +70,7 @@ window.COST_DEFAULTS = {
  },
  "Total": {
   "volume": 1,
-  "cpu": 61942.88,
+  "cpu": 32761.6,
   "unit": "month",
   "basis": "Volume 1 x the sum of the Monthly credits column above (planning total shown); with measured rows, add up your own column and type that sum."
  }

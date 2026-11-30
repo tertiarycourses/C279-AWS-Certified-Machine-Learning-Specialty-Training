@@ -1,5 +1,22 @@
 # Courseware Changelog
 
+## v9.0 (deck) / v8.0 (LP, LG) / v3.3 (FG, AP) — 30 November 2026
+
+- Split by topic: Topics 1–2 (Labs 1–8) are prompt labs in Copilot Chat, Word, Outlook and Excel. Topics 3–5
+  (Labs 9–21, from Day 2 afternoon) are Copilot Studio only, built visually, with **no prompts**: no COPY-PROMPTS
+  files or prompt slides. Decisions are condition, switch and Classify nodes; an agent gets only a short role plus
+  approved knowledge.
+- Every Copilot Studio lab ships `workflow.png`, a designer-style diagram of the workflow it builds, shown in its
+  README, PDF, Learner Guide and slides.
+- New Labs 9–11: a first grounded client-service agent, a client form logged in Excel through a webhook, and fraud
+  screening of synthetic payment requests. Lab 12 now decides account applications with condition nodes. Lab 18
+  builds an AI finance team (analyst, investigator, manager). Lab 19 is the human-in-the-loop month-end close with
+  Planner and the CFO's Human review. Lab 21 publishes to Teams only.
+- The lab websites (online forms and chatbots) are served on GitHub Pages; most logs are Excel tables in the
+  learner's own OneDrive, so trainer setup is smaller.
+- Trainer deck 249 slides; LP, LG, FG and AP updated. Assessment papers v7.0 unchanged: Labs 13, 17 and 21 still
+  produce the Case Study evidence.
+
 ## v8.0 (deck) / v7.0 (LP, LG) / v3.2 (FG, AP) — 30 November 2026
 
 - Course restructured by day. Days 1–2 (Labs 1–11) cover Copilot in Excel and Microsoft 365:

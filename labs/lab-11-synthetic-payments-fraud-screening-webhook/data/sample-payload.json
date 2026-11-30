@@ -1,0 +1,12 @@
+{
+  "requestId": "PR-26000",
+  "requestDate": "2026-06-14",
+  "clientId": "QFP-C13098",
+  "clientName": "Client Lee A.",
+  "type": "Switch",
+  "amountSGD": 13030.08,
+  "payeeAccountChanged": "No",
+  "channel": "Email",
+  "sameDayTotalSGD": 13030.08,
+  "submittedAt": "2026-12-01T15:05:00.000Z"
+}

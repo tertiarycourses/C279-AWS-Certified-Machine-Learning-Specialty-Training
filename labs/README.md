@@ -2,7 +2,7 @@
 
 Course: TGS-2026065050 · 21 labs · one company: **Quillmere Financial Planners** (fictitious)
 
-Every lab builds on the one before. The report you verify in Lab 2 becomes the board deck in Lab 9; the P&L you clean in Lab 5 feeds the dashboard in Lab 8. From Lab 12 (Day 3) you work only in Copilot Studio: Quillmere websites post to your webhook workflows (client onboarding in Lab 12, the payment portal and its approval gate in Lab 13, the advice chatbot you red-team in Lab 17), and the security workbook your Lab 17 workflow fills carries your recommendation in Lab 21.
+Labs 1-8 are prompt labs: you prompt Copilot Chat, Word, Outlook and Excel, and the P&L you clean in Lab 5 feeds the dashboard in Lab 8. From Lab 9 (Day 2 afternoon) you build in Copilot Studio with no prompts: each lab has a workflow diagram (`workflow.png`) you rebuild node by node, and its online form or chatbot (live on GitHub Pages) posts to your webhook. Your workflows log to Excel, ask a person for approval (Labs 13 and 19), and fill the security workbook that carries your recommendation in Lab 21.
 
 ## Before you start
 
@@ -40,37 +40,37 @@ Every lab builds on the one before. The report you verify in Lab 2 becomes the b
 
 ## Topic 3: Practical Applications and Case Studies
 
-*Copilot in PowerPoint with a presentation skill and template, synthetic data and fraud review in Excel, then Copilot Studio webhook workflows: a client onboarding website decided by an Agent node, and a payment request portal with a human approval gate* · LO3 · A3
+*Copilot Studio, no prompts: a grounded client-service agent, then webhook workflows behind online forms (client requests logged in Excel, fraud screening, an account application, a payment portal with human approval)* · LO3 · A3
 
 | Lab | Title | Day | Minutes | Platform |
 |---|---|---|---|---|
-| 9 | [Build the H1 Board Deck in PowerPoint](lab-09-build-the-board-deck-in-powerpoint/README.md) | 2 | 50 | Copilot in PowerPoint |
-| 10 | [Create a Presentation Skill and an Interactive Deck from the Quillmere Template](lab-10-presentation-skill-and-interactive-deck/README.md) | 2 | 60 | Copilot in PowerPoint + custom skill |
-| 11 | [Generate Synthetic Data and Review Payment Requests for Fraud](lab-11-synthetic-data-and-payment-fraud-review/README.md) | 2 | 65 | Copilot in Excel |
-| 12 | [Webhook Client Onboarding: a Website Posts, an Agent Decides](lab-12-webhook-client-onboarding-agent/README.md) | 3 | 45 | Copilot Studio workflow + HTTP trigger + Agent node + SharePoint + website |
-| 13 ★ | [Capstone: Payment Request Portal with a Human Approval Gate and UAT](lab-13-capstone-payment-request-portal-and-approval-gate/README.md) — CS Task 3 evidence | 3 | 55 | Copilot Studio workflow + HTTP trigger + Agent node + Human review + website |
+| 9 | [Your First Copilot Studio Agent: Client Service Grounded on Quillmere's Approved Documents](lab-09-client-service-agent-grounded-on-approved-documents/README.md) | 2 | 50 | Copilot Studio agent + knowledge |
+| 10 | [Client Form Submission: a Website Posts to a Webhook, the Workflow Logs It in Excel](lab-10-client-form-submission-logged-to-excel/README.md) | 2 | 60 | Copilot Studio workflow + HTTP trigger + Excel Online + Response + website |
+| 11 | [Fraud Screening: a Payments Console Posts Synthetic Requests, Conditions Flag Them, Excel Logs Them](lab-11-synthetic-payments-fraud-screening-webhook/README.md) | 2 | 65 | Copilot Studio workflow + HTTP trigger + conditions + Excel Online + Teams + website |
+| 12 | [Webhook Client Onboarding: the Website Posts, Condition Nodes Decide](lab-12-webhook-client-onboarding-workflow/README.md) | 3 | 45 | Copilot Studio workflow + HTTP trigger + conditions + SharePoint + website |
+| 13 ★ | [Capstone: Payment Request Portal with a Human Approval Gate and UAT](lab-13-capstone-payment-request-portal-and-approval-gate/README.md) — CS Task 3 evidence | 3 | 55 | Copilot Studio workflow + HTTP trigger + conditions + Human review + website |
 
 ## Topic 4: Ethical, Legal, and Regulatory Considerations
 
-*Copilot Studio only: a webhook financial-advice chatbot with FAA guardrails and adviser approval, webhook message triage for deepfake requests, an agent with one controlled tool, and agent and webhook security* · LO4 · K3 · A4
+*Copilot Studio, no prompts: an advice chatbot with adviser approval, deepfake triage with Classify, an agent with one controlled tool, webhook security and a risk register* · LO4 · K3 · A4
 
 | Lab | Title | Day | Minutes | Platform |
 |---|---|---|---|---|
-| 14 | [Webhook Financial Advice Chatbot with FAA Guardrails and Adviser Approval](lab-14-webhook-financial-advice-chatbot-with-adviser-approval/README.md) | 3 | 45 | Copilot Studio workflow + HTTP trigger + Agent node with knowledge + Human review + website chat |
+| 14 | [Webhook Financial Advice Chatbot with FAA Guardrails and Adviser Approval](lab-14-webhook-financial-advice-chatbot-with-adviser-approval/README.md) | 3 | 45 | Copilot Studio workflow + HTTP trigger + switch + Agent node with knowledge + Human review + website |
 | 15 | [Webhook Message Triage: Catch Deepfake Payment Requests and Route to a Human](lab-15-webhook-message-triage-deepfakes-and-human-review/README.md) | 3 | 50 | Copilot Studio workflow + HTTP trigger + Classify + Human review + website |
 | 16 | [Give the Agent a Controlled Tool: Log a Suspected Fraud Case](lab-16-give-the-agent-a-controlled-tool/README.md) | 3 | 45 | Copilot Studio agent + workflow as a tool |
 | 17 ★ | [Capstone: Secure the Agents and Webhooks for PDPA and Build the Risk Register](lab-17-capstone-secure-the-agent-and-risk-register/README.md) — CS Task 4 evidence | 3 | 90 | Copilot Studio security settings + red-team + webhook risk-register workflow |
 
 ## Topic 5: Future Trends and Innovations in Generative AI for Finance
 
-*Copilot Studio only: multi-agent orchestration, a webhook month-end close flow that calls an agent, a RAG robo-adviser on a Pinecone vector store, publishing channels and Copilot Credits cost control* · LO5 · K4 · A5
+*Copilot Studio, no prompts: an AI finance team of connected agents, a human-in-the-loop month-end close, a RAG robo-adviser, publishing to Teams and Copilot Credits* · LO5 · K4 · A5
 
 | Lab | Title | Day | Minutes | Platform |
 |---|---|---|---|---|
-| 18 | [Orchestrate a Multi-Agent Client Review Pack](lab-18-multi-agent-client-review-pack/README.md) | 4 | 60 | Copilot Studio connected agents |
-| 19 | [Webhook Month-End Close: the Close Portal Calls an Agent, the CFO Approves](lab-19-webhook-month-end-commentary-and-approval/README.md) | 4 | 55 | Copilot Studio workflow + HTTP trigger + Agent node + Human review + Teams + website |
+| 18 | [Build an AI Finance Team: Analyst, Investigator and Manager Agents Review the H1 Variance](lab-18-ai-finance-team-variance-review/README.md) | 4 | 60 | Copilot Studio connected agents |
+| 19 | [Human in the Loop: the CFO Approves the Month-End Close in Teams](lab-19-human-in-the-loop-month-end-close-approval/README.md) | 4 | 55 | Copilot Studio workflow + HTTP trigger + Agent node + Human review + Teams + website |
 | 20 | [Robo-Adviser RAG Chatbot over a Webhook with a Pinecone Vector Store](lab-20-robo-adviser-rag-chatbot-with-pinecone/README.md) | 4 | 45 | Copilot Studio workflow + HTTP trigger + HTTP to Pinecone + Agent node + website |
-| 21 ★ | [Capstone: Publish to Teams and Microsoft 365 Copilot, Meter Copilot Credits and Recommend Adoption](lab-21-capstone-publish-meter-and-adoption-recommendation/README.md) — CS Task 5 evidence | 4 | 90 | Copilot Studio channels + analytics + webhook recommendation workflow |
+| 21 ★ | [Capstone: Publish the Agent to Teams, Meter Copilot Credits and Recommend Adoption](lab-21-capstone-publish-meter-and-adoption-recommendation/README.md) — CS Task 5 evidence | 4 | 90 | Copilot Studio channels + analytics + webhook recommendation workflow |
 
 ## Case Study evidence map
 
@@ -80,4 +80,4 @@ Every lab builds on the one before. The report you verify in Lab 2 becomes the b
 | Task 2 | A2 | Lab 5 (clean the P&L), then Lab 8: Capstone: Interactive Finance Dashboard with a Custom Excel Skill |
 | Task 3 | A3 | Lab 13: Capstone: Payment Request Portal with a Human Approval Gate and UAT |
 | Task 4 | A4 | Lab 17: Capstone: Secure the Agents and Webhooks for PDPA and Build the Risk Register |
-| Task 5 | A5 | Lab 21: Capstone: Publish to Teams and Microsoft 365 Copilot, Meter Copilot Credits and Recommend Adoption |
+| Task 5 | A5 | Lab 21: Capstone: Publish the Agent to Teams, Meter Copilot Credits and Recommend Adoption |

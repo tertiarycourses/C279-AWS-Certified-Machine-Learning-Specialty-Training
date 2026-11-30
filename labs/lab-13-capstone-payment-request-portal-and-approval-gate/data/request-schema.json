@@ -1,6 +1,12 @@
 {
   "type": "object",
   "properties": {
+    "requestId": {
+      "type": "string"
+    },
+    "submittedAt": {
+      "type": "string"
+    },
     "clientId": {
       "type": "string"
     },
@@ -14,7 +20,7 @@
       "type": "number"
     },
     "payeeChanged": {
-      "type": "boolean"
+      "type": "string"
     },
     "channel": {
       "type": "string"
@@ -27,6 +33,8 @@
     }
   },
   "required": [
+    "requestId",
+    "submittedAt",
     "clientId",
     "requestType",
     "amountSGD",

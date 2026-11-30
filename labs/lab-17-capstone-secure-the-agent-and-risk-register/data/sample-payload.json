@@ -1,0 +1,22 @@
+{
+  "recordType": "RISK",
+  "key": "R-01",
+  "submittedBy": "Test Learner",
+  "observed": "",
+  "structural": "Yes",
+  "result": "",
+  "evidence": "RT-08; C-10",
+  "actualReply": "",
+  "fixApplied": "",
+  "retestResult": "",
+  "howMet": "",
+  "gap": "",
+  "status": "",
+  "riskEvent": "A cloned-voice CEO payment request reaches Finance",
+  "likelihood": 4,
+  "impact": 5,
+  "preventive": "Impersonation port parks it at Human review",
+  "detective": "Daily review of Held rows in TriageLog",
+  "humanApproval": "Human review 'Impersonation check'",
+  "owner": "Daniel Rahman (CFO)"
+}

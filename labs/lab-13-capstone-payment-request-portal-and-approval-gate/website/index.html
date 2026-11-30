@@ -94,6 +94,10 @@
           <h3>HTTP POST URL of your workflow</h3>
           <input id="webhookUrl" placeholder="https://…/triggers/manual/paths/invoke?…&amp;sig=…" autocomplete="off">
           <div id="webhookStatus" class="config-status"></div>
+          <div class="actions" style="margin-top:10px;display:flex;gap:10px;align-items:center">
+            <button class="btn ghost" id="copySampleBtn" type="button" style="white-space:nowrap;flex:none">Copy sample payload</button>
+            <span class="small" id="copyStatus">Builds the trigger's schema.</span>
+          </div>
           <div class="demo" style="margin-top:14px">
             <label for="demoCase">Trainer demo data (UAT cases)</label>
             <select id="demoCase"><option value="">— choose a UAT case —</option></select>

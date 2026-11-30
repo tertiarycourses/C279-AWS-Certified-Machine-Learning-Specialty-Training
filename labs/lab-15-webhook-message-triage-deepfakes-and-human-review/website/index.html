@@ -64,7 +64,7 @@
     </div>
   </div>
 
-  <details class="lab-config">
+  <details class="lab-config" id="labConfig">
     <summary>Lab configuration <span class="lab-badge">Lab 15 · trainer and learner only</span></summary>
     <div class="body">
       <label for="webhookUrl">HTTP POST URL of <code>Lab 15 - Message Triage</code> (from the published trigger)</label>
@@ -75,6 +75,11 @@
         <select id="demoCase"><option value="">Choose a test message...</option></select>
         <button class="btn secondary" type="button" id="loadDemo">Load into form</button>
       </div>
+      <div class="demo-row">
+        <button class="btn secondary" type="button" id="copySample">Copy sample payload</button>
+        <span class="hint" id="copyNote">For the trigger's <b>Use sample payload to generate schema</b>.</span>
+      </div>
+      <pre id="sampleBox" class="sample-box" hidden></pre>
       <p class="hint">Loading a message fills the form; you still press Send. Put your own name in front of the subject if several learners share one log.</p>
     </div>
   </details>
@@ -83,6 +88,8 @@
 <footer class="site-footer">
   <div class="inner">Quillmere Financial Planners Pte Ltd is a fictitious company created for a Tertiary Infotech Academy training course. All names, client IDs, amounts and bank details are synthetic; the bank details are deliberately invalid.</div>
 </footer>
+<script src="sample-payload.js"></script>
 <script src="script.js"></script>
+<script src="lab-tools.js"></script>
 </body>
 </html>

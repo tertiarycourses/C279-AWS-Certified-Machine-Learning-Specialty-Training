@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book a review with your adviser | Quillmere Financial Planners (training site)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="#">
+        <span class="brand-mark">Q</span>
+        <span class="brand-name">Quillmere Financial Planners<span class="brand-sub">Independent financial planning · Singapore</span></span>
+      </a>
+      <nav class="nav">
+        <a href="#">Plan with us</a><a href="#">Quill app</a><a class="active" href="#">Book a review</a><a href="#">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Book a review with your adviser</h1>
+        <p>Tell us what you would like to talk about and when suits you. We log your request straight away, show you a
+          reference number, and confirm by email. Your adviser calls you within one business day.</p>
+      </div>
+      <div class="hero-facts">
+        <div class="fact"><b>54</b><span>licensed financial advisers</span></div>
+        <div class="fact"><b>1 day</b><span>to hear from your adviser</span></div>
+        <div class="fact"><b>9am-6pm</b><span>Client Service, Monday to Friday</span></div>
+        <div class="fact"><b>0</b><span>passwords or OTPs we will ever ask for</span></div>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <div class="wrap">
+      <div>
+        <form id="requestForm" class="card" novalidate>
+          <h2>Your request</h2>
+          <p class="lead">Fields marked * are required. Please do not type account numbers, NRIC numbers or passwords here.</p>
+          <fieldset>
+            <legend>About you</legend>
+            <div class="grid">
+              <div><label for="clientName">Full name *</label><input id="clientName" name="clientName" required autocomplete="name"></div>
+              <div><label for="clientId">Client ID <span class="hint">(if you are already a client)</span></label><input id="clientId" name="clientId" placeholder="QFP-C10000"></div>
+              <div><label for="email">Email *</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+              <div><label for="mobile">Mobile *</label><input id="mobile" name="mobile" required placeholder="+65 9000 0000"></div>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Your review</legend>
+            <div class="grid">
+              <div><label for="requestType">What is it about? *</label>
+                <select id="requestType" name="requestType" required>
+                  <option value="">Choose…</option><option>Annual review</option><option>Update my details</option>
+                  <option>Fee question</option><option>Something else</option>
+                </select></div>
+              <div><label for="meetingType">How would you like to meet? *</label>
+                <select id="meetingType" name="meetingType" required>
+                  <option value="">Choose…</option><option>In person (Raffles Place office)</option><option>Video call</option><option>Phone call</option>
+                </select></div>
+              <div><label for="preferredDate">Preferred date *</label><input id="preferredDate" name="preferredDate" type="date" required></div>
+              <div><label for="preferredTime">Preferred time *</label>
+                <select id="preferredTime" name="preferredTime" required>
+                  <option value="">Choose…</option><option>Morning (9am-12pm)</option><option>Afternoon (2pm-6pm)</option><option>Evening (6pm-8pm)</option>
+                </select></div>
+              <div class="full"><label for="message">Anything your adviser should know first?</label><textarea id="message" name="message"></textarea></div>
+              <div class="full"><label class="check"><input type="checkbox" id="consent" name="consent" value="Yes" required>
+                I agree that Quillmere may use these details to arrange my review, as set out in the Personal Data Protection Notice. *</label></div>
+            </div>
+          </fieldset>
+          <div class="actions">
+            <button class="btn" id="submitBtn" type="submit"><span class="spinner" hidden></span><span class="btn-label">Send my request</span></button>
+            <span class="small">Your reference appears here in a few seconds.</span>
+          </div>
+          <div id="formError" class="error" hidden></div>
+        </form>
+
+        <section id="result" class="card result is-approved" hidden>
+          <div class="head"><div class="icon">✓</div><h2>Request logged</h2></div>
+          <p>Thank you. Your adviser will call you within one business day. Quote this reference if you contact us:</p>
+          <dl>
+            <dt>Your reference</dt><dd id="resultRef">—</dd>
+            <dt>We will email</dt><dd id="resultEmail">—</dd>
+          </dl>
+          <details><summary class="small">Raw response (for the lab)</summary><pre class="raw" id="resultRaw"></pre></details>
+          <div class="actions"><button class="btn ghost" id="againBtn" type="button">Send another request</button></div>
+        </section>
+      </div>
+
+      <aside class="side">
+        <div class="card lab-config" id="labConfig">
+          <span class="tag">Lab configuration</span>
+          <h3>HTTP POST URL of your workflow</h3>
+          <input id="webhookUrl" placeholder="https://…/triggers/manual/paths/invoke?…&amp;sig=…" autocomplete="off">
+          <div id="webhookStatus" class="config-status"></div>
+          <div class="actions" style="margin-top:10px">
+            <button class="btn ghost" id="copySampleBtn" type="button">Copy sample payload</button>
+            <span class="small" id="copyStatus">For the trigger's "Use sample payload to generate schema".</span>
+          </div>
+          <div class="demo" style="margin-top:14px">
+            <label for="demoCase">Trainer demo data (test cases)</label>
+            <select id="demoCase"><option value="">— choose a test case —</option></select>
+            <p class="small">Each case fills the form. Send it, then check the new row in ClientRequests.</p>
+          </div>
+        </div>
+        <div class="card">
+          <h3>What happens when you press Send</h3>
+          <ul>
+            <li>The page posts your answers to Quillmere's workflow.</li>
+            <li>The workflow writes one row to the client requests log.</li>
+            <li>It answers this page with your reference number.</li>
+            <li>Then it emails you a confirmation.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>We will never ask for</h3>
+          <ul>
+            <li>Your Quill app password or one-time password (OTP).</li>
+            <li>Your full card or bank account number.</li>
+            <li>Your NRIC number on this form.</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <div class="training-banner">Training lab — Quillmere Financial Planners is fictitious. No real account, payment or advice. Synthetic test data only.</div>
+  <footer><div class="wrap"><span>© Quillmere Financial Planners Pte Ltd (fictitious)</span><span>Client Service · clientservice@quillmere.example</span></div></footer>
+
+  <script src="demo-cases.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

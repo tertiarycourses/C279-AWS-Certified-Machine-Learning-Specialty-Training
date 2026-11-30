@@ -24,11 +24,13 @@
     <input type="url" id="url" placeholder="https://...environment.api.powerplatform.com/.../triggers/manual/paths/invoke?...&amp;sig=...">
     <div class="row" style="margin-top:8px">
       <button class="ghost" id="saveUrl" type="button">Save URL</button>
+      <button class="copy" id="copySample" type="button">Copy sample payload</button>
       <div class="status" id="urlStatus"></div>
     </div>
     <label for="demo">Trainer demo questions</label>
     <select id="demo"><option value="">Choose a test case...</option></select>
     <p class="hint" id="expect"></p>
+    <p class="live">Live page: https://tertiarycourses.github.io/TGS-2026065050-Microsoft-Copilot-for-Finance/labs/lab-20-robo-adviser-rag-chatbot-with-pinecone/website/</p>
   </details>
   <div class="grid2">
     <div class="card">
@@ -37,7 +39,7 @@
       <ol>
         <li>Your question goes to a Copilot Studio workflow over a webhook.</li>
         <li>The workflow searches a Pinecone vector index of the 20 product sheets, filtered to your risk class or lower.</li>
-        <li>An agent answers from the three closest sheets only, with product codes.</li>
+        <li>An agent node answers from the three closest sheets only, with product codes.</li>
         <li>Anything that sounds like "what should I buy?" goes to a licensed adviser.</li>
       </ol>
     </div>

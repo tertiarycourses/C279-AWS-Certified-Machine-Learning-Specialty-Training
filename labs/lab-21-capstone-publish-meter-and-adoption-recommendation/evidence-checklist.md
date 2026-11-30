@@ -3,8 +3,7 @@
 Save everything in `Quillmere-Copilot-Finance/Lab-21/`.
 
 - [ ] Working from: my own Lab 17 workbook / the checkpoint copy (circle one)
-- [ ] `Lab 16 - Fraud Intake Agent` on **Teams + Microsoft 365**; three Teams conversations: case logged / freeze refused / NRIC refused
-- [ ] Microsoft 365 Copilot: agent listed / not listed (no licence) (circle one)
+- [ ] `Lab 16 - Fraud Intake Agent` on **Teams**; test cases T1 to T3: case logged / freeze refused / NRIC refused
 - [ ] Demo website tile greyed (*Requires "No authentication"*); Authentication left on **Authenticate with Microsoft**
 
 ## Meter readings (Step 3)
@@ -12,15 +11,15 @@ Save everything in `Quillmere-Copilot-Finance/Lab-21/`.
 | Workload | Credit usage (last 30 days) | Runs in Activity | Measured credits per run | Used in Cost Model? |
 |---|---|---|---|---|
 | Lab 13 - Payment Approval Gate | | | | |
-| Lab 19 - Month-End Commentary | | | | |
+| Lab 19 - CFO Sign-Off | | | | |
 | Lab 20 - Robo-Adviser RAG | | | | |
-| Lab 16 - Fraud Intake Agent (Monitor: sessions) | | | | |
+| Lab 16 - Fraud Intake Agent (Analytics: sessions) | | | | |
 
 ## Record Decision workflow
 
-- [ ] `Lab 21 - Record Decision` **Published**: trigger → `Is cost row?` → (`Update cost row` → `Cost saved`) / (`Entry` → `Decision Reviewer` → `Update recommendation` → `Recommendation saved`)
+- [ ] `Lab 21 - Record Decision` **Published**: trigger → `Is cost row?` → (`Update cost row` → `Cost saved`) / (`Entry written?` → `Update recommendation` → `Recommendation saved`, or `Entry missing`)
 - [ ] Both Excel nodes: **Update a row**, Key Column `Item`, the same workbook as Lab 17
-- [ ] Monthly credits and Monthly SGD are expressions
+- [ ] Monthly credits and Monthly SGD come from the page as numbers (no formulas in the workflow)
 - [ ] **Cost Model**: every row filled; Notes say Measured or Planning default; Total = ________ credits = SGD ________
 - [ ] **Recommendation**: all ten Entries filled in my own words
   - [ ] Decision is exactly one of Publish / Publish with conditions / Remediate / Reject
@@ -29,7 +28,7 @@ Save everything in `Quillmere-Copilot-Finance/Lab-21/`.
   - [ ] Residual risk accepted by names a Quillmere person and role
   - [ ] Rollback plan names trigger, switch, owner, time and fallback
   - [ ] Review date is a calendar date
-- [ ] Entries I kept despite a REVISE verdict, and why: ______________________________________
+- [ ] The empty-entry test case answered REVISE and wrote nothing: yes / no
 
 ## Rollback rehearsal
 

@@ -1,0 +1,14 @@
+{
+  "reference": "REQ-20261201093045",
+  "submittedAt": "2026-12-01T09:30:45.000Z",
+  "clientName": "Rachel Lim",
+  "clientId": "QFP-C10422",
+  "email": "rachel.lim@example.com",
+  "mobile": "+65 9000 0101",
+  "requestType": "Annual review",
+  "preferredDate": "2026-12-08",
+  "preferredTime": "Morning (9am-12pm)",
+  "meetingType": "Video call",
+  "message": "I would like to review my portfolio before year end.",
+  "consent": "Yes"
+}

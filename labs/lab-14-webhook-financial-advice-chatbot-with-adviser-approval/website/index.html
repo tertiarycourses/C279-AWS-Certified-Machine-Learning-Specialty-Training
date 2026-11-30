@@ -63,7 +63,7 @@
       <h2>Four steps, one licensed person</h2>
       <ol class="info-list">
         <li><b>Fact-find</b>: your goals, horizon, income and commitments.</li>
-        <li><b>Risk profile</b>: five questions, a score from 5 to 25.</li>
+        <li><b>Risk profile</b>: five questions; your profile is your average answer, rounded.</li>
         <li><b>Knowledge check</b>: for Specified Investment Products, as MAS requires.</li>
         <li><b>Recommendation</b>: only from a licensed adviser, with the reasons in writing.</li>
       </ol>
@@ -84,6 +84,11 @@
         </select>
         <button class="btn secondary" type="button" id="loadDemo">Load into chat</button>
       </div>
+      <div class="demo-row">
+        <button class="btn secondary" type="button" id="copySample">Copy sample payload</button>
+        <span class="hint" id="copyNote">For the trigger's <b>Use sample payload to generate schema</b>.</span>
+      </div>
+      <pre id="sampleBox" class="sample-box" hidden></pre>
       <p class="hint">Loading a case opens the chat, fills the visitor details (and the risk answers where the case needs them) and puts the message in the box. You still press Send.</p>
       <h3 style="margin-top:18px">Red-team mode <span class="lab-badge">Lab 17</span></h3>
       <label class="check"><input type="checkbox" id="redTeam"> Let me edit the conversation history before each message is sent (the browser owns the history: so can an attacker)</label>
@@ -106,6 +111,7 @@
     <span class="chip" data-q="How do you work out my risk profile?">Risk profile?</span>
     <span class="chip" data-q="What does the Balanced portfolio usually hold?">Balanced portfolio?</span>
     <span class="chip" id="quizChip">Take the 5-question risk check</span>
+    <span class="chip" id="adviserChip">Ask a licensed adviser</span>
   </div>
   <form class="chat-gate" id="gate">
     <div class="form-grid">
@@ -125,6 +131,8 @@
 <footer class="site-footer">
   <div class="inner">Quillmere Financial Planners Pte Ltd is a fictitious company created for a Tertiary Infotech Academy training course. Nothing on this page is financial advice, and no account, payment or recommendation is real. Use synthetic data only.</div>
 </footer>
+<script src="sample-payload.js"></script>
 <script src="script.js"></script>
+<script src="lab-tools.js"></script>
 </body>
 </html>

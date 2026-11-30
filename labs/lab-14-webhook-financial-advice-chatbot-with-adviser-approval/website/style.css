@@ -151,3 +151,8 @@ input.invalid { border-color: var(--bad); }
   .nav { display: none; }
   .chat-window { right: 8px; left: 8px; width: auto; }
 }
+
+/* v9.0: Copy sample payload */
+.sample-box { background: #0f1724; color: #e6edf7; font: 12px/1.45 Menlo, Consolas, monospace; padding: 12px 14px;
+  border-radius: 8px; max-height: 260px; overflow: auto; white-space: pre; margin: 8px 0 4px; }
+.live-link { display: inline-block; margin-top: 6px; font-size: 13px; }

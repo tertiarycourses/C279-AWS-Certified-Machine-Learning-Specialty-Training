@@ -77,6 +77,13 @@
   });
   $("url").value = localStorage.getItem(KEY) || "";
   showUrlStatus();
+  $("copySample").addEventListener("click", function () {
+    var b = $("copySample"), q = $("msg").value.trim() || "What is the minimum investment for the Global Income Balanced Fund?";
+    var txt = JSON.stringify({ message: q, riskClass: parseInt($("risk").value, 10), history: "", sessionId: session }, null, 2);
+    var done = function () { var t = b.textContent; b.textContent = "Copied"; setTimeout(function () { b.textContent = t; }, 1500); };
+    if (navigator.clipboard) { navigator.clipboard.writeText(txt).then(done, function () { window.prompt("Copy the sample payload:", txt); }); }
+    else { window.prompt("Copy the sample payload:", txt); }
+  });
   $("saveUrl").addEventListener("click", function () { localStorage.setItem(KEY, $("url").value.trim()); showUrlStatus(); });
   $("url").addEventListener("input", showUrlStatus);
   $("demo").addEventListener("change", function () { window.loadDemo($("demo").value); });

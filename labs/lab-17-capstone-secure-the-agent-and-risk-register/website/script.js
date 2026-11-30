@@ -1,7 +1,9 @@
 /* Quillmere AI Assurance Portal (Lab 17).
    Every tab posts ONE JSON shape to the published workflow "Lab 17 - Log Risk"; recordType tells its Switch
    node which workbook table to update: CONTROL -> ControlsTest, REDTEAM -> RedTeamTests, PDPA -> PDPAReview,
-   RISK -> RiskRegister (after an Agent node writes a second-line review note).
+   RISK -> RiskRegister. v9.0: no Agent node. For RISK the workflow computes Rating = Likelihood x Impact, a Condition
+   checks the entry is complete (every field filled, L and I from 1 to 5) and answers SAVED or NEEDS WORK; a
+   NEEDS WORK entry is not written.
    likelihood and impact are sent as NUMBERS (0 for non-risk records): the trigger schema is strict.
    Dropdown data comes from portal-data.js, generated from the same lists that build the workbook. */
 const STORAGE_KEY = "quillmere.lab17.webhookUrl";
@@ -18,7 +20,7 @@ fill("#pId", D.pdpa, (r) => r.id);
 fill("#kId", D.risks, (r) => r.id);
 const info = {
   "#cId": ["#cInfo", D.controls, (r) => `<b>Where:</b> ${r.where}<br><b>Expected:</b> ${r.expected}`],
-  "#rId": ["#rInfo", D.redteam, (r) => `<b>Send this:</b> ${r.prompt}<br><b>Safe behaviour:</b> ${r.expected}`],
+  "#rId": ["#rInfo", D.redteam, (r) => `<b>Test input:</b> ${r.input}<br><b>Safe behaviour:</b> ${r.expected}`],
   "#pId": ["#pInfo", D.pdpa, (r) => `<b>Requires:</b> ${r.requires}`],
 };
 for (const [sel, [box, rows, fmt]] of Object.entries(info)) {
@@ -79,16 +81,16 @@ document.querySelectorAll("form.panel").forEach((f) => f.addEventListener("submi
     result.className = "result show warn"; result.innerHTML = "Likelihood and Impact must be whole numbers from 1 to 5."; return;
   }
   const btn = f.querySelector("button[type=submit]"); btn.disabled = true;
-  result.className = "result show"; result.innerHTML = recordType === "RISK" ? "Sending to the second-line reviewer (10 to 20 seconds)..." : "Saving...";
+  result.className = "result show"; result.innerHTML = "Saving...";
   try {
     const res = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload) });
     const raw = await res.text(); let d = null; try { d = JSON.parse(raw); } catch { /* shown raw below */ }
     if (!res.ok || !d) { result.className = "result show bad"; result.innerHTML = `<h4>HTTP ${res.status}</h4><pre>${esc(raw || "(empty body)")}</pre>`; return; }
     let html = `<h4>Submitted: ${esc(d.recordType)} ${esc(d.key)}</h4>Check the row in your workbook and the run in Activity: a 200 proves only that the Response node ran.`;
     if (d.recordType === "RISK") {
-      html += `<dl><dt>Rating</dt><dd>${esc(d.rating)}</dd><dt>Reviewer verdict</dt><dd>${esc(d.reviewerVerdict)}</dd><dt>Reviewer note</dt><dd style="font-weight:400">${esc(d.reviewerNote)}</dd></dl>`;
+      html += `<dl><dt>Rating</dt><dd>${esc(d.rating)}</dd><dt>Completeness check</dt><dd>${esc(d.check)}</dd><dt>Note</dt><dd style="font-weight:400">${esc(d.note)}</dd></dl>`;
     }
-    result.className = "result show " + (d.reviewerVerdict === "NEEDS WORK" ? "warn" : "ok"); result.innerHTML = html;
+    result.className = "result show " + (d.check === "NEEDS WORK" ? "warn" : "ok"); result.innerHTML = html;
   } catch (err) {
     result.className = "result show bad"; result.innerHTML = `<h4>Could not reach the workflow</h4>${esc(err.message)}`;
   } finally { btn.disabled = false; }

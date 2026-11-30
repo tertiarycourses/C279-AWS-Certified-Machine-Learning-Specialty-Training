@@ -14,8 +14,8 @@
 <section class="hero"><div class="in">
   <h1>Publish, at what cost, with which cap, and how you switch it off.</h1>
   <p>Daniel Rahman, CFO, signs one sheet. Record each Cost Model row and each of the ten Recommendation items here.
-     Your Copilot Studio workflow writes them into your security workbook; an agent reviews each recommendation
-     entry and tells you what is missing. The words stay yours.</p>
+     Your Copilot Studio workflow writes them into your security workbook. The words are yours: check each entry
+     against the test shown beside it before you save.</p>
 </div></section>
 <main>
   <details class="config" id="config">
@@ -24,23 +24,25 @@
     <input type="url" id="url" placeholder="https://...environment.api.powerplatform.com/.../triggers/manual/paths/invoke?...&amp;sig=...">
     <div class="row" style="margin-top:8px">
       <button class="ghost" id="saveUrl" type="button">Save URL</button>
+      <button class="copy" id="copySample" type="button">Copy sample payload</button>
       <div class="status" id="urlStatus"></div>
     </div>
     <label for="demo">Trainer demo data</label>
     <select id="demo">
       <option value="">Choose...</option>
       <option value="COST">Cost row &middot; Lab 13 payment approval gate at planning credits</option>
-      <option value="RECO_VAGUE">Recommendation &middot; a vague Cost and capacity control entry (expect REVISE)</option>
-      <option value="RECO_GOOD">Recommendation &middot; a specific Decision entry (expect PASS)</option>
+      <option value="RECO_EMPTY">Recommendation &middot; an empty entry (expect REVISE from the workflow)</option>
+      <option value="RECO_GOOD">Recommendation &middot; a specific Decision entry (expect SAVED)</option>
     </select>
     <p class="hint">Items in the dropdowns below come from your workbook's CostModel and Recommendation tables
       (<code>items.js</code>). The workflow finds each row by its Item, so never retype an Item.</p>
+    <p class="live">Live page: https://tertiarycourses.github.io/TGS-2026065050-Microsoft-Copilot-for-Finance/labs/lab-21-capstone-publish-meter-and-adoption-recommendation/website/</p>
   </details>
 
   <div class="grid2">
     <div class="card">
       <h2>1 &middot; Cost Model row</h2>
-      <p class="sub">Runs a month x credits per run. The workflow, not the model, does the arithmetic.</p>
+      <p class="sub">Runs a month x credits per run x SGD 0.013. The page does the arithmetic; the workflow records it.</p>
       <label for="costItem">Item (workload)</label><select id="costItem"></select>
       <div class="row">
         <div><label for="vol">Monthly volume</label><input type="number" id="vol" min="0" step="1"></div>
@@ -55,12 +57,12 @@
     </div>
     <div class="card">
       <h2>2 &middot; Recommendation item</h2>
-      <p class="sub">One item at a time. The Decision Reviewer agent checks it against the test for that item.</p>
+      <p class="sub">One item at a time. Read the test for the item, then write your entry in your own words.</p>
       <label for="recoItem">Item</label><select id="recoItem"></select>
       <p class="hint" id="test"></p>
       <label for="entry">Your entry</label>
       <textarea id="entry" style="min-height:150px"></textarea>
-      <button class="primary" id="saveReco" type="button">Save and review</button>
+      <button class="primary" id="saveReco" type="button">Save recommendation</button>
       <div id="recoOut" class="result muted" style="margin-top:12px">Nothing saved yet.</div>
     </div>
   </div>

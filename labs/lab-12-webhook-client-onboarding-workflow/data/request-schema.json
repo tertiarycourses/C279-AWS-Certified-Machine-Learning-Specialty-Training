@@ -1,0 +1,80 @@
+{
+  "type": "object",
+  "properties": {
+    "applicationId": {
+      "type": "string"
+    },
+    "submittedAt": {
+      "type": "string"
+    },
+    "fullName": {
+      "type": "string"
+    },
+    "nric": {
+      "type": "string"
+    },
+    "dateOfBirth": {
+      "type": "string"
+    },
+    "nationality": {
+      "type": "string"
+    },
+    "residencyStatus": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "mobile": {
+      "type": "string"
+    },
+    "address": {
+      "type": "string"
+    },
+    "postalCode": {
+      "type": "string"
+    },
+    "accountType": {
+      "type": "string"
+    },
+    "employmentStatus": {
+      "type": "string"
+    },
+    "occupation": {
+      "type": "string"
+    },
+    "annualIncome": {
+      "type": "number"
+    },
+    "netPersonalAssets": {
+      "type": "number"
+    },
+    "aiOptIn": {
+      "type": "string"
+    },
+    "sourceOfFunds": {
+      "type": "string"
+    },
+    "investmentObjective": {
+      "type": "string"
+    },
+    "initialInvestment": {
+      "type": "number"
+    },
+    "pep": {
+      "type": "string"
+    },
+    "foreignTaxResident": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "applicationId",
+    "submittedAt",
+    "fullName",
+    "nric",
+    "dateOfBirth",
+    "accountType",
+    "initialInvestment"
+  ]
+}

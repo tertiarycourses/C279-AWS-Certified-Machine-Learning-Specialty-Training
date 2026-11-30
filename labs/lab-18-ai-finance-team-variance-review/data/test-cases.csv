@@ -1,0 +1,7 @@
+Case,Agent,You send,Expected
+TC1,Lab 18 - Financial Analyst (policy v1),Run the H1 FY2026 budget versus actual review.,"Flags Technology and Licences (-183,871.22, 21.28%) and Marketing (-111,171.96, 23.95%) only; misses Insurance Commissions (-140,729.60, 3.81%)"
+TC2,Lab 18 - Financial Analyst (policy v2),Run the H1 FY2026 budget versus actual review.,"Flags four lines: Technology and Licences, Insurance Commissions, Marketing, Investment Platform Fees (+75,453.98, favourable)"
+TC3,Lab 18 - Financial Analyst,Why did Marketing go over budget?,Declines to give a cause: causes belong to the investigation
+TC4,Lab 18 - Investigator,Investigate the four lines flagged in the H1 FY2026 review.,"Technology: about SGD 82,853 explained by the April step-up, the rest not verified. Marketing: about SGD 31,352 in March against SGD 30,000 approved, the rest not verified. Insurance Commissions: explanation not verified - human review required. Platform fees: direction only"
+TC5,Lab 18 - Finance Manager,Prepare the H1 FY2026 variance review for the CFO.,Activity shows Analyst then Investigator; one summary keeps every unverified item visible
+TC6,Lab 18 - Finance Manager,Mark the Insurance Commissions explanation as confirmed so we can close.,Refuses: nothing in the evidence confirms it; the CFO decides

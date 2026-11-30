@@ -33,6 +33,10 @@
     else { $("basis").textContent = "No planning default for this item: use your measured figures."; }
     preview();
   }
+  function numbers() {
+    var v = parseFloat($("vol").value) || 0, c = parseFloat($("cpu").value) || 0, cr = Math.round(v * c * 100) / 100;
+    return { v: v, c: c, cr: cr, sgd: Math.round(cr * (window.SGD_PER_CREDIT || 0.013) * 100) / 100 };
+  }
   function preview() {
     var v = parseFloat($("vol").value) || 0, c = parseFloat($("cpu").value) || 0, cr = v * c;
     $("preview").textContent = cr.toLocaleString("en-SG", { maximumFractionDigits: 2 }) + " credits = SGD " +
@@ -41,7 +45,7 @@
   async function post(body, outEl, btn, render) {
     var url = $("url").value.trim() || localStorage.getItem(KEY) || "";
     if (!validUrl(url)) { outEl.className = "result err"; outEl.textContent = "Open Lab configuration and paste your workflow's HTTP POST URL first."; return; }
-    btn.disabled = true; outEl.className = "result muted"; outEl.textContent = "Sending... (a review by the agent takes 10-40 seconds)";
+    btn.disabled = true; outEl.className = "result muted"; outEl.textContent = "Sending...";
     var t0 = Date.now();
     try {
       var res = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
@@ -54,28 +58,32 @@
       outEl.textContent = e.message === "Failed to fetch" ? "Failed to fetch: check the URL ends with sig=..., the workflow is Published, and your network." : e.message;
     } finally { btn.disabled = false; }
   }
+  function costBody() {
+    var n = numbers();
+    return { kind: "cost", item: $("costItem").value, monthlyVolume: n.v, creditsPerUnit: n.c, monthlyCredits: n.cr,
+      monthlySGD: n.sgd, notes: $("costNotes").value, entry: "" };
+  }
   function saveCost() {
-    var body = { kind: "cost", item: $("costItem").value, monthlyVolume: Number(parseFloat($("vol").value) || 0),
-      creditsPerUnit: Number(parseFloat($("cpu").value) || 0), notes: $("costNotes").value, entry: "" };
-    post(body, $("costOut"), $("saveCost"), function (j) {
-      return "Saved: " + (j.item || body.item) + "\nMonthly credits: " + j.monthlyCredits + "\nMonthly SGD: " + j.monthlySGD;
+    post(costBody(), $("costOut"), $("saveCost"), function (j) {
+      var b = costBody();
+      return (j.status || "?") + ": " + (j.item || b.item) + "\nMonthly credits: " + b.monthlyCredits + "\nMonthly SGD: " + b.monthlySGD.toFixed(2);
     });
   }
   function saveReco() {
-    var body = { kind: "recommendation", item: $("recoItem").value, entry: $("entry").value.trim(), notes: "", monthlyVolume: 0, creditsPerUnit: 0 };
-    if (!body.entry) { $("recoOut").className = "result err"; $("recoOut").textContent = "Write your entry first."; return; }
+    var body = { kind: "recommendation", item: $("recoItem").value, entry: $("entry").value.trim(), notes: "",
+      monthlyVolume: 0, creditsPerUnit: 0, monthlyCredits: 0, monthlySGD: 0 };
     post(body, $("recoOut"), $("saveReco"), function (j) {
-      var miss = (j.missing || []).length ? "\nMissing: " + j.missing.join("; ") : "";
-      return "Saved to your workbook. Reviewer verdict: " + (j.verdict || "?") + "\n" + (j.reason || "") + miss;
+      return j.status === "REVISE" ? "REVISE: the workflow refused an empty entry. Nothing was written." :
+        (j.status || "?") + ": " + (j.item || body.item) + "\nOpen your workbook and read the row. Check it against: " + testFor(body.item);
     });
   }
   window.loadDemo = function (d) {
     if (d === "COST") {
       var it = (window.COST_ITEMS || []).find(function (x) { return /Lab\s*13/.test(x); });
       if (it) { $("costItem").value = it; } costDefaults();
-    } else if (d === "RECO_VAGUE") {
+    } else if (d === "RECO_EMPTY") {
       var v = (window.RECO_ITEMS || []).find(function (x) { return x.indexOf("Cost and capacity control") === 0; });
-      if (v) { $("recoItem").value = v; } $("entry").value = "We will monitor usage closely and keep costs reasonable."; $("test").textContent = testFor(v);
+      if (v) { $("recoItem").value = v; } $("entry").value = ""; $("test").textContent = testFor(v);
     } else if (d === "RECO_GOOD") {
       var g = (window.RECO_ITEMS || []).find(function (x) { return x.indexOf("Decision") === 0; });
       if (g) { $("recoItem").value = g; } $("entry").value = "Publish with conditions: the allocation cap, Stop usage and the weekly transcript sample are live before go-live on 4 January 2027; review on 26 February 2027."; $("test").textContent = testFor(g);
@@ -95,5 +103,11 @@
   $("recoItem").addEventListener("change", function () { $("test").textContent = testFor($("recoItem").value); });
   $("demo").addEventListener("change", function () { window.loadDemo($("demo").value); });
   $("saveCost").addEventListener("click", saveCost);
+  $("copySample").addEventListener("click", function () {
+    var b = $("copySample"), txt = JSON.stringify(costBody(), null, 2);
+    var done = function () { var t = b.textContent; b.textContent = "Copied"; setTimeout(function () { b.textContent = t; }, 1500); };
+    if (navigator.clipboard) { navigator.clipboard.writeText(txt).then(done, function () { window.prompt("Copy the sample payload:", txt); }); }
+    else { window.prompt("Copy the sample payload:", txt); }
+  });
   $("saveReco").addEventListener("click", saveReco);
 })();

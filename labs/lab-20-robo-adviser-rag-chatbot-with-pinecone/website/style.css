@@ -75,3 +75,10 @@ footer.lab strong { color: var(--gold); }
 .chat form input { border: 0; border-radius: 0; padding: 13px; }
 .chat form button { border-radius: 0; background: var(--teal); color: var(--white); }
 @media (max-width: 860px) { .grid2 { grid-template-columns: 1fr; } nav.top { display: none; } }
+
+/* v9.0 additions: copy-sample button, live-link banner, task list */
+button.copy { background: #eef4f4; color: var(--teal); border: 1px solid #bcd9d9; padding: 7px 12px; font-size: 13px; }
+.live { font-size: 12.5px; color: var(--muted); margin: 6px 0 0; }
+ul.tasks { list-style: none; padding: 0; margin: 0; }
+ul.tasks li { border-bottom: 1px solid var(--line); padding: 7px 0; font-size: 14px; display: flex; gap: 10px; }
+ul.tasks li b { color: var(--navy); min-width: 52px; }

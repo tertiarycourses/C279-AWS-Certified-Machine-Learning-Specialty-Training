@@ -3,9 +3,9 @@
 Save everything in `Quillmere-Copilot-Finance/Lab-20/`.
 
 - [ ] Pinecone index `lab20-quillmere-products`: 20 records, 1024 dimensions, `llama-text-embed-v2` (or the trainer's shared index: write its name) ______________________
-- [ ] `Lab 20 - Robo-Adviser RAG` shows **Published**: trigger → HTTP → `Products` → `Quill Agent` → Response
+- [ ] `Lab 20 - Robo-Adviser RAG` shows **Published**: trigger → `Search product sheets` → `Products` → `Quill Agent` → `Answer the widget`
 - [ ] HTTP node: Method `POST`, three headers, Body with `top_k` 3 and `"filter":{"risk_class":{"$lte":` + the ⚡ **riskClass** token (no quotes)
-- [ ] `Quill Agent`: Instructions end with the ⚡ **Products > Outputs** chip; Output = **Custom structured output** (reply, productsCited, referToAdviser)
+- [ ] `Quill Agent`: Instructions = the short role + the ⚡ **Products > Outputs** token, nothing else; Output = **Custom structured output** (reply, productsCited, referToAdviser)
 
 | # | Risk | Pass / Fail | Products cited | Adviser banner? | Seconds |
 |---|---|---|---|---|---|

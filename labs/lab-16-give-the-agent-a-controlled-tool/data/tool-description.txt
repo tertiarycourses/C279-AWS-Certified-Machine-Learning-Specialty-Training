@@ -1,1 +1,0 @@
-Logs a suspected fraud, deepfake or impersonation report to Quillmere's fraud case log and returns a case reference. Use it every time a colleague reports something suspicious, after collecting the reporter, client ID, channel, amount and a short summary. It does not freeze accounts, stop payments or contact anyone.

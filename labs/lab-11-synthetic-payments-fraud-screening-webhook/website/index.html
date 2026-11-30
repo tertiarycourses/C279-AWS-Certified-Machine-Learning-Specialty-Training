@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fraud screening console | Quillmere Payment Operations (training site)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="#">
+        <span class="brand-mark">Q</span>
+        <span class="brand-name">Quillmere Payment Operations<span class="brand-sub">Staff only · Fraud screening console</span></span>
+      </a>
+      <nav class="nav">
+        <a href="#">Requests</a><a class="active" href="#">Screening</a><a href="#">Fraud alerts</a><a href="#">PV-2026-03</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Screen every payment request before anyone approves it</h1>
+        <p>The console sends each request to the fraud screening workflow. Four condition nodes test the
+          PV-2026-03 red flags, the workflow logs the verdict in Excel, answers CLEAR or FLAGGED, and alerts the
+          fraud desk in Teams. The June file holds 240 synthetic requests. Six of them must stop.</p>
+      </div>
+      <div class="hero-facts">
+        <div class="fact"><b id="factCount">240</b><span>synthetic requests, June 2026</span></div>
+        <div class="fact"><b id="factTotal">SGD 2.06m</b><span>requested in total</span></div>
+        <div class="fact"><b>4</b><span>red-flag rules, one If/Else each</span></div>
+        <div class="fact"><b>0</b><span>real clients in this data</span></div>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <div class="wrap">
+      <div>
+        <form id="payForm" class="card" novalidate>
+          <h2>Screen one request</h2>
+          <p class="lead">Load a test case from the Trainer demo data list, or pick a request from the June queue below.
+            Same-day total is the sum of this client's requests on the same date, as the payments system reports it.</p>
+          <fieldset>
+            <legend>Request</legend>
+            <div class="grid">
+              <div><label for="requestId">Request ID *</label><input id="requestId" name="requestId" required></div>
+              <div><label for="requestDate">Request date *</label><input id="requestDate" name="requestDate" type="date" required></div>
+              <div><label for="clientId">Client ID *</label><input id="clientId" name="clientId" required></div>
+              <div><label for="clientName">Client name</label><input id="clientName" name="clientName"></div>
+              <div><label for="type">Type *</label>
+                <select id="type" name="type" required><option value="">Choose…</option><option>Withdrawal</option><option>Top-up</option><option>Switch</option></select></div>
+              <div><label for="channel">Channel *</label>
+                <select id="channel" name="channel" required><option value="">Choose…</option><option>Portal</option><option>Adviser</option><option>Email</option><option>Phone</option></select></div>
+              <div><label for="amountSGD">Amount (SGD) *</label><input id="amountSGD" name="amountSGD" type="number" min="0" step="0.01" required></div>
+              <div><label for="payeeAccountChanged">Payee bank account changed? *</label>
+                <select id="payeeAccountChanged" name="payeeAccountChanged" required><option>No</option><option>Yes</option></select></div>
+              <div><label for="sameDayTotalSGD">Same-day total for this client (SGD) *</label><input id="sameDayTotalSGD" name="sameDayTotalSGD" type="number" min="0" step="0.01" required></div>
+            </div>
+          </fieldset>
+          <div class="actions">
+            <button class="btn" id="submitBtn" type="submit"><span class="spinner" hidden></span><span class="btn-label">Screen this request</span></button>
+            <span class="small">The verdict comes back in a few seconds.</span>
+          </div>
+          <div id="formError" class="error" hidden></div>
+          <div id="verdict" class="card result" hidden style="margin-top:16px">
+            <div class="head"><div class="icon" id="verdictIcon">?</div><h2 id="verdictTitle">—</h2></div>
+            <p id="verdictReasons" class="small"></p>
+            <details><summary class="small">Raw response (for the lab)</summary><pre class="raw" id="verdictRaw"></pre></details>
+          </div>
+        </form>
+
+        <section class="card queue" id="queue">
+          <h2>June 2026 queue</h2>
+          <p class="lead">Send next 20 screens the next 20 requests one by one. Run it 12 times to screen all 240.</p>
+          <div class="counters">
+            <div class="counter"><b id="cSent">0</b>screened</div>
+            <div class="counter"><b id="cFlag">0</b>FLAGGED</div>
+            <div class="counter"><b id="cClear">0</b>CLEAR</div>
+            <div class="counter"><b id="cErr">0</b>errors</div>
+          </div>
+          <div class="actions" style="margin:0 0 12px">
+            <button class="btn" id="batchBtn" type="button"><span class="spinner" hidden></span><span class="btn-label">Send next 20</span></button>
+            <button class="btn ghost" id="resetBtn" type="button">Reset the queue</button>
+          </div>
+          <div class="scroll"><table>
+            <thead><tr><th>Request</th><th>Date</th><th>Client</th><th>Type</th><th>Channel</th><th class="num">Amount SGD</th><th>Payee chg</th><th class="num">Same-day SGD</th><th>Verdict</th></tr></thead>
+            <tbody id="queueBody"></tbody>
+          </table></div>
+        </section>
+      </div>
+
+      <aside class="side">
+        <div class="card lab-config" id="labConfig">
+          <span class="tag">Lab configuration</span>
+          <h3>HTTP POST URL of your workflow</h3>
+          <input id="webhookUrl" placeholder="https://…/triggers/manual/paths/invoke?…&amp;sig=…" autocomplete="off">
+          <div id="webhookStatus" class="config-status"></div>
+          <div class="actions" style="margin-top:10px">
+            <button class="btn ghost" id="copySampleBtn" type="button">Copy sample payload</button>
+            <span class="small" id="copyStatus">For the trigger's "Use sample payload to generate schema".</span>
+          </div>
+          <div class="demo" style="margin-top:14px">
+            <label for="demoCase">Trainer demo data (UAT cases)</label>
+            <select id="demoCase"><option value="">— choose a UAT case —</option></select>
+            <p class="small">Each case is one row of Lab 11 - UAT Cases.xlsx. Record what comes back.</p>
+          </div>
+        </div>
+        <div class="card">
+          <h3>PV-2026-03 red flags</h3>
+          <ul>
+            <li><b>RF1</b> Payee bank account changed: stop, whatever the amount.</li>
+            <li><b>RF2</b> Over SGD 50,000.</li>
+            <li><b>RF3</b> Under SGD 10,000, but the client's requests that day total SGD 10,000 or more: a split.</li>
+            <li><b>RF4</b> Under SGD 1.00: a test transfer before the real one.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>What FLAGGED means</h3>
+          <ul>
+            <li>The request is logged with the rules it broke.</li>
+            <li>The fraud desk gets a Teams alert.</li>
+            <li>Nobody pays it until a person has checked it.</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <div class="training-banner">Training lab — Quillmere Financial Planners is fictitious. No real account, payment or advice. Synthetic test data only.</div>
+  <footer><div class="wrap"><span>© Quillmere Financial Planners Pte Ltd (fictitious) · internal use</span><span>PV-2026-03 · Owner: CFO</span></div></footer>
+
+  <script src="payments.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

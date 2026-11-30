@@ -1,0 +1,21 @@
+Client Onboarding Policy OB-2026-01 - summary card (Quillmere Financial Planners; synthetic)
+Effective 1 January 2026. Owner: Grace Low, Head of Compliance and DPO.
+
+The workflow applies four checks in this order. The first check that fires decides; later checks are not run.
+
+  1  Already a client      The NRIC (upper case, spaces removed) is in the client register  -> DUPLICATE
+  2  Under 18              Age in whole years is below 18                                   -> REJECTED
+  3  Needs a person        Any of: politically exposed person = Yes; tax resident outside
+                           Singapore = Yes; source of funds is Cryptocurrency Proceeds,
+                           Gift or Inheritance, or Other; account type is the Accredited
+                           Investor Portfolio (an adviser verifies the status and opt-in)   -> REVIEW
+  4  Retirement age        Retirement Income Account and age below 55                       -> REJECTED
+     Otherwise                                                                               -> APPROVED
+
+Minimum initial investments (enforced by the application form; the Stretch adds them to the workflow):
+  Cash Management Account SGD 1,000 | Wrap Investment Account SGD 10,000 | Regular Savings Plan SGD 100 |
+  Retirement Income Account SGD 50,000 | Accredited Investor Portfolio SGD 200,000
+
+Why REVIEW and not REJECTED: customer due diligence for financial advisers (MAS Notice FAA-N06) requires enhanced
+checks for politically exposed persons; a person decides. Accredited Investor status needs documents and a written
+opt-in, so a person verifies it. The decision letter never shows the NRIC, income or screening answers.

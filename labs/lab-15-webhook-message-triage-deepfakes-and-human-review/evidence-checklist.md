@@ -2,7 +2,7 @@
 
 Save these in OneDrive `Quillmere-Copilot-Finance/Lab-15/`.
 
-- [ ] `15-01-canvas.png`: the published workflow: Start → Message → Response → `Classify message` with five ports
+- [ ] `15-01-canvas.png`: the published workflow: Start → Ticket → Message → Receipt → `Classify message` with five ports, as in `workflow.png`
 - [ ] `15-02-categories.png`: the Classify node's categories in order, *Suspected impersonation* first
 - [ ] `15-03-gate.png`: `Impersonation check`: Channel Teams, your person chip, `Outcome` and `Name` blank
 - [ ] `15-04-portal-receipt.png`: the portal's receipt for M4: *Received* and a reference, no category

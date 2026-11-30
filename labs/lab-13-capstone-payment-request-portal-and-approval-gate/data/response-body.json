@@ -1,7 +1,0 @@
-{
-  "status": "received",
-  "requestId": "@{outputs('Request')?['requestId']}",
-  "approverLevel": "@{outputs('Request')?['approverLevel']}",
-  "callbackRequired": @{outputs('Request')?['callbackRequired']},
-  "message": "Request logged. It now waits for the approver named above. No money moves until that person approves it, and a call-back to the number on file is made where the policy requires one."
-}
