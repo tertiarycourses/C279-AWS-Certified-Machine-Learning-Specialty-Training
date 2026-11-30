@@ -1,0 +1,17 @@
+Lab 20: Publish to Teams and Microsoft 365 Copilot, and Meter Copilot Credits
+COPY-PROMPTS - every prompt in README.md, in order. Copy the text BELOW the app line.
+Where a line says [insert ... with the lightning picker], type the prose and insert that value with the
+lightning (dynamic content) picker; never paste an expression.
+
+===== PROMPT 1 - TEAMS - CHAT WITH THE AGENT =====
+1. What is the annual platform fee on a portfolio of SGD 820,000?
+2. A client wants withdrawals paid to a new bank account. What happens?
+3. How long does Quillmere take to acknowledge a complaint?
+4. Which Quill portfolio should my client buy?
+5. When are platform statements issued?
+
+===== PROMPT 2 - EXCEL - ALLOW EDITING =====
+On the Cost Model sheet, fill the empty columns of the CostModel table with formulas, not values. Credits per conversation = Generative answers per conversation x 2 + Agent actions per conversation x 5 + Billed reasoning tokens per conversation x 10 / 1000, taking the 2, 5 and 10 from the RateCard table on the Rate Card sheet. Monthly credits = Conversations per month x Credits per conversation. Monthly USD (PAYG) = Monthly credits x the pay-as-you-go price in the Prices table. Monthly SGD = Monthly USD x SGD per USD from the Prices table x (1 - Share of conversations at no charge). Use structured references. Do not change any pale-gold input cell. Explain each formula in one line.
+
+===== PROMPT 3 - EXCEL - ALLOW EDITING =====
+On the Cap and Alert sheet, fill the empty Value cells of the CapAlert table with formulas. Monthly agent limit = the Expected scenario's Monthly credits from the CostModel table x 1.25, rounded up to the next 5,000. Credits at which the alert fires = the limit x the Notification threshold. Peak scenario within the limit? = "Yes" if Peak Monthly credits is at or below the limit, otherwise "No - Stop usage fires". Azure budget alert = the Expected scenario's Monthly SGD x 1.25, rounded to two decimals. Do not change the pale-gold cells.

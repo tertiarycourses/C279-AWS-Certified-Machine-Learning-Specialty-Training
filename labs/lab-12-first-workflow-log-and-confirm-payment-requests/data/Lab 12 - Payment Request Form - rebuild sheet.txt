@@ -1,0 +1,18 @@
+Lab 12 - Payment Request Form : rebuild sheet
+=============================================
+Use this only if your trainer asks you to build your own copy of the form.
+Microsoft Forms: https://forms.cloud.microsoft  > New Form
+Form title : Lab 12 - Payment Request Form   (add your initials in a shared tenant, e.g. "- JT")
+Description: Quillmere client payment request (synthetic training data only).
+
+#  Question                     Type                         Settings
+1  Client ID                    Text                         Required
+2  Request type                 Choice: Withdrawal / Top-up / Switch   Required, single answer
+3  Amount (SGD)                 Text                         Required; ... > Restrictions > Number
+4  Payee account changed?       Choice: Yes / No             Required, single answer
+5  Requested by email           Text                         Required (type an address you can open)
+6  Reason                       Text                         Long answer on; optional
+
+Settings: Only people in your organisation can respond. One response per person: OFF
+(you will submit the form several times in Labs 12 and 13).
+Never enter real client data. Use the test submissions in "Lab 12 - Test Submissions.txt".

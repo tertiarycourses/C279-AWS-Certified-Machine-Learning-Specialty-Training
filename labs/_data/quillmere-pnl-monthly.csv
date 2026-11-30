@@ -1,0 +1,247 @@
+month,team,category,line,actual,budget
+2026-01,Retail Planning,Revenue,Advisory Fees,180307.36,191100.0
+2026-01,Retail Planning,Revenue,Insurance Commissions,327630.98,343440.0
+2026-01,Retail Planning,Revenue,Investment Platform Fees,154905.36,159120.0
+2026-01,Retail Planning,Expense,Adviser Remuneration,-224803.48,-235844.4
+2026-01,Retail Planning,Expense,Staff Costs,-166000.49,-164640.0
+2026-01,Retail Planning,Expense,Technology and Licences,-38572.82,-34200.0
+2026-01,Retail Planning,Expense,Rent and Occupancy,-47109.93,-46000.0
+2026-01,Retail Planning,Expense,Marketing,-27753.58,-23800.0
+2026-01,Retail Planning,Expense,Compliance and Professional Fees,-23621.93,-22800.0
+2026-01,Retail Planning,Expense,Depreciation,-8838.91,-9000.0
+2026-01,Private Wealth,Revenue,Advisory Fees,228173.72,247800.0
+2026-01,Private Wealth,Revenue,Insurance Commissions,140471.8,153360.0
+2026-01,Private Wealth,Revenue,Investment Platform Fees,399252.77,420240.0
+2026-01,Private Wealth,Expense,Adviser Remuneration,-261782.44,-279276.0
+2026-01,Private Wealth,Expense,Staff Costs,-188570.11,-188160.0
+2026-01,Private Wealth,Expense,Technology and Licences,-41662.23,-36900.0
+2026-01,Private Wealth,Expense,Rent and Occupancy,-52337.51,-52000.0
+2026-01,Private Wealth,Expense,Marketing,-17008.51,-14450.0
+2026-01,Private Wealth,Expense,Compliance and Professional Fees,-28887.28,-27550.0
+2026-01,Private Wealth,Expense,Depreciation,-10800.18,-11000.0
+2026-01,Corporate Benefits,Revenue,Advisory Fees,62008.75,67200.0
+2026-01,Corporate Benefits,Revenue,Insurance Commissions,93189.1,103680.0
+2026-01,Corporate Benefits,Revenue,Investment Platform Fees,18032.69,18360.0
+2026-01,Corporate Benefits,Revenue,Corporate Benefits Consulting,149180.81,162800.0
+2026-01,Corporate Benefits,Expense,Adviser Remuneration,-109105.23,-119693.6
+2026-01,Corporate Benefits,Expense,Staff Costs,-105689.98,-101920.0
+2026-01,Corporate Benefits,Expense,Technology and Licences,-19140.78,-17100.0
+2026-01,Corporate Benefits,Expense,Rent and Occupancy,-20642.25,-21000.0
+2026-01,Corporate Benefits,Expense,Marketing,-11854.14,-10200.0
+2026-01,Corporate Benefits,Expense,Compliance and Professional Fees,-10837.87,-10450.0
+2026-01,Corporate Benefits,Expense,Depreciation,-4072.79,-4000.0
+2026-01,Quill Digital,Revenue,Advisory Fees,20652.15,22050.0
+2026-01,Quill Digital,Revenue,Investment Platform Fees,56940.9,59160.0
+2026-01,Quill Digital,Revenue,Digital Advice Subscriptions,47736.58,58750.0
+2026-01,Quill Digital,Expense,Adviser Remuneration,-42900.94,-47586.4
+2026-01,Quill Digital,Expense,Staff Costs,-86214.35,-86240.0
+2026-01,Quill Digital,Expense,Technology and Licences,-63622.26,-55800.0
+2026-01,Quill Digital,Expense,Rent and Occupancy,-8870.64,-9000.0
+2026-01,Quill Digital,Expense,Marketing,-34293.27,-28900.0
+2026-01,Quill Digital,Expense,Compliance and Professional Fees,-13279.68,-12350.0
+2026-01,Quill Digital,Expense,Depreciation,-15327.93,-15000.0
+2026-02,Retail Planning,Revenue,Advisory Fees,179074.71,193011.0
+2026-02,Retail Planning,Revenue,Insurance Commissions,292136.2,346874.4
+2026-02,Retail Planning,Revenue,Investment Platform Fees,146295.99,160711.2
+2026-02,Retail Planning,Expense,Adviser Remuneration,-211270.09,-238202.84
+2026-02,Retail Planning,Expense,Staff Costs,-171550.95,-164640.0
+2026-02,Retail Planning,Expense,Technology and Licences,-38820.32,-34200.0
+2026-02,Retail Planning,Expense,Rent and Occupancy,-45613.87,-46000.0
+2026-02,Retail Planning,Expense,Marketing,-27532.3,-23800.0
+2026-02,Retail Planning,Expense,Compliance and Professional Fees,-24691.1,-22800.0
+2026-02,Retail Planning,Expense,Depreciation,-9212.18,-9000.0
+2026-02,Private Wealth,Revenue,Advisory Fees,218780.63,250278.0
+2026-02,Private Wealth,Revenue,Insurance Commissions,132385.08,154893.6
+2026-02,Private Wealth,Revenue,Investment Platform Fees,403961.28,424442.4
+2026-02,Private Wealth,Expense,Adviser Remuneration,-258429.14,-282068.76
+2026-02,Private Wealth,Expense,Staff Costs,-189289.68,-188160.0
+2026-02,Private Wealth,Expense,Technology and Licences,-41671.74,-36900.0
+2026-02,Private Wealth,Expense,Rent and Occupancy,-52449.59,-52000.0
+2026-02,Private Wealth,Expense,Marketing,-16654.43,-14450.0
+2026-02,Private Wealth,Expense,Compliance and Professional Fees,-28407.34,-27550.0
+2026-02,Private Wealth,Expense,Depreciation,-10997.94,-11000.0
+2026-02,Corporate Benefits,Revenue,Advisory Fees,62795.65,67872.0
+2026-02,Corporate Benefits,Revenue,Insurance Commissions,92969.48,104716.8
+2026-02,Corporate Benefits,Revenue,Investment Platform Fees,17355.45,18543.6
+2026-02,Corporate Benefits,Revenue,Corporate Benefits Consulting,136005.48,164428.0
+2026-02,Corporate Benefits,Expense,Adviser Remuneration,-105330.44,-120890.54
+2026-02,Corporate Benefits,Expense,Staff Costs,-101964.17,-101920.0
+2026-02,Corporate Benefits,Expense,Technology and Licences,-18744.62,-17100.0
+2026-02,Corporate Benefits,Expense,Rent and Occupancy,-20514.43,-21000.0
+2026-02,Corporate Benefits,Expense,Marketing,-11966.75,-10200.0
+2026-02,Corporate Benefits,Expense,Compliance and Professional Fees,-11235.36,-10450.0
+2026-02,Corporate Benefits,Expense,Depreciation,-3940.02,-4000.0
+2026-02,Quill Digital,Revenue,Advisory Fees,20022.89,22270.5
+2026-02,Quill Digital,Revenue,Investment Platform Fees,53303.43,59751.6
+2026-02,Quill Digital,Revenue,Digital Advice Subscriptions,44552.92,59337.5
+2026-02,Quill Digital,Expense,Adviser Remuneration,-40241.05,-48062.26
+2026-02,Quill Digital,Expense,Staff Costs,-86926.55,-86240.0
+2026-02,Quill Digital,Expense,Technology and Licences,-61974.14,-55800.0
+2026-02,Quill Digital,Expense,Rent and Occupancy,-9127.51,-9000.0
+2026-02,Quill Digital,Expense,Marketing,-33376.43,-28900.0
+2026-02,Quill Digital,Expense,Compliance and Professional Fees,-12960.49,-12350.0
+2026-02,Quill Digital,Expense,Depreciation,-15363.89,-15000.0
+2026-03,Retail Planning,Revenue,Advisory Fees,192271.93,194941.11
+2026-03,Retail Planning,Revenue,Insurance Commissions,349581.98,350343.14
+2026-03,Retail Planning,Revenue,Investment Platform Fees,168915.62,162318.31
+2026-03,Retail Planning,Expense,Adviser Remuneration,-242892.09,-240584.87
+2026-03,Retail Planning,Expense,Staff Costs,-164597.78,-164640.0
+2026-03,Retail Planning,Expense,Technology and Licences,-36999.89,-34200.0
+2026-03,Retail Planning,Expense,Rent and Occupancy,-46621.24,-46000.0
+2026-03,Retail Planning,Expense,Marketing,-27761.24,-23800.0
+2026-03,Retail Planning,Expense,Compliance and Professional Fees,-23641.79,-22800.0
+2026-03,Retail Planning,Expense,Depreciation,-8763.15,-9000.0
+2026-03,Private Wealth,Revenue,Advisory Fees,264698.4,252780.78
+2026-03,Private Wealth,Revenue,Insurance Commissions,149530.71,156442.54
+2026-03,Private Wealth,Revenue,Investment Platform Fees,440087.66,428686.82
+2026-03,Private Wealth,Expense,Adviser Remuneration,-288727.83,-284889.45
+2026-03,Private Wealth,Expense,Staff Costs,-188868.6,-188160.0
+2026-03,Private Wealth,Expense,Technology and Licences,-40309.93,-36900.0
+2026-03,Private Wealth,Expense,Rent and Occupancy,-50570.14,-52000.0
+2026-03,Private Wealth,Expense,Marketing,-16964.22,-14450.0
+2026-03,Private Wealth,Expense,Compliance and Professional Fees,-28400.4,-27550.0
+2026-03,Private Wealth,Expense,Depreciation,-11095.75,-11000.0
+2026-03,Corporate Benefits,Revenue,Advisory Fees,70207.22,68550.72
+2026-03,Corporate Benefits,Revenue,Insurance Commissions,106517.68,105763.97
+2026-03,Corporate Benefits,Revenue,Investment Platform Fees,19605.37,18729.04
+2026-03,Corporate Benefits,Revenue,Corporate Benefits Consulting,160099.57,166072.28
+2026-03,Corporate Benefits,Expense,Adviser Remuneration,-121024.06,-122099.44
+2026-03,Corporate Benefits,Expense,Staff Costs,-102196.79,-101920.0
+2026-03,Corporate Benefits,Expense,Technology and Licences,-19459.63,-17100.0
+2026-03,Corporate Benefits,Expense,Rent and Occupancy,-21082.87,-21000.0
+2026-03,Corporate Benefits,Expense,Marketing,-12062.6,-10200.0
+2026-03,Corporate Benefits,Expense,Compliance and Professional Fees,-11187.95,-10450.0
+2026-03,Corporate Benefits,Expense,Depreciation,-3987.57,-4000.0
+2026-03,Quill Digital,Revenue,Advisory Fees,23332.92,22493.21
+2026-03,Quill Digital,Revenue,Investment Platform Fees,63697.99,60349.12
+2026-03,Quill Digital,Revenue,Digital Advice Subscriptions,54770.88,59930.88
+2026-03,Quill Digital,Expense,Adviser Remuneration,-48412.32,-48542.89
+2026-03,Quill Digital,Expense,Staff Costs,-89158.22,-86240.0
+2026-03,Quill Digital,Expense,Technology and Licences,-61530.71,-55800.0
+2026-03,Quill Digital,Expense,Rent and Occupancy,-9107.36,-9000.0
+2026-03,Quill Digital,Expense,Marketing,-65217.28,-28900.0
+2026-03,Quill Digital,Expense,Compliance and Professional Fees,-12821.83,-12350.0
+2026-03,Quill Digital,Expense,Depreciation,-14810.53,-15000.0
+2026-04,Retail Planning,Revenue,Advisory Fees,188376.91,196890.52
+2026-04,Retail Planning,Revenue,Insurance Commissions,330517.85,353846.58
+2026-04,Retail Planning,Revenue,Investment Platform Fees,166416.57,163941.5
+2026-04,Retail Planning,Expense,Adviser Remuneration,-232119.57,-242990.72
+2026-04,Retail Planning,Expense,Staff Costs,-165994.67,-164640.0
+2026-04,Retail Planning,Expense,Technology and Licences,-45061.56,-34200.0
+2026-04,Retail Planning,Expense,Rent and Occupancy,-47318.05,-46000.0
+2026-04,Retail Planning,Expense,Marketing,-27672.18,-23800.0
+2026-04,Retail Planning,Expense,Compliance and Professional Fees,-24534.37,-22800.0
+2026-04,Retail Planning,Expense,Depreciation,-8802.91,-9000.0
+2026-04,Private Wealth,Revenue,Advisory Fees,248209.45,255308.59
+2026-04,Private Wealth,Revenue,Insurance Commissions,155394.43,158006.96
+2026-04,Private Wealth,Revenue,Investment Platform Fees,431410.91,432973.69
+2026-04,Private Wealth,Expense,Adviser Remuneration,-282840.5,-287738.34
+2026-04,Private Wealth,Expense,Staff Costs,-192985.37,-188160.0
+2026-04,Private Wealth,Expense,Technology and Licences,-48477.79,-36900.0
+2026-04,Private Wealth,Expense,Rent and Occupancy,-52220.35,-52000.0
+2026-04,Private Wealth,Expense,Marketing,-17294.96,-14450.0
+2026-04,Private Wealth,Expense,Compliance and Professional Fees,-28146.62,-27550.0
+2026-04,Private Wealth,Expense,Depreciation,-11244.31,-11000.0
+2026-04,Corporate Benefits,Revenue,Advisory Fees,68495.97,69236.23
+2026-04,Corporate Benefits,Revenue,Insurance Commissions,99105.06,106821.61
+2026-04,Corporate Benefits,Revenue,Investment Platform Fees,19287.61,18916.33
+2026-04,Corporate Benefits,Revenue,Corporate Benefits Consulting,163017.42,167733.0
+2026-04,Corporate Benefits,Expense,Adviser Remuneration,-120077.66,-123320.44
+2026-04,Corporate Benefits,Expense,Staff Costs,-104323.37,-101920.0
+2026-04,Corporate Benefits,Expense,Technology and Licences,-22744.26,-17100.0
+2026-04,Corporate Benefits,Expense,Rent and Occupancy,-21242.03,-21000.0
+2026-04,Corporate Benefits,Expense,Marketing,-12278.93,-10200.0
+2026-04,Corporate Benefits,Expense,Compliance and Professional Fees,-10900.88,-10450.0
+2026-04,Corporate Benefits,Expense,Depreciation,-4013.66,-4000.0
+2026-04,Quill Digital,Revenue,Advisory Fees,22629.09,22718.14
+2026-04,Quill Digital,Revenue,Investment Platform Fees,60529.79,60952.61
+2026-04,Quill Digital,Revenue,Digital Advice Subscriptions,56275.09,60530.18
+2026-04,Quill Digital,Expense,Adviser Remuneration,-47055.61,-49028.32
+2026-04,Quill Digital,Expense,Staff Costs,-90526.24,-86240.0
+2026-04,Quill Digital,Expense,Technology and Licences,-71580.6,-55800.0
+2026-04,Quill Digital,Expense,Rent and Occupancy,-8946.34,-9000.0
+2026-04,Quill Digital,Expense,Marketing,-33613.02,-28900.0
+2026-04,Quill Digital,Expense,Compliance and Professional Fees,-13347.57,-12350.0
+2026-04,Quill Digital,Expense,Depreciation,-14642.09,-15000.0
+2026-05,Retail Planning,Revenue,Advisory Fees,209450.49,198859.43
+2026-05,Retail Planning,Revenue,Insurance Commissions,369584.74,357385.04
+2026-05,Retail Planning,Revenue,Investment Platform Fees,177103.45,165580.91
+2026-05,Retail Planning,Expense,Adviser Remuneration,-256549.46,-245420.63
+2026-05,Retail Planning,Expense,Staff Costs,-163112.94,-164640.0
+2026-05,Retail Planning,Expense,Technology and Licences,-44282.7,-34200.0
+2026-05,Retail Planning,Expense,Rent and Occupancy,-46641.01,-46000.0
+2026-05,Retail Planning,Expense,Marketing,-27413.32,-23800.0
+2026-05,Retail Planning,Expense,Compliance and Professional Fees,-23604.56,-22800.0
+2026-05,Retail Planning,Expense,Depreciation,-8999.18,-9000.0
+2026-05,Private Wealth,Revenue,Advisory Fees,276318.3,257861.67
+2026-05,Private Wealth,Revenue,Insurance Commissions,155972.27,159587.03
+2026-05,Private Wealth,Revenue,Investment Platform Fees,481730.26,437303.43
+2026-05,Private Wealth,Expense,Adviser Remuneration,-309535.81,-290615.72
+2026-05,Private Wealth,Expense,Staff Costs,-190464.1,-188160.0
+2026-05,Private Wealth,Expense,Technology and Licences,-49003.95,-36900.0
+2026-05,Private Wealth,Expense,Rent and Occupancy,-51337.3,-52000.0
+2026-05,Private Wealth,Expense,Marketing,-17191.56,-14450.0
+2026-05,Private Wealth,Expense,Compliance and Professional Fees,-28518.26,-27550.0
+2026-05,Private Wealth,Expense,Depreciation,-10709.6,-11000.0
+2026-05,Corporate Benefits,Revenue,Advisory Fees,74125.82,69928.59
+2026-05,Corporate Benefits,Revenue,Insurance Commissions,110703.79,107889.82
+2026-05,Corporate Benefits,Revenue,Investment Platform Fees,19818.19,19105.49
+2026-05,Corporate Benefits,Revenue,Corporate Benefits Consulting,170325.46,169410.33
+2026-05,Corporate Benefits,Expense,Adviser Remuneration,-128460.69,-124553.64
+2026-05,Corporate Benefits,Expense,Staff Costs,-101272.08,-101920.0
+2026-05,Corporate Benefits,Expense,Technology and Licences,-21880.88,-17100.0
+2026-05,Corporate Benefits,Expense,Rent and Occupancy,-20397.65,-21000.0
+2026-05,Corporate Benefits,Expense,Marketing,-12106.53,-10200.0
+2026-05,Corporate Benefits,Expense,Compliance and Professional Fees,-11180.5,-10450.0
+2026-05,Corporate Benefits,Expense,Depreciation,-3917.07,-4000.0
+2026-05,Quill Digital,Revenue,Advisory Fees,23386.13,22945.32
+2026-05,Quill Digital,Revenue,Investment Platform Fees,64286.62,61562.13
+2026-05,Quill Digital,Revenue,Digital Advice Subscriptions,61376.34,61135.49
+2026-05,Quill Digital,Expense,Adviser Remuneration,-51126.16,-49518.6
+2026-05,Quill Digital,Expense,Staff Costs,-86173.47,-86240.0
+2026-05,Quill Digital,Expense,Technology and Licences,-73620.02,-55800.0
+2026-05,Quill Digital,Expense,Rent and Occupancy,-9120.76,-9000.0
+2026-05,Quill Digital,Expense,Marketing,-33405.77,-28900.0
+2026-05,Quill Digital,Expense,Compliance and Professional Fees,-12895.02,-12350.0
+2026-05,Quill Digital,Expense,Depreciation,-14794.06,-15000.0
+2026-06,Retail Planning,Revenue,Advisory Fees,208849.26,200848.02
+2026-06,Retail Planning,Revenue,Insurance Commissions,366994.42,360958.89
+2026-06,Retail Planning,Revenue,Investment Platform Fees,181639.41,167236.72
+2026-06,Retail Planning,Expense,Adviser Remuneration,-259726.5,-247874.83
+2026-06,Retail Planning,Expense,Staff Costs,-169001.59,-164640.0
+2026-06,Retail Planning,Expense,Technology and Licences,-43540.25,-34200.0
+2026-06,Retail Planning,Expense,Rent and Occupancy,-47317.52,-46000.0
+2026-06,Retail Planning,Expense,Marketing,-28341.59,-23800.0
+2026-06,Retail Planning,Expense,Compliance and Professional Fees,-23510.68,-22800.0
+2026-06,Retail Planning,Expense,Depreciation,-8847.14,-9000.0
+2026-06,Private Wealth,Revenue,Advisory Fees,289263.31,260440.29
+2026-06,Private Wealth,Revenue,Insurance Commissions,168830.65,161182.9
+2026-06,Private Wealth,Revenue,Investment Platform Fees,481012.18,441676.46
+2026-06,Private Wealth,Expense,Adviser Remuneration,-319684.08,-293521.88
+2026-06,Private Wealth,Expense,Staff Costs,-187827.23,-188160.0
+2026-06,Private Wealth,Expense,Technology and Licences,-48438.85,-36900.0
+2026-06,Private Wealth,Expense,Rent and Occupancy,-52781.64,-52000.0
+2026-06,Private Wealth,Expense,Marketing,-16806.77,-14450.0
+2026-06,Private Wealth,Expense,Compliance and Professional Fees,-29275.93,-27550.0
+2026-06,Private Wealth,Expense,Depreciation,-11263.63,-11000.0
+2026-06,Corporate Benefits,Revenue,Advisory Fees,78690.48,70627.88
+2026-06,Corporate Benefits,Revenue,Insurance Commissions,111916.18,108968.72
+2026-06,Corporate Benefits,Revenue,Investment Platform Fees,20849.99,19296.54
+2026-06,Corporate Benefits,Revenue,Corporate Benefits Consulting,175387.54,171104.44
+2026-06,Corporate Benefits,Expense,Adviser Remuneration,-132605.19,-125799.18
+2026-06,Corporate Benefits,Expense,Staff Costs,-103904.52,-101920.0
+2026-06,Corporate Benefits,Expense,Technology and Licences,-21792.6,-17100.0
+2026-06,Corporate Benefits,Expense,Rent and Occupancy,-20507.57,-21000.0
+2026-06,Corporate Benefits,Expense,Marketing,-12296.45,-10200.0
+2026-06,Corporate Benefits,Expense,Compliance and Professional Fees,-11283.79,-10450.0
+2026-06,Corporate Benefits,Expense,Depreciation,-4081.45,-4000.0
+2026-06,Quill Digital,Revenue,Advisory Fees,24786.42,23174.77
+2026-06,Quill Digital,Revenue,Investment Platform Fees,70150.14,62177.75
+2026-06,Quill Digital,Revenue,Digital Advice Subscriptions,64220.56,61746.84
+2026-06,Quill Digital,Expense,Adviser Remuneration,-54037.28,-50013.78
+2026-06,Quill Digital,Expense,Staff Costs,-89618.36,-86240.0
+2026-06,Quill Digital,Expense,Technology and Licences,-74938.69,-55800.0
+2026-06,Quill Digital,Expense,Rent and Occupancy,-8744.0,-9000.0
+2026-06,Quill Digital,Expense,Marketing,-34406.13,-28900.0
+2026-06,Quill Digital,Expense,Compliance and Professional Fees,-13301.43,-12350.0
+2026-06,Quill Digital,Expense,Depreciation,-15366.21,-15000.0

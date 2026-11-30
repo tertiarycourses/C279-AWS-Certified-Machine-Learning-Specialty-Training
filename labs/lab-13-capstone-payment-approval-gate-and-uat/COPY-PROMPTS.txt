@@ -1,0 +1,36 @@
+Lab 13: Capstone: Payment Approval Gate and User Acceptance Test
+Copy-ready prompts and values. Paste each one where its first line says.
+All data is synthetic; Quillmere is fictitious.
+==============================================================================
+
+PROMPT 1
+------------------------------------------------------------------------------
+COPILOT STUDIO - WORKFLOW NAME:
+Lab 13 - Payment Approval Gate
+
+
+PROMPT 2
+------------------------------------------------------------------------------
+COPILOT STUDIO - HUMAN REVIEW MESSAGE (insert the <tokens> with the lightning picker):
+Reference: <Response Id>
+Client: <Client ID>
+Request: <Request type> of SGD <Amount (SGD)>
+Payee account changed: <Payee account changed?>
+Requested by: <Requested by email>
+Reason: <Reason>
+
+Policy PV-2026-03: under SGD 10,000 finance officer; SGD 10,000 to 50,000 Finance Manager; over SGD 50,000 CFO plus call-back to the number on file. Any payee change: call the client on the number on file BEFORE you approve, whatever the amount.
+Choose Yes to approve or No to reject, and write your reason in Comments. If you do nothing, nothing is paid.
+
+
+PROMPT 3
+------------------------------------------------------------------------------
+COPILOT STUDIO - EXPRESSION PATTERN (keep the question id exactly as the editor shows it):
+float(outputs('Get_response_details')?['body/r<question id>'])
+
+
+PROMPT 4
+------------------------------------------------------------------------------
+COPILOT CHAT - WORK:
+Using the attached Quillmere-UAT-Test-Script.xlsx, summarise my UAT run for the CFO in under 120 words: cases passed, failed and blocked, open defects by severity, and whether every exit criterion is met. Quote the test IDs. Do not change any result and do not recommend sign-off if an exit criterion is No.
+

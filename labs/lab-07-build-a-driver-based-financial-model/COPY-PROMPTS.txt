@@ -1,0 +1,52 @@
+Lab 7: Build a Driver-Based Financial Model and Scenarios
+Copy-ready prompts. Paste each one where its first line says.
+All data is synthetic; Quillmere is fictitious.
+==============================================================================
+
+PROMPT 1
+------------------------------------------------------------------------------
+EXCEL - CHAT ONLY:
+Summarise tblDrivers by team: advisers in January and June 2026, AUM in June 2026 (SGD m) and H1 revenue. Then, from tblPnL, give each team's H1 Investment Platform Fees and the H1 total of its other revenue lines. Do not change anything.
+
+
+PROMPT 2
+------------------------------------------------------------------------------
+EXCEL - PLAN:
+Plan an H2 FY2026 (July to December, 6 months) driver model in this workbook. Sheets: Inputs, Model, Sensitivity, Checks. Revenue by team = advisers x advice revenue per adviser per month x 6, plus June AUM x 1,000,000 x platform fee rate per month x 6. Costs: adviser remuneration as a % of revenue; Technology and Licences; other operating costs; tax 17%. All assumptions on Inputs only; every other sheet references Inputs. Do not edit tblDrivers, tblPnL or tblCashBase.
+
+
+PROMPT 3
+------------------------------------------------------------------------------
+EXCEL - ALLOW EDITING:
+On Inputs, build a team table (rows Retail Planning, Private Wealth, Corporate Benefits, Quill Digital) with formulas, not typed values: Advisers = June 2026 advisers from tblDrivers; Advice revenue per adviser per month = H1 team revenue excluding Investment Platform Fees / H1 sum of the team's monthly advisers; AUM = June 2026 aum_sgd_m; Platform fee rate per month = H1 team Investment Platform Fees / (H1 sum of monthly aum_sgd_m x 1,000,000). Below it, with formulas: adviser remuneration % = H1 Adviser Remuneration / H1 revenue; Technology and Licences H2 = 2 x the April to June actual; other operating costs H2 = H1 actual of Staff Costs, Rent and Occupancy, Marketing, Compliance and Professional Fees and Depreciation (as positives); depreciation and right-of-use depreciation add-backs, capex, lease principal and closing cash from tblPnL and tblCashBase. Typed: tax rate 17%, months 6.
+
+
+PROMPT 4
+------------------------------------------------------------------------------
+EXCEL - ALLOW EDITING:
+On Inputs, add a scenario table with columns Base, Upside, Downside and these typed levers, shaded as assumptions: Advice revenue per adviser change 0%, +5%, -8%; AUM change vs June 2026 0%, +5%, -10%; Retail Planning adviser change 0, +2, -1; Operating cost change (Technology and Licences and other operating costs) 0%, 0%, +3%.
+
+
+PROMPT 5
+------------------------------------------------------------------------------
+EXCEL - ALLOW EDITING:
+Create sheet Model with columns Line, Base, Upside, Downside. Rows: advice revenue by team (adding the Retail Planning adviser change), platform fees by team, total revenue, adviser remuneration, Technology and Licences, other operating costs, profit before tax, tax, net profit, add back depreciation including right-of-use, less capex and lease principal, H2 cash impact, indicative closing cash 31 Dec 2026 = closing cash 30 Jun 2026 + H2 cash impact. Every formula must reference Inputs; no typed numbers. Costs are negative.
+
+
+PROMPT 6
+------------------------------------------------------------------------------
+EXCEL - ALLOW EDITING:
+Create sheet Sensitivity: a 5 x 5 grid of H2 net profit at Base headcount and costs. Rows: advice revenue per adviser change -10%, -5%, 0%, +5%, +10%. Columns: AUM change -10%, -5%, 0%, +5%, +10%. Each cell is a formula built from the Base advice revenue and platform fees on Model and the cost and tax assumptions on Inputs. Colour cells below 1,000,000 amber.
+
+
+PROMPT 7
+------------------------------------------------------------------------------
+EXCEL - CHAT ONLY:
+Review the Model and Sensitivity sheets. List every formula that contains a typed number other than 0, 1 or 1,000,000, every cell that does not reference Inputs or another Model cell, and any circular reference. Then explain the Retail Planning advice revenue formula for the Downside column step by step.
+
+
+PROMPT 8
+------------------------------------------------------------------------------
+EXCEL - ALLOW EDITING:
+Add a sheet Checks with formulas: Base revenue minus H1 revenue from tblPnL (show the difference, not a pass/fail); centre cell of Sensitivity minus Base net profit on Model (must be 0); sum of team advice revenue rows minus the Advice revenue total for each scenario (must be 0).
+

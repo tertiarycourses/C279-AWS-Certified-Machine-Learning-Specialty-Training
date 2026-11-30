@@ -1,0 +1,40 @@
+Lab 1: Meet Quillmere: Prompt Copilot Chat and Map AI Use Cases
+Copy-ready prompts. Paste each one where its first line says.
+All data is synthetic; Quillmere is fictitious.
+==============================================================================
+
+PROMPT 1
+------------------------------------------------------------------------------
+COPILOT CHAT - WEB:
+What were Quillmere Financial Planners' net profit and budget variance for H1 FY2026? Give the figures in SGD and name your source.
+
+
+PROMPT 2
+------------------------------------------------------------------------------
+COPILOT CHAT - WORK:
+Using only the attached Quillmere Company Fact Sheet, what were Quillmere's net profit, budget net profit and variance for H1 FY2026? Give exact SGD figures to the cent and cite the file.
+
+
+PROMPT 3
+------------------------------------------------------------------------------
+COPILOT CHAT - WEB:
+When did the Monetary Authority of Singapore issue its final Guidelines on Artificial Intelligence Risk Management for financial institutions, and when do they take effect? Cite mas.gov.sg or another primary source.
+
+
+PROMPT 4
+------------------------------------------------------------------------------
+COPILOT CHAT - WORK:
+Goal: brief me, a new finance analyst at Quillmere, on the H1 FY2026 result in under 120 words.
+Context: I start on the month-end team tomorrow and the CFO will ask me about the variance.
+Source: use only the attached Quillmere Company Fact Sheet.
+Expectations: a 3-row table (measure, SGD to the cent, one-line meaning), then two questions I should ask the Financial Controller. Say "not in the source" for anything the file does not state.
+
+
+PROMPT 5
+------------------------------------------------------------------------------
+COPILOT CHAT - WORK:
+Goal: challenge my classification of five AI use cases.
+Context: Quillmere is choosing where to start with AI; the control a use case needs depends on its type.
+Source: the attached Quillmere AI Use-Case Map, sheets Definitions and Use Case Map, rows UC01-UC05 only.
+Expectations: for each row, give the type you would choose (Generative, Agentic or Agent) and the test question that decides it. Then list where you disagree with my types: [paste your five types here]. Do not edit the file.
+

@@ -1,0 +1,19 @@
+Lab 3: Draft and Coach Finance Emails in Outlook
+Copy-ready prompts. Paste each one where its first line says.
+All data is synthetic; Quillmere is fictitious.
+==============================================================================
+
+PROMPT 1
+------------------------------------------------------------------------------
+OUTLOOK - COPILOT CHAT:
+From the open email thread only: what exactly has Daniel Rahman asked for, by when, and in what form? List anything in the thread that must NOT go into the reply, and why. Quote the sentence each point comes from.
+
+
+PROMPT 2
+------------------------------------------------------------------------------
+OUTLOOK - DRAFT WITH COPILOT:
+Goal: a short update email to Daniel Rahman, CFO, on the H1 FY2026 result.
+Context: he asked for the net profit, the variance, the two drivers and what we are doing about it, with the management report attached.
+Facts to use exactly: net profit SGD 1,381,767.31 against budget SGD 1,771,689.64, a variance of SGD 389,922.33 adverse. Confirmed drivers: technology and licence costs stepped up from April; the Quill Digital launch campaign in March. Insurance commissions shortfall: cause to be confirmed by Retail Planning.
+Expectations: under 150 words, three short paragraphs, refer to the attached report for detail, no tables, no client names or IDs. Sign off as Finance.
+

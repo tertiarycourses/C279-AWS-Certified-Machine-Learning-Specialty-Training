@@ -28,3 +28,6 @@ courseware/assets/ui/
 **/FG-*
 **/Assessment_Plan_*
 **/AP-*
+
+# every archive/ at any depth (superseded versions)
+archive/

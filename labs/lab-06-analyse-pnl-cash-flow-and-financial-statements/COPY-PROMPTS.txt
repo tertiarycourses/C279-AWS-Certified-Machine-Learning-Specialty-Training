@@ -1,0 +1,46 @@
+Lab 6: Analyse the P&L, Cash Flow and Financial Statements
+Copy-ready prompts. Paste each one where its first line says.
+All data is synthetic; Quillmere is fictitious.
+==============================================================================
+
+PROMPT 1
+------------------------------------------------------------------------------
+EXCEL - CHAT ONLY:
+List the Excel tables in this workbook with their sheet, row count and columns. For tblGL, give the sum of amount_sgd by category. For tblBS, confirm total assets equal total liabilities plus equity at both dates. Do not change anything.
+
+
+PROMPT 2
+------------------------------------------------------------------------------
+EXCEL - ALLOW EDITING:
+Create a PivotTable from tblGL on a new sheet named PnL_Pivot. Rows: category, then account. Columns: team. Values: sum of amount_sgd formatted #,##0.00. Show grand totals for rows and columns. Sort revenue accounts largest first. Then add a profit before tax row below the PivotTable that references the grand total.
+
+
+PROMPT 3
+------------------------------------------------------------------------------
+EXCEL - ALLOW EDITING:
+Add a sheet PY_Compare. For each account in tblGL, show H1 FY2026 actual (sum of tblGL[amount_sgd]), H1 FY2025 actual (sum of tblPY[actual] for months 2025-01 to 2025-06 only), the change in SGD and the change in %. Add totals for revenue, expenses and profit before tax, then net profit at 17% tax for both years. Use SUMIFS or SUMPRODUCT formulas on the tables, never typed numbers.
+
+
+PROMPT 4
+------------------------------------------------------------------------------
+EXCEL - ALLOW EDITING:
+Add a sheet CF_Check that rebuilds the H1 FY2026 indirect cash flow with formulas. Operating: profit before tax from tblGL; add back depreciation (tblGL account Depreciation, as a positive); add back right-of-use depreciation (fall in Right-of-Use Assets in tblBS); subtract the increase in receivables and prepayments; add the increase in both payables lines; subtract income tax paid = opening Income Tax Payable + tax charge at 17% - closing Income Tax Payable. Investing: capex = closing minus opening plant, equipment and software plus depreciation. Financing: dividend = opening retained earnings + net profit - closing retained earnings; lease principal = fall in Lease Liabilities. Then net change in cash, opening cash, closing cash, and a check against tblBS closing cash and against each tblCF section total.
+
+
+PROMPT 5
+------------------------------------------------------------------------------
+EXCEL - ALLOW EDITING:
+Add a sheet Ratios with columns Ratio, Definition, Formula result, Comment. Current ratio = current assets / current liabilities at 30 Jun 2026 using the class column of tblBS. Net margin = net profit / revenue. Return on equity (H1, not annualised) = net profit / average of opening and closing equity. Operating cash conversion = operating cash flow from CF_Check / net profit. Leave Comment blank.
+
+
+PROMPT 6
+------------------------------------------------------------------------------
+EXCEL - CHAT ONLY:
+Explain the formula in the operating cash flow cell on CF_Check step by step. Which cells and table columns does it use? Are any references hard-coded numbers or fixed ranges that would break if tblGL grew? Then explain how income tax paid was calculated.
+
+
+PROMPT 7
+------------------------------------------------------------------------------
+EXCEL - CHAT ONLY:
+Using only CF_Check and Ratios, write four lines for Daniel Rahman, CFO: why cash fell by 18,032.16 in H1 FY2026 although net profit was 1,381,767.31. Label each line FACT (a figure in the workbook) or HYPOTHESIS (needs confirming).
+

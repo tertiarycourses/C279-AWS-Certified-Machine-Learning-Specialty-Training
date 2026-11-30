@@ -1,0 +1,31 @@
+Lab 4: Capstone: AI Innovation Brief and Use-Case Map
+Copy-ready prompts. Paste each one where its first line says.
+All data is synthetic; Quillmere is fictitious.
+==============================================================================
+
+PROMPT 1
+------------------------------------------------------------------------------
+EXCEL - CHAT ONLY:
+Look at the UseCaseMap table on the Use Case Map sheet. Do not change the workbook. For each use case, compare my Control readiness score with its Facts to score from column and the Scoring Guide sheet, and flag any score that looks too high or too low, with the fact that suggests it. Then list the three use cases with the highest Control readiness, using Value only to break ties.
+
+
+PROMPT 2
+------------------------------------------------------------------------------
+WORD - DRAFT WITH COPILOT:
+Goal: draft sections 1, 2, 4, 5, 6 and 7 of this AI Innovation Brief for Daniel Rahman, CFO, two pages at most including the pilot table already in section 3.
+Context: he will approve three AI pilots at the H2 planning meeting.
+Source: /Quillmere-AI-Champion-Network-Notes and the pilot table in section 3 of this document.
+Expectations: use the section headings already in the document; keep owners and order exactly as in the table; name the champion seats and what champions do not own; mark any saving "(awaiting verification)"; no figures except those in the sources.
+
+
+PROMPT 3
+------------------------------------------------------------------------------
+WORD - COPILOT:
+Check this brief. List every person named and their role, every figure with its sentence, and every saving or benefit claimed. For each, say whether it appears in the pilot table or in /Quillmere-AI-Champion-Network-Notes. Flag anything that appears in neither. Do not edit the document.
+
+
+PROMPT 4
+------------------------------------------------------------------------------
+OUTLOOK - DRAFT WITH COPILOT:
+Write a short email to Daniel Rahman, CFO, sending the attached AI Innovation Brief. Say in one sentence each: the decision needed (approve three pilots, their owners and the champion network), the three pilots in start order with their owners, and that detail is in the attachment. Under 120 words. No figures, no client data. Sign off as Finance.
+

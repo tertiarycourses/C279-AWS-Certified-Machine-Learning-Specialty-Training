@@ -1,0 +1,10 @@
+Lab 21: Capstone: Adoption Recommendation, Cost Model and Rollback Plan
+COPY-PROMPTS - every prompt in README.md, in order. Copy the text BELOW the app line.
+Where a line says [insert ... with the lightning picker], type the prose and insert that value with the
+lightning (dynamic content) picker; never paste an expression.
+
+===== PROMPT 1 - EXCEL - ALLOW EDITING =====
+On the Cost Model sheet, starting at A4, create a table named CostInputs with columns Input, Value, Unit, Source and these rows: Pay-as-you-go price 0.01 USD per credit; SGD per USD 1.30 (assumption); Pilot credits per conversation 11; Expected credits per conversation 11; Pilot conversations per month 1500; Expected conversations per month 4000; Closing cash 30 Jun 2026 6824283.24 SGD; H1 Technology and Licences variance -183871.22 SGD. Leave two blank rows, then create a table named CostPhasing with columns Month, Phase, Conversations, Credits per conversation, Credits, SGD cost, Cumulative SGD, % of closing cash for Jan 2027 to Jun 2027: Jan and Feb are Pilot, Mar to Jun are Expected. Every number in CostPhasing must be a formula that points at CostInputs. Below it add Six-month SGD cost, As % of closing cash, As % of H1 technology overrun, and Monthly agent limit = Expected monthly credits x 1.25 rounded up to the next 5,000, all as formulas.
+
+===== PROMPT 2 - EXCEL - CHAT ONLY =====
+Act as Quillmere's CFO reviewing the Recommendation sheet against the Risk Register and Cost Model sheets. For each of the ten Recommendation rows, say in one line whether it is specific enough to approve: does it name a number, a role, a date or a switch? Then give the single strongest argument against my Decision. Do not rewrite my entries.

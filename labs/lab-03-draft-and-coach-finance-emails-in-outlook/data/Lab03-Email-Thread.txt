@@ -1,0 +1,75 @@
+TRAINING EMAIL THREAD - Lab 3 - synthetic data; every person, client and address is fictitious.
+HOW TO USE: copy everything below the line into the body of a new email to YOUR OWN course address,
+subject "Lab 3 - H1 close thread (training)", and send it to yourself. Then open it and use Summary by Copilot.
+----------------------------------------------------------------------------------------------------
+
+From: Daniel Rahman <daniel.rahman@quillmere.example>
+Sent: Monday, 6 July 2026 17:40
+To: Priya Nair; Marcus Tay; Hafiz Ismail
+Cc: Grace Low
+Subject: RE: H1 FY2026 close - where are we?
+
+Thanks all. I need a short update from Finance by Wednesday 8 July, end of day: the net profit number,
+the variance, the two drivers, and what we are doing about it. Attach the management report; do not
+paste tables into the email. The board pre-read goes out on Friday 10 July.
+
+Daniel
+
+-----
+From: Grace Low <grace.low@quillmere.example>
+Sent: Monday, 6 July 2026 16:05
+Subject: RE: H1 FY2026 close - where are we?
+
+A reminder before anyone replies to Daniel: client details stay out of finance updates. Joanne, please log
+the complaint below through the complaints process; do not forward client names or IDs to the wider group.
+
+Grace
+
+-----
+From: Joanne Koh <joanne.koh@quillmere.example>
+Sent: Monday, 6 July 2026 15:20
+Subject: RE: H1 FY2026 close - where are we?
+
+Separate point for the record: Client Wong C. (QFP-C10969) called today about a switch that took longer
+than expected in June. She is unhappy and asked for a call back. Not a finance issue, but flagging it.
+
+Joanne
+
+-----
+From: Hafiz Ismail <hafiz.ismail@quillmere.example>
+Sent: Monday, 6 July 2026 14:10
+Subject: RE: H1 FY2026 close - where are we?
+
+On Quill Digital: active app clients grew from 9,100 in January to 11,071 in June, but
+digital advice subscriptions finished SGD 32,498.52 below budget. The March launch campaign was the
+big spend: Quill Digital marketing was SGD 65,217.28 in March against about SGD 33,834.85
+a month before it. I would rather we call that an investment, but I accept it sits in H1.
+
+Hafiz
+
+-----
+From: Marcus Tay <marcus.tay@quillmere.example>
+Sent: Monday, 6 July 2026 11:32
+Subject: RE: H1 FY2026 close - where are we?
+
+Close is locked and the approved Results Summary is in the Finance folder. Two confirmed drivers:
+1. Technology and licences: the Copilot and platform licence renewals stepped the monthly cost up from April.
+   Average SGD 160,836.36 a month Jan-Mar, SGD 188,454.05 Apr-Jun.
+2. Marketing: the Quill Digital launch campaign in March.
+Insurance commissions also came in SGD 140,729.60 under budget. I do not know why yet; Retail Planning
+to confirm. Please do not put a cause on that one until they do.
+
+Marcus
+
+-----
+From: Priya Nair <priya.nair@quillmere.example>
+Sent: Monday, 6 July 2026 09:15
+To: Daniel Rahman
+Cc: Marcus Tay; Hafiz Ismail; Grace Low; Joanne Koh
+Subject: H1 FY2026 close - where are we?
+
+Morning Daniel. Quick headline before the detail: net profit is about SGD 1.4m, roughly SGD 0.4m short of
+budget. Marcus will confirm the exact figures from the locked close. I am drafting the management report
+in Word today.
+
+Priya

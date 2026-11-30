@@ -1,0 +1,22 @@
+Lab 10: Create a Presentation Skill and an Interactive Deck from the Quillmere Template
+Copy-ready prompts and values. Paste each one where its first line says.
+All data is synthetic; Quillmere is fictitious.
+==============================================================================
+
+PROMPT 1
+------------------------------------------------------------------------------
+COPILOT CHAT - WORK:
+I am about to install the attached SKILL.md as a custom skill for Copilot in PowerPoint. Review it as a finance controller would. List any rule that is ambiguous, any rule that could let an invented number or an invented approval reach a board slide, and any missing check. Do not rewrite the file; give me a numbered list of findings.
+
+
+PROMPT 2
+------------------------------------------------------------------------------
+POWERPOINT - COPILOT:
+@quillmere-board-deck Build the H1 FY2026 board deck from /Quillmere-H1-Board-Report.docx for the board meeting of 24 July 2026. 9 slides. Sections: Results, Costs, Cash, Decision.
+
+
+PROMPT 3
+------------------------------------------------------------------------------
+POWERPOINT - COPILOT:
+Check the last slide of this presentation. Confirm both items are worded as proposals by management awaiting a board decision, that each names who proposes it, and that no sentence says or implies the board has approved anything. Quote any sentence that fails and suggest a correction.
+

@@ -1,0 +1,15 @@
+Payment Verification Policy PV-2026-03 - summary card (Quillmere Financial Planners; synthetic)
+Effective 1 March 2026. Owner: Daniel Rahman, CFO. Full policy: labs/_knowledge/Quillmere-Payment-Verification-Policy.docx
+
+Approval bands
+  Under SGD 10,000 ........ finance officer processes
+  SGD 10,000 to 50,000 .... Finance Manager approval
+  Over SGD 50,000 ......... CFO approval + call-back to the client's number on file
+
+Always
+  Any payee-account change: mandatory call-back to the number on file, whatever the amount.
+  A request over SGD 10,000 received only by email or phone is never processed on the email or call alone.
+  An approval request whose default outcome is pre-filled is not an approval. Defaults stay blank so inaction fails safe.
+
+In class: you are your own approver (the resolved approver is your own account). Every band resolves to you;
+in production the band decides who receives the approval card.

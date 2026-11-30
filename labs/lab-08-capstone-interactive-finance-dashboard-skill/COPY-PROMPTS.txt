@@ -1,0 +1,41 @@
+Lab 8: Capstone: Interactive Finance Dashboard with a Custom Excel Skill
+Copy-ready prompts. Paste each one where its first line says.
+All data is synthetic; Quillmere is fictitious.
+==============================================================================
+
+PROMPT 1
+------------------------------------------------------------------------------
+EXCEL - CHAT ONLY:
+I will paste a SKILL.md below. Review it as a finance controller would: list what it may create or change, what it must never change, how it proves its numbers and any instruction that is ambiguous. Do not build anything.
+[paste the whole SKILL.md here]
+
+
+PROMPT 2
+------------------------------------------------------------------------------
+EXCEL - CHAT ONLY:
+@quillmere-finance-dashboard Inspect this workbook. Confirm tblPnL, its row count, teams, months and the sums of actual and budget; read the tax rate and control totals on Control; confirm the selector cells Dashboard!B3 and B4 both read All. Report anything that does not match the skill before any edit.
+
+
+PROMPT 3
+------------------------------------------------------------------------------
+EXCEL - PLAN:
+@quillmere-finance-dashboard Build the H1 FY2026 performance dashboard for Quillmere: Team and Month selectors with All, KPI tiles for revenue, expenses, net profit and variance vs budget, three linked charts, a Variance sheet and a Checks sheet. Keep tblPnL and Control unchanged.
+
+
+PROMPT 4
+------------------------------------------------------------------------------
+EXCEL - CHAT ONLY:
+@quillmere-finance-dashboard With Team = Quill Digital and Month = All, list each KPI tile value and the totals of the three chart summaries on Dash_Data. Which of them should change when I change Month, and which should not?
+
+
+PROMPT 5
+------------------------------------------------------------------------------
+EXCEL - CHAT ONLY:
+@quillmere-finance-dashboard Explain the variance formula in tblVariance and the CHECK cell on the Variance sheet. Then list the three most adverse lines with their variance. For Insurance Commissions, say whether the workbook contains the cause; if it does not, say "to be confirmed".
+
+
+PROMPT 6
+------------------------------------------------------------------------------
+EXCEL - ALLOW EDITING:
+@quillmere-finance-dashboard Apply the updated skill to the existing dashboard. Replace only the outputs the change affects; do not create duplicate charts or sheets.
+

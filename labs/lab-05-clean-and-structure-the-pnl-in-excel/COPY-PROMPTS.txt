@@ -1,0 +1,40 @@
+Lab 5: Clean and Structure the P&L in Excel
+Copy-ready prompts. Paste each one where its first line says.
+All data is synthetic; Quillmere is fictitious.
+==============================================================================
+
+PROMPT 1
+------------------------------------------------------------------------------
+EXCEL - CHAT ONLY:
+Profile table tblGLRaw on the GL_Raw sheet without changing anything. Report: the row count; how many rows are exact duplicates of another row; how many rows have a blank amount_sgd; how many period values use a slash instead of a dash; how many team values have extra spaces or are all capitals; how many amount_sgd values contain a comma or the text "SGD". List the entry_id of each problem row.
+
+
+PROMPT 2
+------------------------------------------------------------------------------
+EXCEL - PLAN:
+Plan how to clean tblGLRaw into a new table named tblGL on a new sheet GL_Clean. Keep GL_Raw and Control unchanged. Rules: remove the 3 memo rows with no amount and the 6 exact duplicates (keep the first copy); convert period to a real Excel date on the first day of the month, formatted yyyy-mm; trim team names and use Title Case; convert amount_sgd to a number by removing "SGD " and thousands separators, keeping the minus sign; keep the columns entry_id, period, team, category, account, amount_sgd, source; sort by entry_id. Copy every removed row to a sheet named Removed with a reason column.
+
+
+PROMPT 3
+------------------------------------------------------------------------------
+EXCEL - ALLOW EDITING:
+Carry out the approved plan. Create sheet GL_Clean with one Excel table named tblGL that has 246 data rows and the columns entry_id, period, team, category, account, amount_sgd, source. period must be a date, amount_sgd must be a number formatted #,##0.00, and team must be one of Retail Planning, Private Wealth, Corporate Benefits or Quill Digital. Put the 9 removed rows on a sheet named Removed with a reason column. Do not edit GL_Raw or Control.
+
+
+PROMPT 4
+------------------------------------------------------------------------------
+EXCEL - CHAT ONLY:
+In tblGL, how many amount_sgd values are stored as text, how many period values are not dates, and how many distinct team names are there? List any team name that is not exactly Retail Planning, Private Wealth, Corporate Benefits or Quill Digital.
+
+
+PROMPT 5
+------------------------------------------------------------------------------
+EXCEL - ALLOW EDITING:
+Add a sheet named Checks. In rows 5 to 9 put these checks with columns Check, tblGL, Control, Difference, Status: row count of tblGL against Control!B5; revenue = SUMIFS of tblGL[amount_sgd] where category is Revenue against Control!B6; expenses = SUMIFS where category is Expense against Control!B7; profit before tax = SUM(tblGL[amount_sgd]) against Control!B8; number of unique entry_id values against Control!B5. Difference = tblGL minus Control. Status = PASS when the absolute difference is below 0.005, otherwise FAIL. Use formulas only, no typed results.
+
+
+PROMPT 6
+------------------------------------------------------------------------------
+EXCEL - CHAT ONLY:
+Write a five-line audit note for Marcus Tay, Financial Controller, describing how tblGL was produced from tblGLRaw: what was removed and why, what was converted, and how the result reconciles to the Control sheet. Use only figures that appear in the Checks sheet and the Removed sheet.
+

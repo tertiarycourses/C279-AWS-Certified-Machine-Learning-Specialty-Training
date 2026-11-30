@@ -1,0 +1,52 @@
+Lab 11: Generate Synthetic Data and Review Payment Requests for Fraud
+Copy-ready prompts and values. Paste each one where its first line says.
+All data is synthetic; Quillmere is fictitious.
+==============================================================================
+
+PROMPT 1
+------------------------------------------------------------------------------
+EXCEL - ALLOW EDITING:
+Create a new sheet named SyntheticClients with a table named tblSynthetic of 50 synthetic Quillmere clients that follows every constraint in the SyntheticSpec table on the Synthetic Spec sheet. Columns: ClientID, Name, AgeBand, Team, RiskProfile, PlatformBalanceSGD, PostalDistrict, JoinedYear. Use only the fictitious names 'Synthetic Client 001' to 'Synthetic Client 050'. Do not create NRIC numbers, phone numbers, emails or street addresses. Type the values in as fixed data, not random formulas.
+
+
+PROMPT 2
+------------------------------------------------------------------------------
+EXCEL - ALLOW EDITING:
+On the SyntheticClients sheet, to the right of tblSynthetic, add a small check table with formulas that count: rows in tblSynthetic; distinct ClientIDs; clients aged 65+ with RiskProfile Growth; Private Wealth clients with PlatformBalanceSGD under 250,000; clients in each AgeBand; JoinedYear values outside 2014-2026. Label each check and show PASS or FAIL against the constraint.
+
+
+PROMPT 3
+------------------------------------------------------------------------------
+COPILOT CHAT - WEB:
+Under Singapore's Personal Data Protection Act, why would a financial planning firm use synthetic client data instead of real client data to test a fraud-detection rule or train staff? What does the PDPC's 2024 guide on synthetic data generation say about re-identification risk? Cite pdpc.gov.sg.
+
+
+PROMPT 4
+------------------------------------------------------------------------------
+EXCEL - ALLOW EDITING:
+Add five calculated columns to the PaymentRequests table, using formulas that reference the table columns: Band (Under 10,000 / 10,000 to 50,000 / Over 50,000, where Over means AmountSGD greater than 50000); RF1_PayeeChange (TRUE when PayeeChanged is Yes); RF2_Over50k (TRUE when AmountSGD is greater than 50000); RF3_Split (TRUE when the same ClientID has two or more requests on the same Date, this request is under 10,000 and the requests for that ClientID and Date add up to 10,000 or more); RF4_TestAmount (TRUE when AmountSGD is less than 1.00). Do not change or sort the existing columns.
+
+
+PROMPT 5
+------------------------------------------------------------------------------
+EXCEL - ALLOW EDITING:
+Add a column AnyRedFlag to PaymentRequests that is TRUE when any of RF1_PayeeChange, RF2_Over50k, RF3_Split or RF4_TestAmount is TRUE. Then on the Checks sheet, below the existing checks, add formulas counting TRUE in each RF column, in AnyRedFlag, and the number of requests in each Band.
+
+
+PROMPT 6
+------------------------------------------------------------------------------
+EXCEL - CHAT ONLY:
+How many requests in PaymentRequests arrived by Email or Phone with AmountSGD over 10,000? List their RequestIDs and amounts. Under rule V1 in the PolicyPV202603 table, what must happen before each is processed?
+
+
+PROMPT 7
+------------------------------------------------------------------------------
+EXCEL - CHAT ONLY:
+For each PaymentRequests row where AnyRedFlag is TRUE, write one evidence line: RequestID, Date, ClientID, Type, AmountSGD to the cent, Channel, PayeeChanged, and which RF rules it breaks. For any RF3 pair, name the other request in the pair. Do not add opinions about the client.
+
+
+PROMPT 8
+------------------------------------------------------------------------------
+EXCEL - ALLOW EDITING:
+On the Checks sheet, create a clustered column chart of the number of red flags by rule (RF1 to RF4) from your count formulas. Title it "6 of 240 June requests must stop: payee changes lead". Place it beside the checks.
+

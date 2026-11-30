@@ -1,5 +1,36 @@
 # Courseware Changelog
 
+## v7.0 (deck) / v6.0 (LP, LG) / v7.0 (assessments) / v1.0 (FG, AP) — 30 November 2026
+
+Rebuilt the course on the approved Course Proposal's five learning units (6 hours each, plus the
+2-hour assessment) around one fictitious company, **Quillmere Financial Planners**.
+
+**Structure**
+- Days 1–2: Microsoft 365 Copilot in Word, Outlook, Excel and PowerPoint on Quillmere's H1 FY2026
+  finance work: a management report, CFO emails, P&L cleaning, cash flow and financial statement
+  analysis, a driver-based model, an interactive Excel dashboard built with a custom skill, and a
+  board deck made interactive with a custom presentation skill and the Quillmere template.
+- Days 3–4: Copilot Studio workflows and agents: a payment-request workflow with a fail-safe human
+  approval gate and a user acceptance test, a grounded client-service agent, email triage with
+  human review, an agent with a controlled tool, security settings and a risk register,
+  multi-agent orchestration, agent flows, publishing and Copilot Credits cost control.
+- 21 labs (was 12), each in its own folder with README, copy-ready prompts, data and an evidence
+  checklist. The last lab of each topic is a capstone (Labs 4, 8, 13, 17, 21).
+- One synthetic dataset: every figure reconciles to H1 FY2026 net profit SGD 1,381,767.31.
+- Deck redesigned to the house card layout; 242 slides with speaker notes; every lab has
+  overview, build steps, key prompts and a check slide, and each capstone a Case Study evidence slide.
+
+**Assessments**
+- Case Study v7.0 and Written Assessment v7.0: only the scenario name, the control total and the
+  lab numbers changed; task and question wording, K/A, marks and evidence are unchanged.
+- New answer keys built from the v7.0 papers word for word.
+
+**New documents**
+- Facilitator Guide and Assessment Plan v1.0 (trainer-only; not on GitHub).
+
+**Removed**
+- The twelve Northstar Finance labs and the v6.2 deck (archived).
+
 ## v6.2 (deck) / v5.2 (documents) — 27 September 2026
 
 - Fixed comparison tables that ran underneath their "When it matters" panel (the reference

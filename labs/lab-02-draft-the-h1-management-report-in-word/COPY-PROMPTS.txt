@@ -1,0 +1,43 @@
+Lab 2: Draft the H1 FY2026 Management Report in Word
+Copy-ready prompts. Paste each one where its first line says.
+All data is synthetic; Quillmere is fictitious.
+==============================================================================
+
+PROMPT 1
+------------------------------------------------------------------------------
+WORD - DRAFT WITH COPILOT:
+Goal: write the executive summary of Quillmere's H1 FY2026 management report, about 150 words.
+Context: the reader is Daniel Rahman, CFO; the board pre-read goes out this week.
+Source: /Quillmere-H1-FY2026-Results-Pack only.
+Expectations: state net profit, budget net profit and the variance in SGD to the cent; name only the causes listed in section 5 of the pack; mark any other movement "cause to be confirmed". Plain, direct sentences.
+
+
+PROMPT 2
+------------------------------------------------------------------------------
+WORD - DRAFT WITH COPILOT:
+From /Quillmere-H1-FY2026-Results-Pack, write section 2 "Results against budget": revenue, expenses, profit before tax, income tax and net profit, actual against budget, then the three largest adverse line variances. SGD to the cent. No causes beyond section 5 of the pack. Under 180 words.
+
+
+PROMPT 3
+------------------------------------------------------------------------------
+WORD - DRAFT WITH COPILOT:
+From /Quillmere-H1-FY2026-Results-Pack, write one paragraph on profit before tax by team for Retail Planning, Private Wealth, Corporate Benefits and Quill Digital: actual, budget and variance for each, in SGD to the cent.
+
+
+PROMPT 4
+------------------------------------------------------------------------------
+WORD - COPILOT:
+Rewrite the selected paragraph for a board reader: lead with the net profit and the variance, keep every figure exactly as written, and keep it under 120 words.
+
+
+PROMPT 5
+------------------------------------------------------------------------------
+WORD - COPILOT:
+List every number that appears in this document, in order, with the sentence or table it appears in. Then give a three-bullet summary of the report for the CFO. Do not change the document.
+
+
+PROMPT 6
+------------------------------------------------------------------------------
+WORD - COPILOT:
+Find every sentence in this document that claims a cause ("due to", "driven by", "because", "as a result of"). For each, say whether section 5 of /Quillmere-H1-FY2026-Results-Pack confirms that cause. Do not edit the document.
+

@@ -1,44 +1,130 @@
 {
+  "version": "v7.0",
+  "date": "30 November 2026",
+  "deck": "TGS-2026065050-Microsoft Copilot for Finance-Trainer-Slides-v7.0.pptx",
+  "slides": 242,
+  "sections": {
+    "admin_front": "1-15",
+    "overview": "16-21",
+    "topic_1": "22-63",
+    "topic_2": "64-105",
+    "topic_3": "106-152",
+    "topic_4": "153-194",
+    "topic_5": "195-235",
+    "closing": "236-242"
+  },
   "topics": {
-    "1": {
-      "start": 17,
-      "end": 54
-    },
-    "2": {
-      "start": 55,
-      "end": 135
-    },
-    "3": {
-      "start": 136,
-      "end": 168
-    },
-    "4": {
-      "start": 169,
-      "end": 231
-    },
-    "5": {
-      "start": 232,
-      "end": 260
-    },
-    "6": {
-      "start": 261,
-      "end": 299
-    }
+    "1": 22,
+    "2": 64,
+    "3": 106,
+    "4": 153,
+    "5": 195
   },
   "labs": {
-    "1": 49,
-    "2": 51,
-    "3": 53,
-    "4": 130,
-    "5": 132,
-    "6": 134,
-    "7": 165,
-    "8": 167,
-    "9": 228,
-    "10": 230,
-    "11": 259,
-    "12": 298
-  },
-  "legacy_source": {},
-  "slide_count": 308
+    "1": {
+      "first": 35,
+      "range": "35-38",
+      "slides": 4
+    },
+    "2": {
+      "first": 44,
+      "range": "44-47",
+      "slides": 4
+    },
+    "3": {
+      "first": 51,
+      "range": "51-54",
+      "slides": 4
+    },
+    "4": {
+      "first": 59,
+      "range": "59-63",
+      "slides": 5
+    },
+    "5": {
+      "first": 71,
+      "range": "71-74",
+      "slides": 4
+    },
+    "6": {
+      "first": 81,
+      "range": "81-84",
+      "slides": 4
+    },
+    "7": {
+      "first": 90,
+      "range": "90-93",
+      "slides": 4
+    },
+    "8": {
+      "first": 101,
+      "range": "101-105",
+      "slides": 5
+    },
+    "9": {
+      "first": 114,
+      "range": "114-117",
+      "slides": 4
+    },
+    "10": {
+      "first": 121,
+      "range": "121-124",
+      "slides": 4
+    },
+    "11": {
+      "first": 132,
+      "range": "132-135",
+      "slides": 4
+    },
+    "12": {
+      "first": 138,
+      "range": "138-141",
+      "slides": 4
+    },
+    "13": {
+      "first": 148,
+      "range": "148-152",
+      "slides": 5
+    },
+    "14": {
+      "first": 161,
+      "range": "161-164",
+      "slides": 4
+    },
+    "15": {
+      "first": 172,
+      "range": "172-175",
+      "slides": 4
+    },
+    "16": {
+      "first": 181,
+      "range": "181-184",
+      "slides": 4
+    },
+    "17": {
+      "first": 190,
+      "range": "190-194",
+      "slides": 5
+    },
+    "18": {
+      "first": 206,
+      "range": "206-209",
+      "slides": 4
+    },
+    "19": {
+      "first": 214,
+      "range": "214-217",
+      "slides": 4
+    },
+    "20": {
+      "first": 222,
+      "range": "222-225",
+      "slides": 4
+    },
+    "21": {
+      "first": 231,
+      "range": "231-235",
+      "slides": 5
+    }
+  }
 }

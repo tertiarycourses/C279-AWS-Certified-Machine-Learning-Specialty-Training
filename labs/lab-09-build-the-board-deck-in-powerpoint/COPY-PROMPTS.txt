@@ -1,0 +1,34 @@
+Lab 9: Build the H1 Board Deck in PowerPoint
+Copy-ready prompts and values. Paste each one where its first line says.
+All data is synthetic; Quillmere is fictitious.
+==============================================================================
+
+PROMPT 1
+------------------------------------------------------------------------------
+POWERPOINT - COPILOT:
+Create a board presentation of 8 to 10 slides from /Quillmere-H1-Board-Report.docx for the Quillmere board meeting of 24 July 2026. Use one slide per report section, write each headline as a claim with its number, and keep every figure exactly as written in the report, to the cent, in SGD. Add speaker notes on every slide naming the report section the content came from.
+
+
+PROMPT 2
+------------------------------------------------------------------------------
+POWERPOINT - COPILOT:
+Add a slide after the cost slides titled "Cash held at SGD 6,824,283.24". Using only section 5 of /Quillmere-H1-Board-Report.docx, show operating, investing and financing cash flow and the net change in cash, each to the cent. Do not calculate any new figure.
+
+
+PROMPT 3
+------------------------------------------------------------------------------
+POWERPOINT - COPILOT:
+Summarize this presentation in five bullet points. After each bullet, name the slide it comes from.
+
+
+PROMPT 4
+------------------------------------------------------------------------------
+POWERPOINT - COPILOT:
+Add speaker notes to all slides. For each slide write 2 to 3 sentences the CFO can say aloud, then a final line "Source: Quillmere H1 FY2026 Board Report, section <n>, as at 30 June 2026." Use only facts on the slide or in the report.
+
+
+PROMPT 5
+------------------------------------------------------------------------------
+POWERPOINT - COPILOT:
+Review every slide in this presentation. List any sentence that states or implies the board, a committee or a person approved, endorsed or decided something. For each, quote the sentence and propose wording that keeps it as a proposal.
+
