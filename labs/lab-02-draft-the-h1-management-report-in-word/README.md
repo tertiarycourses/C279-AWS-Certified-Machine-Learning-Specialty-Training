@@ -1,6 +1,6 @@
 # Lab 2: Draft the H1 FY2026 Management Report in Word
 
-**Topic 1 · Introduction to Generative AI and Its Foundations in Finance · 50 minutes · Day 1 · v7.0 · 30 November 2026**
+**Topic 1 · Introduction to Generative AI and Its Foundations in Finance · 50 minutes · Day 1 · v7.1 · 30 November 2026**
 
 Daniel Rahman needs the H1 FY2026 management report before the board pre-read goes out. You will draft it in Word with Copilot from the approved results pack, reshape it for a CFO, and then do the part no model does for you: tick every figure against the source workbook until net profit reads SGD 1,381,767.31 everywhere it appears.
 

@@ -1,6 +1,6 @@
 # Lab 7: Build a Driver-Based Financial Model and Scenarios
 
-**Topic 2 · Core Generative AI Models and Technologies · 50 minutes · Day 2 · v7.0 · 30 November 2026**
+**Topic 2 · Core Generative AI Models and Technologies · 50 minutes · Day 2 · v7.1 · 30 November 2026**
 
 If markets fall 10% and advice revenue per adviser slips 8%, Quillmere's H2 net profit drops from SGD 1,379,005.00 to SGD 572,685.28. Priya Nair, Finance Manager (FP&A), needs that number before the board meets, with every assumption on one sheet the CFO can challenge. You will have Copilot in Excel build the H2 FY2026 driver model, three scenarios, a sensitivity grid and the cash impact.
 

@@ -1,6 +1,6 @@
 # Lab 21: Capstone: Adoption Recommendation, Cost Model and Rollback Plan
 
-**Topic 5 · Future Trends and Innovations in Generative AI for Finance · 90 minutes · Day 4 · v7.0 · 30 November 2026**
+**Topic 5 · Future Trends and Innovations in Generative AI for Finance · 90 minutes · Day 4 · v7.1 · 30 November 2026**
 
 Quillmere closed H1 with SGD 6,824,283.24 in cash and a technology line already SGD 183,871.22 over budget. Daniel Rahman, the CFO, will not approve another AI cost on enthusiasm. You hand him one sheet: publish or not, at what monthly cost, with which cap, who watches it, which risk is left, who accepts that risk, and how you switch it all off in an hour.
 

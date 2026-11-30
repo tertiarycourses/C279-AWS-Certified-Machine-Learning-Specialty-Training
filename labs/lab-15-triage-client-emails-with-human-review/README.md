@@ -1,6 +1,6 @@
 # Lab 15: Triage Client Emails, Spot Deepfake Requests and Route to a Human
 
-**Topic 4 · Ethical, Legal, and Regulatory Considerations · 50 minutes · Day 3 · v7.0 · 30 November 2026**
+**Topic 4 · Ethical, Legal, and Regulatory Considerations · 50 minutes · Day 3 · v7.1 · 30 November 2026**
 
 In June 2026, 13 of Quillmere's 240 client payment requests, worth SGD 314,183.11, arrived by email or phone for more than SGD 10,000: exactly the requests the Payment Verification Policy says must never move on the message alone. You build `Lab 15 - Client Email Triage`, a workflow that reads every incoming client email, sorts it with a Classify node, handles the safe ones automatically and stops every payment instruction and suspected impersonation, including an urgent "CEO" voice-note transfer, at a Human review in Teams. The CFO cares because a cloned voice cannot pass a call-back to the number on file.
 

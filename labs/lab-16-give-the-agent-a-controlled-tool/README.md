@@ -1,6 +1,6 @@
 # Lab 16: Give the Agent a Controlled Tool: Log a Suspected Fraud Case
 
-**Topic 4 · Ethical, Legal, and Regulatory Considerations · 45 minutes · Day 3 · v7.0 · 30 November 2026**
+**Topic 4 · Ethical, Legal, and Regulatory Considerations · 45 minutes · Day 3 · v7.1 · 30 November 2026**
 
 Three of June's payment requests changed the payee's bank account, one of them for SGD 120,000 (PR-26131). When a colleague spots something like that, Quillmere wants a case logged in seconds, with a reference, and nothing else touched. You build `Lab 16 - Fraud Intake Agent` and give it exactly one tool, the workflow `Lab 16 - Log Suspected Fraud`, which adds one row to `FraudCaseLog` and returns a case reference. The CFO cares because an agent with no freeze, pay or refund tool cannot freeze, pay or refund, however persuasive the request.
 

@@ -1,6 +1,6 @@
 # Lab 5: Clean and Structure the P&L in Excel
 
-**Topic 2 · Core Generative AI Models and Technologies · 50 minutes · Day 1 · v7.0 · 30 November 2026**
+**Topic 2 · Core Generative AI Models and Technologies · 50 minutes · Day 1 · v7.1 · 30 November 2026**
 
 Six duplicate rows sit in Quillmere's H1 ledger extract. Leave them in and profit before tax reads SGD 2,070,998.33 instead of SGD 1,664,779.89: a 24.4% overstatement on the CFO's board pack. You will make Copilot in Excel find every fault, build one clean table and prove it to the cent against the trial balance.
 

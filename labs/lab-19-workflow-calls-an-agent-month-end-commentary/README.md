@@ -1,6 +1,6 @@
 # Lab 19: Workflow Calls an Agent: Month-End Commentary for Approval
 
-**Topic 5 · Future Trends and Innovations in Generative AI for Finance · 55 minutes · Day 4 · v7.0 · 30 November 2026**
+**Topic 5 · Future Trends and Innovations in Generative AI for Finance · 55 minutes · Day 4 · v7.1 · 30 November 2026**
 
 Quillmere's H1 net profit landed at SGD 1,381,767.31, SGD 389,922.33 short of budget, and the board wants two paragraphs explaining why. You build a workflow that hands the variance table to an agent, gets a draft back in about a minute, and then parks until a person says yes. The CFO gets fast commentary without a single unreviewed sentence reaching the board pack.
 

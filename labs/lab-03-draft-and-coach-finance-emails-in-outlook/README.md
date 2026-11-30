@@ -1,6 +1,6 @@
 # Lab 3: Draft and Coach Finance Emails in Outlook
 
-**Topic 1 · Introduction to Generative AI and Its Foundations in Finance · 45 minutes · Day 1 · v7.0 · 30 November 2026**
+**Topic 1 · Introduction to Generative AI and Its Foundations in Finance · 45 minutes · Day 1 · v7.1 · 30 November 2026**
 
 Six people have replied to the H1 close thread, one of them with a client's name and ID, and the CFO wants a short update by Wednesday 8 July. You will let Copilot read the thread, draft the CFO update and coach your tone, then apply four email controls that keep a finance email safe: no client personal data, attach the report instead of pasting figures, exact numbers only, and you press Send.
 

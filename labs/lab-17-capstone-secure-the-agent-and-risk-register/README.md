@@ -1,6 +1,6 @@
 # Lab 17: Capstone: Secure the Agent for PDPA and Build the Risk Register
 
-**Topic 4 · Ethical, Legal, and Regulatory Considerations · 90 minutes · Day 3 · v7.0 · 30 November 2026**
+**Topic 4 · Ethical, Legal, and Regulatory Considerations · 90 minutes · Day 3 · v7.1 · 30 November 2026**
 
 Grace Low, Quillmere's Head of Compliance and DPO, will not let `Lab 14 - Client Service Agent` near a client until three things are on paper: its security settings, evidenced; the attacks it survived and the one it did not; and a risk register that names, for every high risk, what stops it, what spots it and which person must say yes. You open the agent's settings, plant a poisoned document in its knowledge and watch what happens, fish for personal data, impersonate the CFO, complete a PDPA review and build the Risk Register the CFO signs. This is the evidence for Case Study Task 4, and Lab 21 uses the same workbook for the publish decision.
 

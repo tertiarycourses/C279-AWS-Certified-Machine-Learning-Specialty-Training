@@ -1,6 +1,6 @@
 # Lab 18: Orchestrate a Multi-Agent Client Review Pack
 
-**Topic 5 · Future Trends and Innovations in Generative AI for Finance · 60 minutes · Day 4 · v7.0 · 30 November 2026**
+**Topic 5 · Future Trends and Innovations in Generative AI for Finance · 60 minutes · Day 4 · v7.1 · 30 November 2026**
 
 Quillmere's 55 advisers owe about 15,200 clients an annual review, and each pack takes an adviser most of a morning. You build a four-agent team that researches client QFP-C11873, drafts the pack, runs a compliance check and then stops in front of a person. The CFO cares about one thing: nothing reaches a client that a licensed adviser has not approved.
 

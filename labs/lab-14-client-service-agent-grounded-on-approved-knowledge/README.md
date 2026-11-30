@@ -1,6 +1,6 @@
 # Lab 14: Build a Client Service Agent Grounded on Approved Knowledge
 
-**Topic 4 · Ethical, Legal, and Regulatory Considerations · 45 minutes · Day 3 · v7.0 · 30 November 2026**
+**Topic 4 · Ethical, Legal, and Regulatory Considerations · 45 minutes · Day 3 · v7.1 · 30 November 2026**
 
 Quillmere's Client Service team, led by Joanne Koh, fields the same questions from about 15,200 clients: what does the platform cost, where is my statement, how do I change my bank account. You build `Lab 14 - Client Service Agent`, an agent that answers only from six approved Quillmere documents, names its source, refuses to give investment advice or reveal anyone's data, and says "I don't have that" instead of guessing. The CFO cares because one invented fee or one leaked balance is a complaint, a PDPA breach and a story he has to explain to the board.
 

@@ -1,6 +1,14 @@
 # Courseware Changelog
 
-## v7.0 (deck) / v6.0 (LP, LG) / v7.0 (assessments) / v1.0 (FG, AP) — 30 November 2026
+## v7.1 (deck) / v6.1 (LP, LG) / v3.1 (FG, AP) — 30 November 2026
+
+- Trainer deck restyled in the Tertiary house design (ivory and charcoal slides, terracotta
+  accents, Cambria headings, icon cards), as used in Business Innovation with Agentic AI and
+  AI Agents. Content, slide order and the 242-slide count are unchanged.
+- Lesson Plan, Learner Guide, Facilitator Guide and Assessment Plan: slide references and the
+  Learner Guide figures updated to deck v7.1.
+
+## v7.0 (deck) / v6.0 (LP, LG) / v7.0 (assessments) / v3.0 (FG, AP) — 30 November 2026
 
 Rebuilt the course on the approved Course Proposal's five learning units (6 hours each, plus the
 2-hour assessment) around one fictitious company, **Quillmere Financial Planners**.
@@ -26,7 +34,7 @@ Rebuilt the course on the approved Course Proposal's five learning units (6 hour
 - New answer keys built from the v7.0 papers word for word.
 
 **New documents**
-- Facilitator Guide and Assessment Plan v1.0 (trainer-only; not on GitHub).
+- Facilitator Guide and Assessment Plan v3.0 (trainer-only; not on GitHub), rebuilt to the house standard with their 2024–2025 version history carried forward.
 
 **Removed**
 - The twelve Northstar Finance labs and the v6.2 deck (archived).

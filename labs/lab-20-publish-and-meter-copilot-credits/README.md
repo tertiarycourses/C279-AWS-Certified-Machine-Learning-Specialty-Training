@@ -1,6 +1,6 @@
 # Lab 20: Publish to Teams and Microsoft 365 Copilot, and Meter Copilot Credits
 
-**Topic 5 · Future Trends and Innovations in Generative AI for Finance · 40 minutes · Day 4 · v7.0 · 30 November 2026**
+**Topic 5 · Future Trends and Innovations in Generative AI for Finance · 40 minutes · Day 4 · v7.1 · 30 November 2026**
 
 Your Lab 14 Client Service Agent answers beautifully in Preview, where nobody at Quillmere will ever use it. You put it in Teams and Microsoft 365 Copilot, run real conversations, read what they cost, and turn that into a monthly Copilot Credits bill in SGD with a hard cap. The CFO signs a cost line only when it has a ceiling.
 

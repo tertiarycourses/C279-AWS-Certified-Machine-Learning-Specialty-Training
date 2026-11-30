@@ -84,14 +84,14 @@ Shared lab inputs: [finance dataset (CSV)](labs/_data/) · [approved Quillmere d
 
 ## Courseware package
 
-Current version: **deck v7.0 · Lesson Plan and Learner Guide v6.0 (30 November 2026)** — see the [changelog](courseware/CHANGELOG.md).
+Current version: **deck v7.1 · Lesson Plan and Learner Guide v6.1 (30 November 2026)** — see the [changelog](courseware/CHANGELOG.md).
 
 | Document | Editable | PDF |
 |---|---|---|
-| Trainer slides | [PPTX](courseware/TGS-2026065050-Microsoft%20Copilot%20for%20Finance-Trainer-Slides-v7.0.pptx) | [PDF](courseware/TGS-2026065050-Microsoft%20Copilot%20for%20Finance-Trainer-Slides-v7.0.pdf) |
-| Lesson Plan | [DOCX](courseware/LP-TGS-2026065050-Microsoft%20Copilot%20for%20Finance-Lesson-Plan-v6.0.docx) | [PDF](courseware/LP-TGS-2026065050-Microsoft%20Copilot%20for%20Finance-Lesson-Plan-v6.0.pdf) |
-| Learner Guide | [DOCX](courseware/LG-TGS-2026065050-Microsoft%20Copilot%20for%20Finance-Learner-Guide-v6.0.docx) | [PDF](courseware/LG-TGS-2026065050-Microsoft%20Copilot%20for%20Finance-Learner-Guide-v6.0.pdf) |
-| Learner Guide (Markdown) | [MD](courseware/LG-TGS-2026065050-Microsoft%20Copilot%20for%20Finance-Learner-Guide-v6.0.md) | — |
+| Trainer slides | [PPTX](courseware/TGS-2026065050-Microsoft%20Copilot%20for%20Finance-Trainer-Slides-v7.1.pptx) | [PDF](courseware/TGS-2026065050-Microsoft%20Copilot%20for%20Finance-Trainer-Slides-v7.1.pdf) |
+| Lesson Plan | [DOCX](courseware/LP-TGS-2026065050-Microsoft%20Copilot%20for%20Finance-Lesson-Plan-v6.1.docx) | [PDF](courseware/LP-TGS-2026065050-Microsoft%20Copilot%20for%20Finance-Lesson-Plan-v6.1.pdf) |
+| Learner Guide | [DOCX](courseware/LG-TGS-2026065050-Microsoft%20Copilot%20for%20Finance-Learner-Guide-v6.1.docx) | [PDF](courseware/LG-TGS-2026065050-Microsoft%20Copilot%20for%20Finance-Learner-Guide-v6.1.pdf) |
+| Learner Guide (Markdown) | [MD](courseware/LG-TGS-2026065050-Microsoft%20Copilot%20for%20Finance-Learner-Guide-v6.1.md) | — |
 
 ### Tools used
 

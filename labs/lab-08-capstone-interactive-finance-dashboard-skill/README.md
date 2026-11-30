@@ -1,6 +1,6 @@
 # Lab 8: Capstone: Interactive Finance Dashboard with a Custom Excel Skill
 
-**Topic 2 · Core Generative AI Models and Technologies · 65 minutes · Day 2 · v7.0 · 30 November 2026**
+**Topic 2 · Core Generative AI Models and Technologies · 65 minutes · Day 2 · v7.1 · 30 November 2026**
 
 Quillmere missed its H1 net profit budget by SGD 389,922.33. Technology and Licences alone ran SGD 183,871.22 over. Daniel Rahman wants a dashboard he can filter by team and month, and he wants it again every month without a 300-word brief. You will review and install a custom Excel skill, run it with one line, and prove every tile, chart and variance against the control total of SGD 1,381,767.31.
 

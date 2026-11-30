@@ -31,3 +31,6 @@ courseware/assets/ui/
 
 # every archive/ at any depth (superseded versions)
 archive/
+
+# FG/AP Drive ids (trainer-only links)
+**/pushed_links.json

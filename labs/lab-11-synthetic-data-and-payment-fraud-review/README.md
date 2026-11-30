@@ -1,6 +1,6 @@
 # Lab 11: Generate Synthetic Data and Review Payment Requests for Fraud
 
-**Topic 3 · Practical Applications and Case Studies · 65 minutes · Day 2 · v7.0 · 30 November 2026**
+**Topic 3 · Practical Applications and Case Studies · 65 minutes · Day 2 · v7.1 · 30 November 2026**
 
 In June 2026 Quillmere received 240 client payment requests worth SGD 2,061,105.71. Six of them should never be paid as submitted, including a SGD 120,000.00 withdrawal to a new bank account that arrived through an adviser. First you will make Copilot generate a synthetic client dataset you can share without touching PDPA, then you will turn Payment Verification Policy PV-2026-03 into rules Copilot applies to every row, and prove the rules catch exactly the six.
 

@@ -1,6 +1,6 @@
 # Lab 10: Create a Presentation Skill and an Interactive Deck from the Quillmere Template
 
-**Topic 3 · Practical Applications and Case Studies · 60 minutes · Day 2 · v7.0 · 30 November 2026**
+**Topic 3 · Practical Applications and Case Studies · 60 minutes · Day 2 · v7.1 · 30 November 2026**
 
 In Lab 9 you checked ten numbers by hand. Next quarter you will not have the time, so write the rules down once: a custom Copilot skill that always uses the Quillmere template, puts one claim in each headline and cites the source in the notes. Then turn the deck into something the board can navigate: a Summary Zoom agenda, "back to agenda" buttons, a live Excel chart and a decision slide.
 

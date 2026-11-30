@@ -1,6 +1,6 @@
 # Lab 9: Build the H1 Board Deck in PowerPoint
 
-**Topic 3 · Practical Applications and Case Studies · 50 minutes · Day 2 · v7.0 · 30 November 2026**
+**Topic 3 · Practical Applications and Case Studies · 50 minutes · Day 2 · v7.1 · 30 November 2026**
 
 The board meets on 24 July 2026 and the CFO wants ten slides, not a three-page report. Copilot in PowerPoint will turn the finished H1 Board Report into a first draft in under a minute. Your job is the part the board pays for: every one of the ten key figures on the slides must match the report to the cent, starting with net profit of SGD 1,381,767.31.
 

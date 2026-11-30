@@ -1,6 +1,6 @@
 # Lab 12: First Workflow: Log and Confirm Payment Requests
 
-**Topic 3 · Practical Applications and Case Studies · 35 minutes · Day 3 · v7.0 · 30 November 2026**
+**Topic 3 · Practical Applications and Case Studies · 35 minutes · Day 3 · v7.1 · 30 November 2026**
 
 Today a Quillmere client service officer retypes every payment request from an email into a spreadsheet, and the client hears nothing until someone remembers. In 35 minutes you build the replacement: a Microsoft Form triggers a Copilot Studio workflow that writes the request to the `PaymentLog` table first, then emails the requester a confirmation. Commit before you confirm: no client is ever told "we have it" about a request that was never recorded.
 

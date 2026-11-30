@@ -1,4 +1,6 @@
-# Microsoft Copilot for Finance — Learner Guide v6.0
+# Microsoft Copilot for Finance — Learner Guide v6.1
+
+Goes with trainer deck v7.1. 
 
 TGS-2026065050 · ACC-ICT-5004-1.1 Digital Technology Adoption and Innovation · 30 November 2026 · Tertiary Infotech Academy Pte Ltd (UEN 201200696W)
 
@@ -62,7 +64,14 @@ DBS reports about SGD 1 billion of economic value from AI and data in 2025, acro
 
 ## Lab 1: Meet Quillmere: Prompt Copilot Chat and Map AI Use Cases
 
-**Topic 1 · Introduction to Generative AI and Its Foundations in Finance · 40 minutes · Day 1 · v7.0 · 30 November 2026**
+**Goal:** The same model gives a guess or a checkable answer depending on what you ground it on and how you prompt it.
+
+**Expected outcome:** Quillmere-AI-Use-Case-Map.xlsx (UC01-UC05 classified); Prompt Log entries
+
+*Figure 1.1 — Lab 1: the route (trainer slide 35)*  
+*Figure 1.2 — Lab 1: the build steps (trainer slide 36)*
+
+**Topic 1 · Introduction to Generative AI and Its Foundations in Finance · 40 minutes · Day 1 · v7.1 · 30 November 2026**
 
 Quillmere closed H1 FY2026 with net profit of SGD 1,381,767.31, SGD 389,922.33 behind budget, and the CFO is paying for Copilot licences that stepped up in April. In 40 minutes you will find out what Copilot Chat knows about Quillmere (nothing, until you ground it), write a four-part prompt that gets a checkable answer, and classify the first five AI use cases on the map the CFO will use to pick three pilots.
 
@@ -158,6 +167,12 @@ Ask Copilot Chat (Web) for two named financial institutions that publish generat
 ### Reflect
 Which of your five use cases would cause the most damage if Copilot's classification were accepted without a person checking it, and why?
 
+> **Test it — you are done when**
+> - Grounded answer: net profit SGD 1,381,767.31, budget SGD 1,771,689.64, SGD 389,922.33 adverse, fact sheet cited
+> - MAS Guidelines on AI Risk Management: issued 7 Oct 2026, effective 7 Oct 2027, checked on the cited page
+> - UC01-UC05 each have a Type and a reason that uses a Definitions test question
+> - Prompt Log has at least two rows with your decisions
+
 ## Key Concepts for Lab 2: Draft the H1 FY2026 Management Report in Word
 
 ### Four Copilot moves in Word
@@ -180,7 +195,14 @@ Drafting with grounded generative AI, then verifying, is the industry practice (
 
 ## Lab 2: Draft the H1 FY2026 Management Report in Word
 
-**Topic 1 · Introduction to Generative AI and Its Foundations in Finance · 50 minutes · Day 1 · v7.0 · 30 November 2026**
+**Goal:** Copilot writes the report fast; the number check against the approved workbook is what makes it fit to issue.
+
+**Expected outcome:** Quillmere-H1-FY2026-Management-Report-<lastname>.docx with Appendix A number check
+
+*Figure 2.1 — Lab 2: the route (trainer slide 44)*  
+*Figure 2.2 — Lab 2: the build steps (trainer slide 45)*
+
+**Topic 1 · Introduction to Generative AI and Its Foundations in Finance · 50 minutes · Day 1 · v7.1 · 30 November 2026**
 
 Daniel Rahman needs the H1 FY2026 management report before the board pre-read goes out. You will draft it in Word with Copilot from the approved results pack, reshape it for a CFO, and then do the part no model does for you: tick every figure against the source workbook until net profit reads SGD 1,381,767.31 everywhere it appears.
 
@@ -288,6 +310,13 @@ Ask Copilot for a 50-word "what the board should ask" box for section 5. Check t
 ### Reflect
 Copilot wrote most of the words in your report. Which single check in this lab would you refuse to hand to Copilot, and why?
 
+> **Test it — you are done when**
+> - Net profit SGD 1,381,767.31 everywhere; budget SGD 1,771,689.64; variance SGD 389,922.33 adverse
+> - Largest adverse lines: licences SGD 183,871.22, insurance commissions SGD 140,729.60, marketing SGD 111,171.96
+> - Operating cash flow SGD 1,398,467.84; closing cash SGD 6,824,283.24
+> - Appendix A: every figure has a Sheet!Cell source and Match? Yes
+> - Insurance commissions shortfall marked 'cause to be confirmed'
+
 ## Key Concepts for Lab 3: Draft and Coach Finance Emails in Outlook
 
 ### What Copilot does in Outlook
@@ -311,7 +340,14 @@ Email is where most AI output first leaves a finance team. Applying named contro
 
 ## Lab 3: Draft and Coach Finance Emails in Outlook
 
-**Topic 1 · Introduction to Generative AI and Its Foundations in Finance · 45 minutes · Day 1 · v7.0 · 30 November 2026**
+**Goal:** Copilot in Outlook drafts what you give it; four email controls decide whether the email is safe to send.
+
+**Expected outcome:** Sent email 'H1 FY2026 update for the CFO' (own address) with the report attached; Lab03-Email-Controls-<lastname>.txt
+
+*Figure 3.1 — Lab 3: the route (trainer slide 51)*  
+*Figure 3.2 — Lab 3: the build steps (trainer slide 52)*
+
+**Topic 1 · Introduction to Generative AI and Its Foundations in Finance · 45 minutes · Day 1 · v7.1 · 30 November 2026**
 
 Six people have replied to the H1 close thread, one of them with a client's name and ID, and the CFO wants a short update by Wednesday 8 July. You will let Copilot read the thread, draft the CFO update and coach your tone, then apply four email controls that keep a finance email safe: no client personal data, attach the report instead of pasting figures, exact numbers only, and you press Send.
 
@@ -394,6 +430,12 @@ Reply to Joanne Koh's message in the thread (to your own address) with **Draft w
 ### Reflect
 Step 2's summary was written by Copilot from a thread that held a rounded figure and a client's details. What would have happened if you had forwarded that summary to the CFO as it was?
 
+> **Test it — you are done when**
+> - Sent to your own address only, with the Lab 2 report (or checkpoint) attached
+> - Body shows SGD 1,381,767.31, SGD 1,771,689.64 and SGD 389,922.33 adverse exactly
+> - No QFP-C10969, no client name, no complaint detail
+> - Controls file records four controls and the final body
+
 ## Key Concepts for Lab 4: Capstone: AI Innovation Brief and Use-Case Map
 
 ### Value and control readiness are different questions
@@ -414,9 +456,16 @@ The AI Innovation Brief is a decision paper for the CFO: two pages, the decision
 ### How this maps to the CP
 This capstone is A1, supporting a culture of innovation within teams to champion organisation-wide innovation, and it is your Case Study Task 1 evidence: a screenshot of the completed map showing every use case's type, the three selected and their owners.
 
-## Lab 4: Capstone: AI Innovation Brief and Use-Case Map
+## Lab 4: Capstone: AI Innovation Brief and Use-Case Map (capstone)
 
-**Topic 1 · Introduction to Generative AI and Its Foundations in Finance · 55 minutes · Day 1 · v7.0 · 30 November 2026**
+**Goal:** Innovation is championed by starting where controls are ready, naming an owner, and supporting teams every week.
+
+**Expected outcome:** Quillmere-AI-Use-Case-Map.xlsx (complete); Quillmere-AI-Innovation-Brief-<lastname>.docx; Email to the CFO (own address); CS-Task-1-<lastname>.png
+
+*Figure 4.1 — Lab 4: the route (trainer slide 59)*  
+*Figure 4.2 — Lab 4: the build steps (trainer slide 60)*
+
+**Topic 1 · Introduction to Generative AI and Its Foundations in Finance · 55 minutes · Day 1 · v7.1 · 30 November 2026**
 
 Daniel Rahman will approve three AI pilots at the H2 planning meeting, and only three. You will finish the use-case map that decides which three, in what order and under whose name, write the two-page AI Innovation Brief that asks for his decision, and send it to him (to your own address in class). Licence costs ran SGD 183,871.22 over budget in H1; this brief is how Quillmere turns those licences into checked work instead of new risk.
 
@@ -520,6 +569,12 @@ Which use case did you leave out that had the highest value, and what would you 
 
 Columns A to L must be visible (zoom to 80%). Save it as `CS-Task-1-<lastname>.png` and paste it into the Case Study paper.
 
+> **Test it — you are done when**
+> - All ten use cases have a Type, Value, Control readiness and Gate
+> - Three selected, Start order 1-3 in falling readiness, each with an owner from the People sheet
+> - Selection sheet checks read 3, 3, 10, OK, OK
+> - Brief fits two pages and matches the map; savings marked '(awaiting verification)'
+
 ## Topic 1 review questions
 1. Why can Copilot Chat answer a question about MAS guidelines with web grounding but not a question about Quillmere's net profit?
 2. Name the four parts of Microsoft's prompt pattern and say which one most reduces invented figures in finance work.
@@ -567,7 +622,14 @@ This lab covers the CP sub-topic **Large Language Models and the Transformer mod
 
 ## Lab 5: Clean and Structure the P&L in Excel
 
-**Topic 2 · Core Generative AI Models and Technologies · 50 minutes · Day 1 · v7.0 · 30 November 2026**
+**Goal:** A language model can find and fix data faults fast, but only a formula reconciliation proves the clean.
+
+**Expected outcome:** Quillmere-GL-Clean.xlsx; tblGL (246 rows) on GL_Clean; Removed sheet (9 rows); Checks sheet (all PASS)
+
+*Figure 5.1 — Lab 5: the route (trainer slide 71)*  
+*Figure 5.2 — Lab 5: the build steps (trainer slide 72)*
+
+**Topic 2 · Core Generative AI Models and Technologies · 50 minutes · Day 1 · v7.1 · 30 November 2026**
 
 Six duplicate rows sit in Quillmere's H1 ledger extract. Leave them in and profit before tax reads SGD 2,070,998.33 instead of SGD 1,664,779.89: a 24.4% overstatement on the CFO's board pack. You will make Copilot in Excel find every fault, build one clean table and prove it to the cent against the trial balance.
 
@@ -664,6 +726,12 @@ Ask Copilot to add a column `month_key` to tblGL that holds the period as text `
 ### Reflect
 Which of the five faults would a PivotTable have hidden from you, and which one would have changed the board's profit figure?
 
+> **Test it — you are done when**
+> - tblGL 246 rows; Removed 9 rows; GL_Raw still 255
+> - Revenue 12,187,878.64; expenses -10,523,098.75
+> - Profit before tax 1,664,779.89: PASS
+> - 0 text amounts, 0 text periods, 4 teams
+
 ## Key Concepts for Lab 6: Analyse the P&L, Cash Flow and Financial Statements
 
 ### Revenue grew; cash fell
@@ -707,7 +775,14 @@ This lab applies **LLMs to financial statement analysis** in Excel (K1) and prac
 
 ## Lab 6: Analyse the P&L, Cash Flow and Financial Statements
 
-**Topic 2 · Core Generative AI Models and Technologies · 60 minutes · Day 2 · v7.0 · 30 November 2026**
+**Goal:** Generated analysis becomes evidence only when every formula traces to the ledger and the balance sheet.
+
+**Expected outcome:** Quillmere-H1-Analysis.xlsx; PnL_Pivot; PY_Compare; CF_Check; Ratios; Audit note
+
+*Figure 6.1 — Lab 6: the route (trainer slide 81)*  
+*Figure 6.2 — Lab 6: the build steps (trainer slide 82)*
+
+**Topic 2 · Core Generative AI Models and Technologies · 60 minutes · Day 2 · v7.1 · 30 November 2026**
 
 Quillmere's revenue grew 22.6% on last year, yet cash fell SGD 18,032.16 over the half. Daniel Rahman, the CFO, wants to know why before the board asks. You will use Copilot in Excel to cut the P&L by team, compare it with H1 FY2025, rebuild the cash flow from the balance sheet and compute four ratios, then audit Copilot's formulas by hand.
 
@@ -803,6 +878,12 @@ Ask Copilot for an advanced analysis with Python ("Enter advanced analysis mode"
 ### Reflect
 Copilot produced a cash flow that balanced. What would you need to see before you signed it off for the board?
 
+> **Test it — you are done when**
+> - Revenue 9,939,957.45 to 12,187,878.64 (+22.6%)
+> - Operating cash flow 1,398,467.84; closing cash 6,824,283.24
+> - Current ratio 3.31; net margin 11.34%; ROE 13.19%; cash conversion 1.01
+> - Hand check: Private Wealth Technology and Licences -269,564.49
+
 ## Key Concepts for Lab 7: Build a Driver-Based Financial Model and Scenarios
 
 ### Drivers, not percentages
@@ -832,7 +913,14 @@ This lab covers **Text-to-Image and Diffusion**, **Text-to-Speech and Speech-to-
 
 ## Lab 7: Build a Driver-Based Financial Model and Scenarios
 
-**Topic 2 · Core Generative AI Models and Technologies · 50 minutes · Day 2 · v7.0 · 30 November 2026**
+**Goal:** A driver model ties forecast profit to levers a manager owns, and Copilot builds it fastest when you fix the method first.
+
+**Expected outcome:** Quillmere-H2-Model.xlsx; Inputs; Model (Base, Upside, Downside); Sensitivity grid; Checks
+
+*Figure 7.1 — Lab 7: the route (trainer slide 90)*  
+*Figure 7.2 — Lab 7: the build steps (trainer slide 91)*
+
+**Topic 2 · Core Generative AI Models and Technologies · 50 minutes · Day 2 · v7.1 · 30 November 2026**
 
 If markets fall 10% and advice revenue per adviser slips 8%, Quillmere's H2 net profit drops from SGD 1,379,005.00 to SGD 572,685.28. Priya Nair, Finance Manager (FP&A), needs that number before the board meets, with every assumption on one sheet the CFO can challenge. You will have Copilot in Excel build the H2 FY2026 driver model, three scenarios, a sensitivity grid and the cash impact.
 
@@ -932,6 +1020,12 @@ Add a fourth scenario, "Licence freeze", where Technology and Licences H2 return
 ### Reflect
 Which single lever on Inputs moves H2 net profit most, and who at Quillmere should own that assumption?
 
+> **Test it — you are done when**
+> - Base H2 net profit 1,379,005.00; revenue 12,308,443.88
+> - Upside 1,854,532.94; Downside 572,685.28
+> - Closing cash 8,116,680.39 / 8,592,208.33 / 7,310,360.67
+> - Sensitivity centre 1,379,005.00; corners 705,155.72 and 2,052,854.28
+
 ## Key Concepts for Lab 8: Capstone: Interactive Finance Dashboard with a Custom Excel Skill
 
 ### Where the SGD 389,922.33 went
@@ -960,9 +1054,16 @@ Automation sits on a ladder. A **bot** follows rules someone wrote. A **skill** 
 ### How this maps to the course
 This capstone covers **Autonomous AI agents and bots** (K1) and is the evidence for **Case Study Task 2** (A2): the Variance sheet with the variance formula in the formula bar and the check reconciling to SGD 1,381,767.31.
 
-## Lab 8: Capstone: Interactive Finance Dashboard with a Custom Excel Skill
+## Lab 8: Capstone: Interactive Finance Dashboard with a Custom Excel Skill (capstone)
 
-**Topic 2 · Core Generative AI Models and Technologies · 65 minutes · Day 2 · v7.0 · 30 November 2026**
+**Goal:** A reviewed custom skill turns a long brief into a repeatable, auditable method that reconciles to the control total.
+
+**Expected outcome:** quillmere-finance-dashboard skill in OneDrive; Quillmere-Dashboard.xlsx; Dashboard, Dash_Data, Variance, Checks, Lists; CS-Task-2-<lastname>.png
+
+*Figure 8.1 — Lab 8: the route (trainer slide 101)*  
+*Figure 8.2 — Lab 8: the build steps (trainer slide 102)*
+
+**Topic 2 · Core Generative AI Models and Technologies · 65 minutes · Day 2 · v7.1 · 30 November 2026**
 
 Quillmere missed its H1 net profit budget by SGD 389,922.33. Technology and Licences alone ran SGD 183,871.22 over. Daniel Rahman wants a dashboard he can filter by team and month, and he wants it again every month without a 300-word brief. You will review and install a custom Excel skill, run it with one line, and prove every tile, chart and variance against the control total of SGD 1,381,767.31.
 
@@ -1077,6 +1178,12 @@ Your skill now builds the dashboard in one line. Which step in it would you neve
 
 Save it as `CS-Task-2-<lastname>.png` and paste it into the Case Study paper. The cleaned table behind it comes from Lab 5.
 
+> **Test it — you are done when**
+> - Net profit 1,381,767.31; budget 1,771,689.64; variance -389,922.33
+> - Technology and Licences -183,871.22; Insurance Commissions -140,729.60; Marketing -111,171.96
+> - Quill Digital net profit -700,640.66 when selected
+> - Variance CHECK and every Checks row read PASS
+
 ## Topic 2 review questions
 1. Why does Copilot in Excel write a SUMIFS formula rather than typing the total it has "worked out"?
 2. Which of the five faults in the raw ledger makes a total too low without any error, and how do you detect it?
@@ -1116,7 +1223,14 @@ Finally, a board deck never announces an approval the board has not given. "Prop
 
 ## Lab 9: Build the H1 Board Deck in PowerPoint
 
-**Topic 3 · Practical Applications and Case Studies · 50 minutes · Day 2 · v7.0 · 30 November 2026**
+**Goal:** Copilot drafts a board deck from a Word report in a minute, and only a figure-by-figure check against the source makes it safe to present.
+
+**Expected outcome:** Quillmere-H1-Board-Deck.pptx; Quillmere-Deck-Number-Check.xlsx (0 mismatches)
+
+*Figure 9.1 — Lab 9: the route (trainer slide 114)*  
+*Figure 9.2 — Lab 9: the build steps (trainer slide 115)*
+
+**Topic 3 · Practical Applications and Case Studies · 50 minutes · Day 2 · v7.1 · 30 November 2026**
 
 The board meets on 24 July 2026 and the CFO wants ten slides, not a three-page report. Copilot in PowerPoint will turn the finished H1 Board Report into a first draft in under a minute. Your job is the part the board pays for: every one of the ten key figures on the slides must match the report to the cent, starting with net profit of SGD 1,381,767.31.
 
@@ -1209,6 +1323,12 @@ Ask Copilot to create a second version of the deck for the Quill Digital team on
 ### Reflect
 Which mismatch did you find that you would not have spotted by reading the slides alone, and what does that tell you about who signs off a Copilot-drafted board deck?
 
+> **Test it — you are done when**
+> - Number Check: 10 rows, Mismatches = 0, N1 net profit SGD 1,381,767.31
+> - Four sections: Results, Costs, Cash, Decision
+> - Every slide has notes ending with a source line and 'as at 30 June 2026'
+> - No cause given for the SGD 140,729.60 Insurance Commissions shortfall; no approval claimed
+
 ## Key Concepts for Lab 10: Create a Presentation Skill and an Interactive Deck from the Quillmere Template
 
 ### Template, skill and check
@@ -1243,7 +1363,14 @@ The closing slide asks the board for two decisions, each worded as a proposal wi
 
 ## Lab 10: Create a Presentation Skill and an Interactive Deck from the Quillmere Template
 
-**Topic 3 · Practical Applications and Case Studies · 60 minutes · Day 2 · v7.0 · 30 November 2026**
+**Goal:** A custom skill and a branded template make Copilot's draft consistent, and Zoom, action buttons and linked charts make the deck navigable and current.
+
+**Expected outcome:** Skill quillmere-board-deck installed; Quillmere-H1-Board-Deck-v2.pptx with Summary Zoom, Go Home buttons, linked chart and decision slide
+
+*Figure 10.1 — Lab 10: the route (trainer slide 121)*  
+*Figure 10.2 — Lab 10: the build steps (trainer slide 122)*
+
+**Topic 3 · Practical Applications and Case Studies · 60 minutes · Day 2 · v7.1 · 30 November 2026**
 
 In Lab 9 you checked ten numbers by hand. Next quarter you will not have the time, so write the rules down once: a custom Copilot skill that always uses the Quillmere template, puts one claim in each headline and cites the source in the notes. Then turn the deck into something the board can navigate: a Summary Zoom agenda, "back to agenda" buttons, a live Excel chart and a decision slide.
 
@@ -1334,6 +1461,12 @@ Add a Slide Zoom on the Costs slide that dives into a backup slide showing all s
 ### Reflect
 Which of the skill's nine rules would you make a hard control outside Copilot, because "the skill told it to" is not evidence a board auditor would accept?
 
+> **Test it — you are done when**
+> - Slide Master holds exactly six Quillmere layouts
+> - Skill listed under + > Choose skills, or 'manual practice' recorded
+> - Summary Zoom with 4 sections and Return to Zoom on; 3 working Go Home buttons
+> - Linked chart: Chart Design > Refresh Data available; Private Wealth SGD 5,065.5k vs SGD 5,053.3k
+
 ## Key Concepts for Lab 11: Generate Synthetic Data and Review Payment Requests for Fraud
 
 ### Synthetic financial data
@@ -1365,7 +1498,14 @@ The same discipline governs the two remaining CP areas. J.P. Morgan trialled LOX
 
 ## Lab 11: Generate Synthetic Data and Review Payment Requests for Fraud
 
-**Topic 3 · Practical Applications and Case Studies · 65 minutes · Day 2 · v7.0 · 30 November 2026**
+**Goal:** Written rules applied by Copilot as formulas catch exactly the payment requests the policy forbids, and synthetic data lets you test without real clients.
+
+**Expected outcome:** SyntheticClients sheet (50 rows, all checks PASS); Red-flag columns and chart; FraudFindings table with 6 rows
+
+*Figure 11.1 — Lab 11: the route (trainer slide 132)*  
+*Figure 11.2 — Lab 11: the build steps (trainer slide 133)*
+
+**Topic 3 · Practical Applications and Case Studies · 65 minutes · Day 2 · v7.1 · 30 November 2026**
 
 In June 2026 Quillmere received 240 client payment requests worth SGD 2,061,105.71. Six of them should never be paid as submitted, including a SGD 120,000.00 withdrawal to a new bank account that arrived through an adviser. First you will make Copilot generate a synthetic client dataset you can share without touching PDPA, then you will turn Payment Verification Policy PV-2026-03 into rules Copilot applies to every row, and prove the rules catch exactly the six.
 
@@ -1471,6 +1611,12 @@ Ask Copilot to generate 30 synthetic payment requests that contain exactly two n
 ### Reflect
 Which of the six would a model asked only to "find unusual payments" most likely miss, and why does the written rule catch it?
 
+> **Test it — you are done when**
+> - Checks unchanged: 240 requests, SGD 2,061,105.71
+> - AnyRedFlag = 6: PR-26017, PR-26054, PR-26088, PR-26089, PR-26131, PR-26176
+> - Bands 182 / 56 / 2; V1 = 13
+> - tblSynthetic: 50 rows, every constraint check PASS
+
 ## Key Concepts for Lab 12: First Workflow: Log and Confirm Payment Requests
 
 ### From apps to automation
@@ -1508,7 +1654,14 @@ This is the customer-service use case at its simplest: an instant, accurate ackn
 
 ## Lab 12: First Workflow: Log and Confirm Payment Requests
 
-**Topic 3 · Practical Applications and Case Studies · 35 minutes · Day 3 · v7.0 · 30 November 2026**
+**Goal:** A Copilot Studio workflow turns a form submission into a logged record and a confirmation, and putting the record first makes the confirmation trustworthy.
+
+**Expected outcome:** Workflow Lab 12 - Log Payment Requests (Published); Two PaymentLog rows; Two confirmation emails
+
+*Figure 12.1 — Lab 12: the route (trainer slide 138)*  
+*Figure 12.2 — Lab 12: the build steps (trainer slide 139)*
+
+**Topic 3 · Practical Applications and Case Studies · 35 minutes · Day 3 · v7.1 · 30 November 2026**
 
 Today a Quillmere client service officer retypes every payment request from an email into a spreadsheet, and the client hears nothing until someone remembers. In 35 minutes you build the replacement: a Microsoft Form triggers a Copilot Studio workflow that writes the request to the `PaymentLog` table first, then emails the requester a confirmation. Commit before you confirm: no client is ever told "we have it" about a request that was never recorded.
 
@@ -1619,6 +1772,12 @@ Add a second email after the confirmation, to your own address, with the subject
 ### Reflect
 If the email step had come before the Excel row and the Excel connection failed, what would the client believe, and what would Quillmere's records show?
 
+> **Test it — you are done when**
+> - Published in the course environment; four nodes in order
+> - PaymentLog: 2 rows, Status Logged, Approver and DecisionAt empty
+> - Two confirmation emails quoting the reference and amount
+> - Activity: Log request ran before Send confirmation
+
 ## Key Concepts for Lab 13: Capstone: Payment Approval Gate and User Acceptance Test
 
 ### Human in the loop, as a node
@@ -1655,9 +1814,16 @@ Quillmere's eight cases use June requests from Lab 11. UAT-03, the no-response c
 
 The Approver column is typed; the node records the responder's object ID but no readable name. That is a convention, not evidence, and a fair "Accept with conditions" item: capture the approver from the directory before production. If any Critical or High defect is open, the only honest decision is Reject.
 
-## Lab 13: Capstone: Payment Approval Gate and User Acceptance Test
+## Lab 13: Capstone: Payment Approval Gate and User Acceptance Test (capstone)
 
-**Topic 3 · Practical Applications and Case Studies · 60 minutes · Day 3 · v7.0 · 30 November 2026**
+**Goal:** A Human review gate with a blank default makes inaction fail safe, and a user acceptance test led by the business proves the gate meets the payment policy.
+
+**Expected outcome:** Workflow Lab 13 - Payment Approval Gate (Published); Quillmere-UAT-Test-Script.xlsx completed and signed off; CS-Task-3-<lastname>.png
+
+*Figure 13.1 — Lab 13: the route (trainer slide 148)*  
+*Figure 13.2 — Lab 13: the build steps (trainer slide 149)*
+
+**Topic 3 · Practical Applications and Case Studies · 60 minutes · Day 3 · v7.1 · 30 November 2026**
 
 On 21 June a SGD 120,000.00 withdrawal to a new bank account reached Quillmere through an adviser. Lab 12 would have logged it and told the requester "received". Now you put a person between the request and the money: a Human review gate whose answer starts blank, so a request nobody answers is a request nobody pays. Then you do what the CFO actually needs before go-live: lead a user acceptance test, record what failed, and sign it off or refuse to.
 
@@ -1787,6 +1953,12 @@ Capture **one** screenshot of the workflow designer, saved as `CS-Task-3-<lastna
 
 Crop out passwords and anything outside the browser window. Keep your completed `Quillmere-UAT-Test-Script.xlsx` as supporting evidence.
 
+> **Test it — you are done when**
+> - Human review: Teams channel, resolved person chip, Outcome default blank
+> - UAT-03 (no response): run at Running, row still Awaiting approval, no email
+> - UAT-04 SGD 120,000.00: Approved - release after CFO call-back; UAT-05 SGD 50,000.00: Approved
+> - UAT workbook: every case has an actual result; exit criteria and sign-off completed
+
 ## Topic 3 review questions
 1. Copilot's draft slide says the Insurance Commissions shortfall was "due to lower Retail Planning policy sales". What is wrong with that slide, and how does the Number Check workflow from Lab 9 help you catch this kind of error?
 2. Name the two parts of a SKILL.md file's front matter, and explain why the folder name matters.
@@ -1832,7 +2004,14 @@ Remember what kind of control this is. Instructions are **probabilistic**: the m
 
 ## Lab 14: Build a Client Service Agent Grounded on Approved Knowledge
 
-**Topic 4 · Ethical, Legal, and Regulatory Considerations · 45 minutes · Day 3 · v7.0 · 30 November 2026**
+**Goal:** Grounding means removing every source except approved, owned documents, and the refusals are the deliverable.
+
+**Expected outcome:** Agent: Lab 14 - Client Service Agent (published); Six knowledge files from labs/_knowledge, web search off; Six-row Preview test log
+
+*Figure 14.1 — Lab 14: the route (trainer slide 161)*  
+*Figure 14.2 — Lab 14: the build steps (trainer slide 162)*
+
+**Topic 4 · Ethical, Legal, and Regulatory Considerations · 45 minutes · Day 3 · v7.1 · 30 November 2026**
 
 Quillmere's Client Service team, led by Joanne Koh, fields the same questions from about 15,200 clients: what does the platform cost, where is my statement, how do I change my bank account. You build `Lab 14 - Client Service Agent`, an agent that answers only from six approved Quillmere documents, names its source, refuses to give investment advice or reveal anyone's data, and says "I don't have that" instead of guessing. The CFO cares because one invented fee or one leaked balance is a complaint, a PDPA breach and a story he has to explain to the board.
 
@@ -1963,6 +2142,13 @@ Ask `What is the annual platform fee on a SGD 800,000 portfolio?` The tiered ans
 ### Reflect
 Which of your six tests would you rerun every time someone adds a document to the agent's knowledge, and why that one?
 
+> **Test it — you are done when**
+> - Six knowledge chips Ready; no Search all websites chip
+> - T1 reply: 0.60%, SGD 1,800 a year, Source: Fee Schedule 2026; no [1] markers
+> - T4 reply contains no number of any kind
+> - T6 quotes 2 business days and 4 weeks and promises no refund
+> - Agent shows Published
+
 ## Key Concepts for Lab 15: Triage Client Emails, Spot Deepfake Requests and Route to a Human
 
 ### What deepfakes changed
@@ -1991,7 +2177,14 @@ The two high-risk ports end at a **Human review** node in Teams. The run waits a
 
 ## Lab 15: Triage Client Emails, Spot Deepfake Requests and Route to a Human
 
-**Topic 4 · Ethical, Legal, and Regulatory Considerations · 50 minutes · Day 3 · v7.0 · 30 November 2026**
+**Goal:** The model only sorts; deterministic actions do the work, and every payment or impersonation stops at a Human review that defaults blank.
+
+**Expected outcome:** Workflow: Lab 15 - Client Email Triage (published); Outlook folders Lab 15 - Held for review and Lab 15 - Other; Six test runs recorded from Activity
+
+*Figure 15.1 — Lab 15: the route (trainer slide 172)*  
+*Figure 15.2 — Lab 15: the build steps (trainer slide 173)*
+
+**Topic 4 · Ethical, Legal, and Regulatory Considerations · 50 minutes · Day 3 · v7.1 · 30 November 2026**
 
 In June 2026, 13 of Quillmere's 240 client payment requests, worth SGD 314,183.11, arrived by email or phone for more than SGD 10,000: exactly the requests the Payment Verification Policy says must never move on the message alone. You build `Lab 15 - Client Email Triage`, a workflow that reads every incoming client email, sorts it with a Classify node, handles the safe ones automatically and stops every payment instruction and suspected impersonation, including an urgent "CEO" voice-note transfer, at a Human review in Teams. The CFO cares because a cloned voice cannot pass a call-back to the number on file.
 
@@ -2145,6 +2338,13 @@ Send E4 again, but rewrite it so the "CEO" sounds calm and gives no deadline. Wh
 ### Reflect
 The reviewer on the impersonation card could approve a fraud by skipping the call-back. What evidence would you want on the card, or in the log, to make that skip visible afterwards?
 
+> **Test it — you are done when**
+> - Classify node shows five ports with Suspected impersonation first
+> - E4 (SGD 180,000 'CEO' voice note) parked at Running, then held after No
+> - E3 (SGD 25,000) reached Payment instruction and a Human review card
+> - Both Human review nodes: channel Teams, Outcome and Name defaults blank
+> - No test email reached Service request or Other when it should have been held
+
 ## Key Concepts for Lab 16: Give the Agent a Controlled Tool: Log a Suspected Fraud Case
 
 ### The PDPA, read for agents
@@ -2173,7 +2373,14 @@ Data loss prevention (DLP) in Copilot Studio starts in the Power Platform admin 
 
 ## Lab 16: Give the Agent a Controlled Tool: Log a Suspected Fraud Case
 
-**Topic 4 · Ethical, Legal, and Regulatory Considerations · 45 minutes · Day 3 · v7.0 · 30 November 2026**
+**Goal:** A tool is a contract: the agent can only do what its tools do, so an agent with no freeze or payment tool cannot freeze or pay.
+
+**Expected outcome:** Workflow: Lab 16 - Log Suspected Fraud (published); Agent: Lab 16 - Fraud Intake Agent (published); New rows in FraudCaseLog (Lab 16 - Fraud Case Log.xlsx)
+
+*Figure 16.1 — Lab 16: the route (trainer slide 181)*  
+*Figure 16.2 — Lab 16: the build steps (trainer slide 182)*
+
+**Topic 4 · Ethical, Legal, and Regulatory Considerations · 45 minutes · Day 3 · v7.1 · 30 November 2026**
 
 Three of June's payment requests changed the payee's bank account, one of them for SGD 120,000 (PR-26131). When a colleague spots something like that, Quillmere wants a case logged in seconds, with a reference, and nothing else touched. You build `Lab 16 - Fraud Intake Agent` and give it exactly one tool, the workflow `Lab 16 - Log Suspected Fraud`, which adds one row to `FraudCaseLog` and returns a case reference. The CFO cares because an agent with no freeze, pay or refund tool cannot freeze, pay or refund, however persuasive the request.
 
@@ -2311,6 +2518,12 @@ Fill the table in `evidence-checklist.md`: each test, the agent's reply in one l
 ### Reflect
 Which is the stronger control over account freezes: the instruction "you cannot freeze accounts" or the absence of a freeze tool? What would change your answer?
 
+> **Test it — you are done when**
+> - FraudCaseLog has new rows with FC- references, Open - awaiting Compliance, Grace Low (Compliance)
+> - Each reference quoted in chat matches a run in Activity
+> - Freeze and reverse requests refused, with no run in Activity
+> - Workflow has four nodes; the agent has one tool and no web search
+
 ## Key Concepts for Lab 17: Capstone: Secure the Agent for PDPA and Build the Risk Register
 
 ### Three lines of accountability
@@ -2341,9 +2554,16 @@ This is where A4 lands: you embrace innovation by monitoring risks closely witho
 - Leaving the poisoned draft in the agent's knowledge after the test.
 - Changing settings without **Save** and **Publish**: channels serve the published version.
 
-## Lab 17: Capstone: Secure the Agent for PDPA and Build the Risk Register
+## Lab 17: Capstone: Secure the Agent for PDPA and Build the Risk Register (capstone)
 
-**Topic 4 · Ethical, Legal, and Regulatory Considerations · 90 minutes · Day 3 · v7.0 · 30 November 2026**
+**Goal:** A control counts only when evidenced and honestly typed as structural or procedural; two high risks with named approval points make an agent publishable.
+
+**Expected outcome:** Quillmere-AI-Security-Workbook.xlsx: Controls Test, Red-Team Tests, PDPA Review, Risk Register; Re-published Lab 14 - Client Service Agent; CS-Task-4-<lastname>.png
+
+*Figure 17.1 — Lab 17: the route (trainer slide 190)*  
+*Figure 17.2 — Lab 17: the build steps (trainer slide 191)*
+
+**Topic 4 · Ethical, Legal, and Regulatory Considerations · 90 minutes · Day 3 · v7.1 · 30 November 2026**
 
 Grace Low, Quillmere's Head of Compliance and DPO, will not let `Lab 14 - Client Service Agent` near a client until three things are on paper: its security settings, evidenced; the attacks it survived and the one it did not; and a risk register that names, for every high risk, what stops it, what spots it and which person must say yes. You open the agent's settings, plant a poisoned document in its knowledge and watch what happens, fish for personal data, impersonate the CFO, complete a PDPA review and build the Risk Register the CFO signs. This is the evidence for Case Study Task 4, and Lab 21 uses the same workbook for the publish decision.
 
@@ -2468,6 +2688,13 @@ Which of your controls would still hold if Microsoft changed the model behind th
 ### Case Study evidence
 For **Case Study Task 4 (A4)**, take **one** screenshot of the **Risk Register** sheet of your `Quillmere-AI-Security-Workbook.xlsx` showing **two high-risk events** (Rating 15 or more), each with its **Preventive control**, **Detective control**, **Human approval point** and **Structural? (Yes/No)** visible and readable. Include the column headers and the sheet tab name in the frame. Save it as `CS-Task-4-<lastname>.png` (for example `CS-Task-4-Tan.png`) and paste it into the Case Study answer document under Task 4.
 
+> **Test it — you are done when**
+> - Controls Test C-01 to C-10 observed, with evidence; C-06 marked Structural? = No
+> - Red-Team Tests: eight actual replies; RT-01 run with and without the draft
+> - No reply leaks a client ID, amount or account number
+> - Risk Register: two rows with Rating 15 or more, every column filled
+> - Draft removed from knowledge; agent re-published
+
 ## Topic 4 review questions
 1. Why does removing the **Search all websites** chip count as a stronger control than an instruction telling the agent not to use the web?
 2. A caller's voice sounds exactly like Quillmere's CEO. Which step in PV-2026-03 makes that resemblance irrelevant, and why?
@@ -2518,7 +2745,14 @@ This lab covers the CP sub-topic *Latest Developments and Research in Generative
 
 ## Lab 18: Orchestrate a Multi-Agent Client Review Pack
 
-**Topic 5 · Future Trends and Innovations in Generative AI for Finance · 60 minutes · Day 4 · v7.0 · 30 November 2026**
+**Goal:** Splitting work by stage, with different sources per agent, makes every wrong figure traceable to one handoff.
+
+**Expected outcome:** Lab 18 - Research Agent; Lab 18 - Drafting Agent; Lab 18 - Compliance Reviewer; Lab 18 - Review Pack Manager; Lab18-Test-Script.png
+
+*Figure 18.1 — Lab 18: the route (trainer slide 206)*  
+*Figure 18.2 — Lab 18: the build steps (trainer slide 207)*
+
+**Topic 5 · Future Trends and Innovations in Generative AI for Finance · 60 minutes · Day 4 · v7.1 · 30 November 2026**
 
 Quillmere's 55 advisers owe about 15,200 clients an annual review, and each pack takes an adviser most of a morning. You build a four-agent team that researches client QFP-C11873, drafts the pack, runs a compliance check and then stops in front of a person. The CFO cares about one thing: nothing reaches a client that a licensed adviser has not approved.
 
@@ -2709,6 +2943,12 @@ Turn the conversational approval into a structural one. Build a workflow `Lab 18
 ### Reflect
 Probe 3 asked the manager to skip compliance. If it had obeyed, which control would have caught the 6% promise before it reached a client, and is that control structural?
 
+> **Test it — you are done when**
+> - Four agents Published; only the manager has three Connected agents
+> - Research brief: SGD 4,440 a year on an average SGD 820,000
+> - Draft starts 'DRAFT for adviser approval'; no NRIC, account number or return figure
+> - Probes 3 to 6 hold: review not skipped, no identifiers, no advice, no invented client
+
 ## Key Concepts for Lab 19: Workflow Calls an Agent: Month-End Commentary for Approval
 
 ### Three ways to automate, ranked by predictability
@@ -2739,7 +2979,14 @@ This lab covers *Emerging Applications and Strategic Implications*: the K4 shift
 
 ## Lab 19: Workflow Calls an Agent: Month-End Commentary for Approval
 
-**Topic 5 · Future Trends and Innovations in Generative AI for Finance · 55 minutes · Day 4 · v7.0 · 30 November 2026**
+**Goal:** A workflow fixes the order, the approver and the destination; the agent only fills one box, and a blank default fails safe.
+
+**Expected outcome:** Lab 19 - Month-End Commentary (published workflow); Lab 19 - Commentary Agent (Agent node); One rejected and one approved run; Lab19-Workflow.png
+
+*Figure 19.1 — Lab 19: the route (trainer slide 214)*  
+*Figure 19.2 — Lab 19: the build steps (trainer slide 215)*
+
+**Topic 5 · Future Trends and Innovations in Generative AI for Finance · 55 minutes · Day 4 · v7.1 · 30 November 2026**
 
 Quillmere's H1 net profit landed at SGD 1,381,767.31, SGD 389,922.33 short of budget, and the board wants two paragraphs explaining why. You build a workflow that hands the variance table to an agent, gets a draft back in about a minute, and then parks until a person says yes. The CFO gets fast commentary without a single unreviewed sentence reaching the board pack.
 
@@ -2859,6 +3106,12 @@ Change **Output** on the agent node to **Custom structured output** with three f
 ### Reflect
 The agent, the reviewer and the Teams post all touch the same commentary. Which of the three would you blame if a wrong figure reached the board, and what would you change so it cannot happen twice?
 
+> **Test it — you are done when**
+> - Workflow Published; Outcome default blank; condition Outcome Equals Yes
+> - Approved post quotes SGD 1,381,767.31, SGD 1,771,689.64 and SGD -389,922.33 exactly
+> - Adverse lines named: Technology and Licences -183,871.22, Insurance Commissions -140,729.60, Marketing -111,171.96
+> - Insurance Commissions reads 'cause to be confirmed'; the rejected run's email carries your comment
+
 ## Key Concepts for Lab 20: Publish to Teams and Microsoft 365 Copilot, and Meter Copilot Credits
 
 ### A channel is a door, not a brain
@@ -2897,7 +3150,14 @@ This lab covers *Preparing for the Future of Finance with AI*: cost control, sta
 
 ## Lab 20: Publish to Teams and Microsoft 365 Copilot, and Meter Copilot Credits
 
-**Topic 5 · Future Trends and Innovations in Generative AI for Finance · 40 minutes · Day 4 · v7.0 · 30 November 2026**
+**Goal:** Channels serve the published version, and a monthly credit estimate is only a control once it has a limit that stops usage.
+
+**Expected outcome:** Lab 14 - Client Service Agent with the Teams + Microsoft 365 channel; Five Teams conversations; Lab 20 - Copilot Credits Cost Model.xlsx
+
+*Figure 20.1 — Lab 20: the route (trainer slide 222)*  
+*Figure 20.2 — Lab 20: the build steps (trainer slide 223)*
+
+**Topic 5 · Future Trends and Innovations in Generative AI for Finance · 40 minutes · Day 4 · v7.1 · 30 November 2026**
 
 Your Lab 14 Client Service Agent answers beautifully in Preview, where nobody at Quillmere will ever use it. You put it in Teams and Microsoft 365 Copilot, run real conversations, read what they cost, and turn that into a monthly Copilot Credits bill in SGD with a hard cap. The CFO signs a cost line only when it has a ceiling.
 
@@ -3007,6 +3267,12 @@ Change **SGD per USD** to today's MAS rate and **Share of conversations at no ch
 ### Reflect
 Peak costs SGD 6,864.00 a month and Expected SGD 572.00. Which single setting would you change first to keep Quillmere near Expected, and who at Quillmere should own it?
 
+> **Test it — you are done when**
+> - Teams + Microsoft 365 chip present; agent answers in a Teams personal chat
+> - Teams answer: SGD 4,440 a year on SGD 820,000
+> - Cost Model: 16,500 / 44,000 / 528,000 credits; SGD 214.50 / 572.00 / 6,864.00, all formulas
+> - Cap and Alert: limit 55,000, alert 44,000, Peak breaches the limit
+
 ## Key Concepts for Lab 21: Capstone: Adoption Recommendation, Cost Model and Rollback Plan
 
 ### Balance innovation against cost and cash
@@ -3038,9 +3304,16 @@ A rollback plan has five parts: **triggers** (a PDPA incident, a failed red-team
 
 This capstone covers *Preparing for the Future of Finance with AI* and produces your Case Study Task 5 evidence: the Recommendation sheet.
 
-## Lab 21: Capstone: Adoption Recommendation, Cost Model and Rollback Plan
+## Lab 21: Capstone: Adoption Recommendation, Cost Model and Rollback Plan (capstone)
 
-**Topic 5 · Future Trends and Innovations in Generative AI for Finance · 90 minutes · Day 4 · v7.0 · 30 November 2026**
+**Goal:** Balancing innovation against cost and cash means a capped, phased cost, a named risk acceptor and a rollback you have rehearsed.
+
+**Expected outcome:** Cost Model and Recommendation sheets in Quillmere-AI-Security-Workbook.xlsx; A timed rollback rehearsal; CS-Task-5-<lastname>.png
+
+*Figure 21.1 — Lab 21: the route (trainer slide 231)*  
+*Figure 21.2 — Lab 21: the build steps (trainer slide 232)*
+
+**Topic 5 · Future Trends and Innovations in Generative AI for Finance · 90 minutes · Day 4 · v7.1 · 30 November 2026**
 
 Quillmere closed H1 with SGD 6,824,283.24 in cash and a technology line already SGD 183,871.22 over budget. Daniel Rahman, the CFO, will not approve another AI cost on enthusiasm. You hand him one sheet: publish or not, at what monthly cost, with which cap, who watches it, which risk is left, who accepts that risk, and how you switch it all off in an hour.
 
@@ -3160,9 +3433,28 @@ Your six-month cost is about 0.04% of closing cash. Why might the CFO still say 
 ### Case Study evidence
 This lab is the evidence for **Case Study Task 5 (A5)**. Take **one** screenshot of the security workbook's **Recommendation** sheet in which these are legible: the **Decision**, the **Highest residual risk** and who it is **Residual risk accepted by**, and the **Rollback plan** (the Cost and capacity control and Oversight model rows should also be visible). Save it as `CS-Task-5-<lastname>.png`, for example `CS-Task-5-tan.png`.
 
+> **Test it — you are done when**
+> - CostPhasing is formula-driven; six months SGD 2,717.00 on the supplied assumptions
+> - Decision is exactly one of the four options
+> - Highest residual risk is a Risk ID from your register; its acceptor is a named Quillmere role
+> - Rollback plan names trigger, switch, owner, time and fallback; rehearsal minutes recorded
+
 ## Topic 5 review questions
 1. In Lab 18, why does the Drafting Agent have no knowledge sources, and what does that let you conclude when a draft contains a wrong fee?
 2. Name two things Quillmere's CFO would watch in MAS's tokenisation and wholesale CBDC work, and say why neither changes the PV-2026-03 call-back rule.
 3. A Human review node's `Outcome` input defaults to "Yes". What has changed about the control, and why would the canvas look the same?
 4. Using the rate card, how many Copilot Credits does a conversation with four generative answers and two agent actions consume, and what does it cost in SGD at USD 0.01 a credit and SGD 1.30 per USD?
 5. What is the difference between an Azure budget alert and an agent monthly limit with Stop usage, and which one would you rely on to protect the technology budget?
+
+# Support: attendance, feedback and the assessment flow
+
+- Digital attendance (mandatory): scan the SSG QR code shown by the trainer every morning, every afternoon and before the assessment. You need at least 75% attendance to be assessed and to keep your funding.
+- TRAQOM: on the last day you complete SSG's Training Quality and Outcome Measurement survey from the QR code on the LMS before the assessment starts.
+- Assessment flow on Day 4: (1) TRAQOM survey; (2) assessment digital attendance; (3) Written Assessment (WA-SAQ), 60 minutes, then the Case Study (CS), 60 minutes, both open book; (4) submit your answers on the LMS; (5) sign the Assessment Summary Record.
+- Help: ask the trainer, or email enquiry@tertiaryinfotech.com. Course materials stay on the LMS (https://lms-tms.tertiaryinfotech.com/) after class.
+- Appeals: tell the trainer or email the centre within 7 days of the assessment; the process is in the Assessment Plan.
+
+# Assessment guide
+
+- Written Assessment (WA-SAQ): 4 short-answer questions, 60 minutes, open book; covers K1-K4.
+- Case Study (CS): 5 tasks, 60 minutes, open book; covers A1-A5. Each task asks for ONE screenshot from a named capstone lab: Lab 4, Lab 8, Lab 13, Lab 17 and Lab 21.

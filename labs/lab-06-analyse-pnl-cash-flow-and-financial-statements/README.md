@@ -1,6 +1,6 @@
 # Lab 6: Analyse the P&L, Cash Flow and Financial Statements
 
-**Topic 2 · Core Generative AI Models and Technologies · 60 minutes · Day 2 · v7.0 · 30 November 2026**
+**Topic 2 · Core Generative AI Models and Technologies · 60 minutes · Day 2 · v7.1 · 30 November 2026**
 
 Quillmere's revenue grew 22.6% on last year, yet cash fell SGD 18,032.16 over the half. Daniel Rahman, the CFO, wants to know why before the board asks. You will use Copilot in Excel to cut the P&L by team, compare it with H1 FY2025, rebuild the cash flow from the balance sheet and compute four ratios, then audit Copilot's formulas by hand.
 

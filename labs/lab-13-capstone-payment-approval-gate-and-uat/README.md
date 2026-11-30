@@ -1,6 +1,6 @@
 # Lab 13: Capstone: Payment Approval Gate and User Acceptance Test
 
-**Topic 3 · Practical Applications and Case Studies · 60 minutes · Day 3 · v7.0 · 30 November 2026**
+**Topic 3 · Practical Applications and Case Studies · 60 minutes · Day 3 · v7.1 · 30 November 2026**
 
 On 21 June a SGD 120,000.00 withdrawal to a new bank account reached Quillmere through an adviser. Lab 12 would have logged it and told the requester "received". Now you put a person between the request and the money: a Human review gate whose answer starts blank, so a request nobody answers is a request nobody pays. Then you do what the CFO actually needs before go-live: lead a user acceptance test, record what failed, and sign it off or refuse to.
 
