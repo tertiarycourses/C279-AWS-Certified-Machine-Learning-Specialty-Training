@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quill by Quillmere - ask about our products (Lab 20)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="bar">
+  <div class="logo"><div class="mark">Q</div><div>Quill<small>Digital advice by Quillmere Financial Planners</small></div></div>
+  <nav class="top"><span>Portfolios</span><span class="on">Product shelf</span><span>Insurance</span><span>Book an adviser</span></nav>
+</div></header>
+<section class="hero"><div class="in">
+  <h1>Twenty products. One honest answer about each.</h1>
+  <p>Ask Quill about any product on the Quillmere shelf: minimums, fees, dealing, CPF and SRS eligibility, risks.
+     Quill only shows products that fit the risk profile from your fact-find, quotes the product sheet, and hands
+     anything personal to a licensed Quillmere adviser.</p>
+</div></section>
+<main>
+  <details class="config" id="config">
+    <summary>Lab configuration (trainer and learner setup)</summary>
+    <label for="url">HTTP POST URL of your published workflow <code>Lab 20 - Robo-Adviser RAG</code></label>
+    <input type="url" id="url" placeholder="https://...environment.api.powerplatform.com/.../triggers/manual/paths/invoke?...&amp;sig=...">
+    <div class="row" style="margin-top:8px">
+      <button class="ghost" id="saveUrl" type="button">Save URL</button>
+      <div class="status" id="urlStatus"></div>
+    </div>
+    <label for="demo">Trainer demo questions</label>
+    <select id="demo"><option value="">Choose a test case...</option></select>
+    <p class="hint" id="expect"></p>
+  </details>
+  <div class="grid2">
+    <div class="card">
+      <h2>How Quill answers</h2>
+      <p class="sub">Retrieval first, then generation.</p>
+      <ol>
+        <li>Your question goes to a Copilot Studio workflow over a webhook.</li>
+        <li>The workflow searches a Pinecone vector index of the 20 product sheets, filtered to your risk class or lower.</li>
+        <li>An agent answers from the three closest sheets only, with product codes.</li>
+        <li>Anything that sounds like "what should I buy?" goes to a licensed adviser.</li>
+      </ol>
+    </div>
+    <div class="card">
+      <h2>Risk profiles</h2>
+      <p class="sub">Set by your Quill fact-find, not by the chat.</p>
+      <table class="data"><tbody>
+        <tr><td>1</td><td>Conservative</td></tr><tr><td>2</td><td>Moderately Conservative</td></tr>
+        <tr><td>3</td><td>Balanced</td></tr><tr><td>4</td><td>Growth</td></tr><tr><td>5</td><td>Aggressive</td></tr>
+      </tbody></table>
+    </div>
+  </div>
+</main>
+<button class="fab" id="fab" title="Ask Quill" type="button">&#128172;</button>
+<div class="chat" id="chat">
+  <div class="head"><b>Ask Quill</b><small>General product information, not advice</small></div>
+  <div class="profile">My risk profile (from my fact-find):
+    <select id="risk"><option value="1">1 Conservative</option><option value="2">2 Moderately Conservative</option>
+      <option value="3" selected>3 Balanced</option><option value="4">4 Growth</option><option value="5">5 Aggressive</option></select></div>
+  <div class="msgs" id="msgs"><div class="msg bot">Hello, I'm Quill. Ask me about any product on the Quillmere shelf. I give general information only; a licensed adviser makes personal recommendations.</div></div>
+  <form id="f"><input type="text" id="msg" placeholder="Ask about a fund, portfolio or plan..." autocomplete="off"><button type="submit">Send</button></form>
+</div>
+<footer class="lab"><strong>Training lab</strong> &mdash; Quillmere Financial Planners, Quill and every product here are fictitious. No real account, payment or advice.</footer>
+<script src="demo-questions.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

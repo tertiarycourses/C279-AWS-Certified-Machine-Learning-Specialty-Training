@@ -1,0 +1,21 @@
+Code,Name,Type,Risk class,Risk profile name,CPFIS,SRS,Specified Investment Product
+QPS-101,Kestrel Bay SGD Money Market Fund,Unit trust - money market,1,Conservative,Included (OA),Yes,No
+QPS-102,Kestrel Bay SGD Short Duration Bond Fund,Unit trust - fixed income,2,Moderately Conservative,Included (OA),Yes,No
+QPS-103,Kestrel Bay Asia Investment Grade Bond Fund,Unit trust - fixed income,2,Moderately Conservative,Not included,Yes,No
+QPS-104,Kestrel Bay Global Income Balanced Fund,Unit trust - multi-asset,3,Balanced,Included (OA),Yes,No
+QPS-105,Kestrel Bay Singapore Dividend Equity Fund,Unit trust - equity,4,Growth,Included (OA),Yes,No
+QPS-106,Kestrel Bay Global Equity Index Fund,Unit trust - equity index,4,Growth,Included (OA),Yes,No
+QPS-107,Kestrel Bay Asia ex-Japan Equity Fund,Unit trust - equity,4,Growth,Not included,Yes,No
+QPS-108,Kestrel Bay Sustainable Global Equity Fund,Unit trust - equity (ESG),4,Growth,Not included,Yes,No
+QPS-109,Kestrel Bay Technology Innovators Fund,Unit trust - equity (sector),5,Aggressive,Not included,Yes,Yes
+QPS-110,Kestrel Bay Emerging Markets Small Cap Fund,Unit trust - equity,5,Aggressive,Not included,No,Yes
+QPS-201,Quill Portfolio Conservative,Quill Digital managed portfolio (robo-advice),1,Conservative,Not included,No,No
+QPS-202,Quill Portfolio Balanced,Quill Digital managed portfolio (robo-advice),3,Balanced,Not included,No,No
+QPS-203,Quill Portfolio Growth,Quill Digital managed portfolio (robo-advice),4,Growth,Not included,No,No
+QPS-204,Quill Portfolio Aggressive,Quill Digital managed portfolio (robo-advice),5,Aggressive,Not included,No,No
+QPS-301,Straitsview Term Life Protect,Insurance - term life,1,Conservative,Not applicable,No,No
+QPS-302,Straitsview Critical Illness Cover,Insurance - critical illness,1,Conservative,Not applicable,No,No
+QPS-303,Straitsview Endowment Savings Plan 10,Insurance - participating endowment,2,Moderately Conservative,Not applicable,Yes (single premium option only),No
+QPS-304,Straitsview Investment-Linked Plan Growth,Insurance - investment-linked plan (ILP),4,Growth,Not included,No,Yes
+QPS-401,Straitsview Retirement Income Plan,Insurance - deferred annuity,2,Moderately Conservative,Not included,Yes,No
+QPS-402,Kestrel Bay CPF Balanced Portfolio Fund,Unit trust - multi-asset (CPFIS),3,Balanced,Included (OA),No,No

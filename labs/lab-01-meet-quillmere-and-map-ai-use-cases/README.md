@@ -1,6 +1,6 @@
 # Lab 1: Meet Quillmere: Prompt Copilot Chat and Map AI Use Cases
 
-**Topic 1 · Introduction to Generative AI and Its Foundations in Finance · 40 minutes · Day 1 · v7.1 · 30 November 2026**
+**Topic 1 · Introduction to Generative AI and Its Foundations in Finance · 40 minutes · Day 1 · v8.0 · 30 November 2026**
 
 Quillmere closed H1 FY2026 with net profit of SGD 1,381,767.31, SGD 389,922.33 behind budget, and the CFO is paying for Copilot licences that stepped up in April. In 40 minutes you will find out what Copilot Chat knows about Quillmere (nothing, until you ground it), write a four-part prompt that gets a checkable answer, and classify the first five AI use cases on the map the CFO will use to pick three pilots.
 

@@ -1,0 +1,15 @@
+## ABOUT THIS WORKBOOK
+GL_Raw is the original ledger export in table tblGLRaw. Never sort, edit, delete or add rows on GL_Raw or Control. Build cleaned data on new sheets.
+One row = one ledger entry, identified by entry_id. Rows with the prefix QFP-MEMO are memo rows, not postings.
+## CLEANING STANDARDS
+Remove rows whose amount_sgd is blank (memo rows) and rows that are identical to an earlier row across every column (keep the first copy).
+Copy every removed row to a sheet named Removed with a reason column: "memo row, no amount" or "exact duplicate".
+period is a real Excel date on the first day of the month, formatted yyyy-mm. Text periods such as 2026/03 mean March 2026.
+team must be exactly one of: Retail Planning, Private Wealth, Corporate Benefits, Quill Digital. Trim spaces and use Title Case.
+amount_sgd is a number: remove the text "SGD " and thousands separators and keep the minus sign. Never round.
+Revenue is positive and expenses are negative, so SUM(amount_sgd) is profit before tax.
+## TABLES, FORMULAS AND FORMAT
+Format every new data range as an Excel table named tbl + the sheet name without underscores, for example tblGL on GL_Clean.
+Money format #,##0.00 with negatives in red. Never merge cells.
+Use structured references (tblGL[amount_sgd]) in every formula, never fixed row ranges or typed results.
+Every reconciliation shows the formula result, the control value, the difference and PASS or FAIL (PASS when the absolute difference is below 0.005).

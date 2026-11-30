@@ -1,5 +1,0 @@
-Lab 12 - Test submissions (from the June requests in Lab 11; synthetic)
-Use your own work address in 'Requested by email' so the confirmation reaches you.
-
-PR-26005: Client ID QFP-C14191 | Request type Withdrawal | Amount (SGD) 7361.35 | Payee account changed? No | Reason: June request PR-26005 (lab test)
-PR-26027: Client ID QFP-C11758 | Request type Switch | Amount (SGD) 26860.50 | Payee account changed? No | Reason: June request PR-26027 (lab test)

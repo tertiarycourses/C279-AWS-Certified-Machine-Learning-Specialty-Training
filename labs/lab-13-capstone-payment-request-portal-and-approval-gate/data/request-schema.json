@@ -1,0 +1,36 @@
+{
+  "type": "object",
+  "properties": {
+    "clientId": {
+      "type": "string"
+    },
+    "clientName": {
+      "type": "string"
+    },
+    "requestType": {
+      "type": "string"
+    },
+    "amountSGD": {
+      "type": "number"
+    },
+    "payeeChanged": {
+      "type": "boolean"
+    },
+    "channel": {
+      "type": "string"
+    },
+    "reason": {
+      "type": "string"
+    },
+    "adviserName": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "clientId",
+    "requestType",
+    "amountSGD",
+    "payeeChanged",
+    "channel"
+  ]
+}

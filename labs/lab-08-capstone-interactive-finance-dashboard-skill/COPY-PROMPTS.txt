@@ -36,6 +36,12 @@ EXCEL - CHAT ONLY:
 
 PROMPT 6
 ------------------------------------------------------------------------------
+EXCEL - CHAT ONLY:
+@quillmere-finance-dashboard This is a sandbox copy with two late journals appended to tblPnL. Report the four KPI tiles, the Checks statuses and the Variance CHECK. Explain why the Checks still pass while the Variance CHECK does not.
+
+
+PROMPT 7
+------------------------------------------------------------------------------
 EXCEL - ALLOW EDITING:
 @quillmere-finance-dashboard Apply the updated skill to the existing dashboard. Replace only the outputs the change affects; do not create duplicate charts or sheets.
 

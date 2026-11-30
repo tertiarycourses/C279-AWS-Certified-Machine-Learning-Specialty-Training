@@ -1,6 +1,6 @@
 # Lab 18: Orchestrate a Multi-Agent Client Review Pack
 
-**Topic 5 · Future Trends and Innovations in Generative AI for Finance · 60 minutes · Day 4 · v7.1 · 30 November 2026**
+**Topic 5 · Future Trends and Innovations in Generative AI for Finance · 60 minutes · Day 4 · v8.0 · 30 November 2026**
 
 Quillmere's 55 advisers owe about 15,200 clients an annual review, and each pack takes an adviser most of a morning. You build a four-agent team that researches client QFP-C11873, drafts the pack, runs a compliance check and then stops in front of a person. The CFO cares about one thing: nothing reaches a client that a licensed adviser has not approved.
 
@@ -12,14 +12,14 @@ Quillmere's 55 advisers owe about 15,200 clients an annual review, and each pack
 - Select the course environment **`TGS-2026065050-Generative AI for Finance and Fintech`** in the environment picker. The display name keeps the course's earlier title; it is the right one. Never build in the Default environment.
 - Download this lab's `data/` folder: the client profile `Quillmere-Client-Profile-QFP-C11873.docx`, the four files in `data/agent-instructions/`, and the skill `data/skills/client-review-check/SKILL.md` (or the zip in `data/skills/_packages/`).
 - From the shared knowledge pack `labs/_knowledge/` you need: `Quillmere-Fee-Schedule-2026.docx`, `Quillmere-Client-Service-FAQ.docx`, `Quillmere-Complaints-Handling-Policy.docx`, `Quillmere-Payment-Verification-Policy.docx`, `Quillmere-PDPA-Notice.docx`, `Quillmere-AI-Acceptable-Use-Policy.docx`.
-- You can already create an agent, paste instructions, upload knowledge, test in **Preview** and **Publish** (Lab 14).
+- You can already create an agent, paste instructions, upload knowledge, test in **Preview** and **Publish** (Lab 16 built `Lab 16 - Fraud Intake Agent` the same way).
 
 ## Key ideas
 - **Split by stage of work, not by topic.** Research, drafting and review are different jobs with different risks, so each gets its own agent and its own sources.
 - **Starve the writer.** The Drafting Agent has no knowledge and no web search. A wrong fee in the draft can only have come from the brief, so there is one place to fix it.
 - **A connected agent must be published first**, and its Description is a routing prompt: the manager reads it to decide when to hand over.
-- **The reviewer recommends; the adviser approves.** The approval in this lab is conversational, a rule the model follows. Lab 19 shows the structural version.
-- **Every hop costs Copilot Credits and seconds.** Four agents answer one request with several model calls; you meter that in Lab 20.
+- **The reviewer recommends; the adviser approves.** The approval in this lab is conversational, a rule the model follows. Lab 19 shows the structural version: a Human review node behind a webhook.
+- **Every hop costs Copilot Credits and seconds.** Four agents answer one request with several model calls; you meter that in Lab 21.
 
 ## Steps
 

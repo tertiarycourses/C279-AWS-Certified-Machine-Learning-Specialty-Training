@@ -1,6 +1,6 @@
 # Lab 8: Capstone: Interactive Finance Dashboard with a Custom Excel Skill
 
-**Topic 2 · Core Generative AI Models and Technologies · 65 minutes · Day 2 · v7.1 · 30 November 2026**
+**Topic 2 · Core Generative AI Models and Technologies · 65 minutes · Day 2 · v8.0 · 30 November 2026**
 
 Quillmere missed its H1 net profit budget by SGD 389,922.33. Technology and Licences alone ran SGD 183,871.22 over. Daniel Rahman wants a dashboard he can filter by team and month, and he wants it again every month without a 300-word brief. You will review and install a custom Excel skill, run it with one line, and prove every tile, chart and variance against the control total of SGD 1,381,767.31.
 
@@ -10,14 +10,16 @@ Quillmere missed its H1 net profit budget by SGD 389,922.33. Technology and Lice
 ## Before you start
 - Excel for Microsoft 365 (desktop) with your Copilot-licensed account and OneDrive.
 - Download `data/Quillmere-Dashboard-Starter.xlsx` and save it as `Quillmere-Dashboard.xlsx` in `Quillmere-Copilot-Finance/Lab-08/`, AutoSave on.
-- Download the folder `data/skills/quillmere-finance-dashboard/` (it holds one file, `SKILL.md`).
+- Download the folder `data/skills/quillmere-finance-dashboard/` (it holds one file, `SKILL.md`), and `data/Quillmere-Late-Journals-SANDBOX.csv` for the refresh test.
+- You installed a custom skill in Lab 6; the install route here is the same.
 - The starter's `tblPnL` holds the same 246 cleaned rows you reconciled in Lab 5, with actual and budget. **Control** holds the 17% tax rate and the control totals.
 - This is the **capstone** of Topic 2 and the evidence lab for **Case Study Task 2**.
 
 ## Key ideas
 - A custom skill is a folder with a `SKILL.md` file: YAML front matter (`name`, `description`) that tells Copilot when to use it, then the method. You write the method once; every run follows it.
 - A skill is an instruction set, not code. Review it like a procedure: what may it change, what must it preserve, how does it prove its numbers?
-- Interactive means formula-driven: selectors feed SUMIFS, SUMIFS feed tiles and chart summaries, so one dropdown change moves every number.
+- Interactive means formula-driven: selectors feed SUMIFS, SUMIFS feed tiles and chart summaries, so one dropdown change moves every number. A slicer (Lab 6) filters a PivotTable's view; a selector cell drives formulas, so it can move a tile, a chart and a check together.
+- Refresh means the source grows and every number follows. Structured references (`tblPnL[actual]`) expand with the table; a fixed range such as `E2:E247` silently stops at the old last row.
 - The Variance sheet is your audit trail: variance = actual - budget by line, then net profit reconciled to the control total with a PASS cell.
 - Agents act; skills guide. Today the skill guides Copilot inside one workbook. On Days 3 and 4 you build agents that act across systems, with a human approving.
 
@@ -72,8 +74,13 @@ EXCEL - CHAT ONLY:
 ```
 The workbook does not explain Insurance Commissions: Copilot must say so, not invent a reason.
 
-### 8. Run the Checks and break one on purpose
-Open **Checks**: every row must read PASS with both selectors on All. Now type `999` over one revenue cell in tblPnL, watch the tiles and the Variance CHECK turn to FAIL, then press **Ctrl+Z**. A check that never fails proves nothing.
+### 8. Refresh test: append two late journals in a sandbox copy
+Open **Checks**: every row must read PASS with both selectors on All. Now prove the dashboard follows its source. Select **File > Save a copy** and save `Quillmere-Dashboard-Refresh-Test.xlsx`; open that copy and keep your real dashboard closed. In the copy, click the last row of tblPnL, press **Tab** at its last cell to add a row, and type the two rows of `Quillmere-Late-Journals-SANDBOX.csv` (2026-06, Quill Digital, Expense, Technology and Licences, -12500, 0; and 2026-06, Private Wealth, Revenue, Investment Platform Fees, 4200, 0). Set both selectors to **All**.
+```text
+EXCEL - CHAT ONLY:
+@quillmere-finance-dashboard This is a sandbox copy with two late journals appended to tblPnL. Report the four KPI tiles, the Checks statuses and the Variance CHECK. Explain why the Checks still pass while the Variance CHECK does not.
+```
+Expect revenue **12,192,078.64**, expenses **-10,535,598.75**, net profit **1,374,878.31**, variance **-396,811.33**; Quill Digital net profit **-711,015.66**. Every Checks row stays PASS (the dashboard agrees with its table) and the Variance CHECK turns **FAIL** (the table no longer agrees with the approved control total of 1,381,767.31). That FAIL is the control working: a late journal needs approval and a new control total before it reaches the board. Close the sandbox; your real dashboard still has 246 rows.
 
 ### 9. Improve the skill once
 Apply the change you noted in Step 1 (for example, "add a scope line naming the selected team and month under every chart title"). Save the edited `SKILL.md` in the same OneDrive skills folder, select **Refresh** in **Custom skills**, and rerun only the part you changed.
@@ -91,6 +98,7 @@ Set both selectors to **All**, save, and take the Case Study screenshot describe
 - Variance sheet: line variances sum to **-469,785.94** (profit before tax); net profit budget **1,771,689.64**; CHECK **PASS**.
 - Checks sheet: every row PASS; tblPnL still **246** rows and unchanged.
 - The skill shows in **Custom skills** (or your checklist records the manual-practice fallback).
+- Refresh sandbox: net profit **1,374,878.31**, Checks PASS, Variance CHECK **FAIL**; the real `Quillmere-Dashboard.xlsx` untouched at 246 rows.
 
 ## If something goes wrong
 | What you see | What to do |
@@ -101,6 +109,8 @@ Set both selectors to **All**, save, and take the Case Study screenshot describe
 | Team net profits add to 1,381,767.30 | One-cent rounding across four teams. The CHECK uses the unrounded total; leave it. |
 | Variance column shows typed values | Rebuild it as SUMIFS(actual) - SUMIFS(budget) on tblPnL. Typed numbers fail Case Study Task 2. |
 | Copilot edited tblPnL | Undo, then rerun Step 5. The skill forbids it; tell the trainer if it happens twice. |
+| In the sandbox, a tile does not move after the two new rows | That formula uses a fixed range, not tblPnL. Ask Copilot to rewrite it with structured references, then fix the same rule in the skill. Check the new rows sit inside the table (the table's blue border includes them). |
+| You appended the rows to the real dashboard | Undo, or restore from **File > Info > Version History**. The Case Study screenshot must reconcile to 1,381,767.31. |
 
 ## Stretch
 Ask Copilot to add a fifth tile, "Technology and Licences vs budget", that follows both selectors, then add it to the skill and the Checks sheet. At All/All it must read -183,871.22.

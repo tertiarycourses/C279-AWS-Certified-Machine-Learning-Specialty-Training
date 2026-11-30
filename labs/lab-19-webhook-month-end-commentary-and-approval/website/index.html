@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quillmere Close Portal - Month-end board commentary (Lab 19)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="bar">
+  <div class="logo"><div class="mark">Q</div><div>Quillmere Financial Planners<small>Finance &middot; Close Portal</small></div></div>
+  <nav class="top"><span>Ledger</span><span>Reconciliations</span><span class="on">Board pack</span><span>Audit trail</span></nav>
+</div></header>
+<section class="hero"><div class="in">
+  <h1>Close the half. Send the numbers. Let the CFO sign the words.</h1>
+  <p>Submit the reconciled H1 variance table. A Copilot Studio workflow asks an agent to draft the board commentary,
+     returns the draft here in under a minute, and waits for the CFO's decision in Teams. Nothing reaches the board
+     pack until a person says yes.</p>
+</div></section>
+<main>
+  <details class="config" id="config">
+    <summary>Lab configuration (trainer and learner setup)</summary>
+    <label for="url">HTTP POST URL of your published workflow <code>Lab 19 - Month-End Commentary</code></label>
+    <input type="url" id="url" placeholder="https://...environment.api.powerplatform.com/.../triggers/manual/paths/invoke?...&amp;sig=...">
+    <div class="row" style="margin-top:8px">
+      <button class="ghost" id="saveUrl" type="button">Save URL</button>
+      <div class="status" id="urlStatus"></div>
+    </div>
+    <label for="demo">Trainer demo data</label>
+    <select id="demo">
+      <option value="">Choose a test case...</option>
+      <option value="TC1">TC1 &middot; H1 as closed - reconciles to the ledger (approve after checking)</option>
+      <option value="TC2">TC2 &middot; Keying error: Marketing actual short by SGD 70,000 (must not reconcile - reject)</option>
+      <option value="TC3">TC3 &middot; Unsupported cause typed into the context note (reject)</option>
+    </select>
+    <p class="hint">The URL is saved in this browser only (key <code>quillmere.lab19.url</code>). A green status means the
+      URL is well formed, not that the workflow is published.</p>
+  </details>
+
+  <div class="card">
+    <h2>H1 FY2026 close pack</h2>
+    <p class="sub">Figures in SGD, synthetic. Variance = Actual - Budget; negative is adverse. Edit an Actual cell only to rehearse a keying error.</p>
+    <div class="row">
+      <div><label for="period">Period</label><input type="text" id="period"></div>
+      <div><label for="preparedBy">Prepared by</label><input type="text" id="preparedBy" value="Priya Nair, Finance Manager (FP&amp;A)"></div>
+      <div><label for="control">General ledger control total: net profit (SGD)</label><input type="number" step="0.01" id="control"></div>
+    </div>
+    <div style="overflow-x:auto;margin-top:16px">
+      <table class="data" id="tbl">
+        <thead><tr><th>Category</th><th>Line</th><th class="num">Actual</th><th class="num">Budget</th><th class="num">Variance</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p style="margin-top:12px">Reconciles to the ledger: <span id="recon" class="pill wait">-</span></p>
+    <label for="context">Known context from FP&amp;A (the only causes the agent may state)</label>
+    <textarea id="context"></textarea>
+    <div style="margin-top:14px"><button class="primary" id="submit" type="button">Submit for board commentary</button>
+      <span class="muted" id="busy"></span></div>
+  </div>
+
+  <div class="card">
+    <h2>Draft commentary</h2>
+    <p class="sub">Returned by the workflow's Response node. The run is now parked at <b>CFO approval</b> in Teams.</p>
+    <div id="out" class="result muted">Nothing submitted yet.</div>
+  </div>
+</main>
+<footer class="lab"><strong>Training lab</strong> &mdash; Quillmere Financial Planners is fictitious. No real account, payment or advice. All figures are synthetic.</footer>
+<script src="close-data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

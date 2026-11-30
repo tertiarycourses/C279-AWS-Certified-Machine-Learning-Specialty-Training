@@ -1,7 +1,8 @@
 Lab 18: Orchestrate a Multi-Agent Client Review Pack
-COPY-PROMPTS - every prompt in README.md, in order. Copy the text BELOW the app line.
+COPY-PROMPTS - every prompt and value in README.md, in order. Copy the text BELOW the label line.
 Where a line says [insert ... with the lightning picker], type the prose and insert that value with the
-lightning (dynamic content) picker; never paste an expression.
+lightning (dynamic content) picker; never paste an expression into the Agent node's Instructions.
+All data is synthetic; Quillmere Financial Planners is fictitious.
 
 ===== PROMPT 1 - COPILOT STUDIO - AGENT INSTRUCTIONS =====
 You are the research analyst for Quillmere Financial Planners, an independent financial planning firm in Singapore. You are given a research task for a client annual review and you return a research brief that a writer can work from without asking you anything.

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Client payment request | Quillmere Adviser Portal (training site)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="#">
+        <span class="brand-mark">Q</span>
+        <span class="brand-name">Quillmere Adviser Portal<span class="brand-sub">Staff only · Payment operations</span></span>
+      </a>
+      <nav class="nav">
+        <a href="#">My clients</a><a class="active" href="#">Payment requests</a><a href="#">Reviews due</a><a href="#">Policies</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Submit a client payment request</h1>
+        <p>Every withdrawal, top-up and switch you submit here is logged, briefed by the Payment Checker and then
+          waits for a person to approve it under Payment Verification Policy PV-2026-03. You get a receipt, not a
+          decision: no money moves until the named approver says yes.</p>
+      </div>
+      <div class="hero-facts">
+        <div class="fact"><b>240</b><span>payment requests in June 2026</span></div>
+        <div class="fact"><b>3</b><span>changed the payee's bank account</span></div>
+        <div class="fact"><b>SGD 10k</b><span>Finance Manager approval from here</span></div>
+        <div class="fact"><b>SGD 50k+</b><span>CFO approval plus a call-back</span></div>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <div class="wrap">
+      <div>
+        <form id="paymentForm" class="card" novalidate>
+          <h2>Payment request</h2>
+          <p class="lead">Submit exactly what the client asked for. Do not decide on the client's behalf, and never type
+            a client's bank account number here: the payee comes from the verified record.</p>
+          <fieldset>
+            <legend>Client</legend>
+            <div class="grid">
+              <div><label for="clientId">Client ID *</label><input id="clientId" name="clientId" required placeholder="QFP-C10000"></div>
+              <div><label for="clientName">Client name</label><input id="clientName" name="clientName"></div>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Request</legend>
+            <div class="grid">
+              <div><label for="requestType">Request type *</label>
+                <select id="requestType" name="requestType" required>
+                  <option value="">Choose…</option><option>Withdrawal</option><option>Top-up</option><option>Switch</option>
+                </select></div>
+              <div><label for="amountSGD">Amount (SGD) *</label><input id="amountSGD" name="amountSGD" type="number" min="0" step="0.01" required></div>
+              <div><label for="payeeChanged">Has the payee's bank account changed? *</label>
+                <select id="payeeChanged" name="payeeChanged" required><option>No</option><option>Yes</option></select></div>
+              <div><label for="channel">How did the client send the instruction? *</label>
+                <select id="channel" name="channel" required>
+                  <option value="">Choose…</option><option>Portal</option><option>Adviser</option><option>Email</option><option>Phone</option>
+                </select></div>
+              <div class="full"><label for="reason">Client's reason, in their words</label><textarea id="reason" name="reason"></textarea></div>
+              <div class="full"><label for="adviserName">Submitted by (adviser)</label><input id="adviserName" name="adviserName"></div>
+            </div>
+          </fieldset>
+          <div class="actions">
+            <button class="btn" id="submitBtn" type="submit"><span class="spinner" hidden></span><span class="btn-label">Submit for approval</span></button>
+            <span class="small">You get a receipt in 8 to 20 seconds. The approval itself happens in Teams.</span>
+          </div>
+          <div id="formError" class="error" hidden></div>
+        </form>
+
+        <section id="result" class="card result is-pending" hidden>
+          <div class="head"><div class="icon">⏳</div><h2>Request received and waiting for approval</h2></div>
+          <p id="resultMessage"></p>
+          <dl>
+            <dt>Request reference</dt><dd id="resultRef">—</dd>
+            <dt>Approver required</dt><dd id="resultApprover">—</dd>
+            <dt>Call-back required</dt><dd id="resultCallback">—</dd>
+          </dl>
+          <details><summary class="small">Raw response (for the lab)</summary><pre class="raw" id="resultRaw"></pre></details>
+          <div class="actions"><button class="btn ghost" id="againBtn" type="button">Submit another request</button></div>
+        </section>
+      </div>
+
+      <aside class="side">
+        <div class="card lab-config" id="labConfig">
+          <span class="tag">Lab configuration</span>
+          <h3>HTTP POST URL of your workflow</h3>
+          <input id="webhookUrl" placeholder="https://…/triggers/manual/paths/invoke?…&amp;sig=…" autocomplete="off">
+          <div id="webhookStatus" class="config-status"></div>
+          <div class="demo" style="margin-top:14px">
+            <label for="demoCase">Trainer demo data (UAT cases)</label>
+            <select id="demoCase"><option value="">— choose a UAT case —</option></select>
+            <p class="small">Each case is one row of the UAT test script. Record what happens, not what you expected.</p>
+          </div>
+        </div>
+        <div class="card">
+          <h3>PV-2026-03 at a glance</h3>
+          <ul>
+            <li>Under SGD 10,000: finance officer approves.</li>
+            <li>SGD 10,000 to 50,000: Finance Manager approves.</li>
+            <li>Over SGD 50,000: CFO approves, plus a call-back to the number on file.</li>
+            <li>Payee account changed: call-back, whatever the amount.</li>
+            <li>Over SGD 10,000 by email or phone only: never paid on the message alone.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Why you only get a receipt</h3>
+          <ul>
+            <li>The Payment Checker briefs the approver; it decides nothing.</li>
+            <li>The approver's answer starts blank. Nobody answers, nobody is paid.</li>
+            <li>Rejected requests go to a call-back queue under a named person.</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <div class="training-banner">Training lab — Quillmere Financial Planners is fictitious. No real account, payment or advice. Synthetic test data only.</div>
+  <footer><div class="wrap"><span>© Quillmere Financial Planners Pte Ltd (fictitious) · internal use</span><span>PV-2026-03 · Owner: CFO</span></div></footer>
+
+  <script src="demo-cases.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

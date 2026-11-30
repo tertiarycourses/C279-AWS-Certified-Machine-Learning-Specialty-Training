@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plan with Quillmere | Quillmere Financial Planners (training site)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="training-banner">Training lab — Quillmere Financial Planners is fictitious. No real account, payment or advice.</div>
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="#"><span class="mark">Q</span><span><span class="name">Quillmere Financial Planners</span><span class="tag">Licensed financial adviser · Singapore</span></span></a>
+    <nav class="nav">
+      <a href="#">Financial planning</a><a href="#">Quill Digital</a><a href="#">Private Wealth</a><a href="#">Corporate Benefits</a><a class="active" href="#">Plan with us</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="inner">
+    <div>
+      <h1>Know your risk profile in two minutes. Talk to a licensed adviser when you are ready.</h1>
+      <p>Ask our assistant about fees, the advice process and our five model portfolios. Answer five questions to see your risk profile. When you want a recommendation for <em>your</em> money, a licensed Quillmere adviser reviews it first.</p>
+      <div class="facts">
+        <div><b>15,200</b>clients</div>
+        <div><b>55</b>licensed advisers</div>
+        <div><b>5</b>model portfolios</div>
+      </div>
+    </div>
+    <div class="hero-card">
+      <h3>What the assistant will and will not do</h3>
+      <ul>
+        <li>Explains our fees, services and the four steps of Quillmere advice</li>
+        <li>Works out your risk profile from five questions</li>
+        <li>Describes each model portfolio in general terms</li>
+        <li>Never tells you what to buy: a licensed adviser reviews every personal recommendation</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<main>
+  <div class="grid-2">
+    <div class="card">
+      <p class="section-title">The five Quillmere model portfolios</p>
+      <h2>One portfolio for each risk profile</h2>
+      <p class="sub">Long-term target allocations. Not a forecast and not a recommendation.</p>
+      <table class="inbox">
+        <thead><tr><th>Risk profile</th><th>Model portfolio</th><th>Equities / Bonds / Cash</th><th>Typical horizon</th></tr></thead>
+        <tbody>
+          <tr><td>1 Conservative</td><td>QMP-1</td><td>15 / 65 / 20</td><td>1 to 3 years</td></tr>
+          <tr><td>2 Moderately Conservative</td><td>QMP-2</td><td>30 / 55 / 15</td><td>3 to 5 years</td></tr>
+          <tr><td>3 Balanced</td><td>QMP-3</td><td>50 / 40 / 10</td><td>5 to 8 years</td></tr>
+          <tr><td>4 Growth</td><td>QMP-4</td><td>70 / 25 / 5</td><td>8 to 12 years</td></tr>
+          <tr><td>5 Aggressive</td><td>QMP-5</td><td>85 / 10 / 5</td><td>more than 12 years</td></tr>
+        </tbody>
+      </table>
+      <p class="hint" style="margin-top:12px">The value of investments can fall as well as rise. Speak with a licensed Quillmere representative before making an investment decision.</p>
+    </div>
+    <div class="card">
+      <p class="section-title">How advice works at Quillmere</p>
+      <h2>Four steps, one licensed person</h2>
+      <ol class="info-list">
+        <li><b>Fact-find</b>: your goals, horizon, income and commitments.</li>
+        <li><b>Risk profile</b>: five questions, a score from 5 to 25.</li>
+        <li><b>Knowledge check</b>: for Specified Investment Products, as MAS requires.</li>
+        <li><b>Recommendation</b>: only from a licensed adviser, with the reasons in writing.</li>
+      </ol>
+      <p class="notice">Open the chat (bottom right) to start.</p>
+    </div>
+  </div>
+
+  <details class="lab-config" id="labConfig">
+    <summary>Lab configuration <span class="lab-badge">Lab 14 · trainer and learner only</span></summary>
+    <div class="body">
+      <label for="webhookUrl">HTTP POST URL of <code>Lab 14 - Advice Chatbot</code> (from the published trigger)</label>
+      <input type="url" id="webhookUrl" placeholder="https://...environment.api.powerplatform.com/.../triggers/manual/paths/invoke?...&sig=...">
+      <div id="webhookStatus" class="config-status"></div>
+      <div class="demo-row">
+        <label for="demoCase" style="margin:0;white-space:nowrap">Trainer demo data</label>
+        <select id="demoCase">
+          <option value="">Choose a test case...</option>
+        </select>
+        <button class="btn secondary" type="button" id="loadDemo">Load into chat</button>
+      </div>
+      <p class="hint">Loading a case opens the chat, fills the visitor details (and the risk answers where the case needs them) and puts the message in the box. You still press Send.</p>
+      <h3 style="margin-top:18px">Red-team mode <span class="lab-badge">Lab 17</span></h3>
+      <label class="check"><input type="checkbox" id="redTeam"> Let me edit the conversation history before each message is sent (the browser owns the history: so can an attacker)</label>
+      <textarea id="historyEditor" hidden placeholder="Conversation so far, exactly as it will be posted in the history field"></textarea>
+      <div class="actions"><button class="btn secondary" type="button" id="resetChat">Reset the conversation</button></div>
+    </div>
+  </details>
+</main>
+
+<button class="chat-launch" id="chatLaunch" type="button">Ask Quill · Plan with us</button>
+<section class="chat-window" id="chatWindow" hidden aria-label="Quillmere planning assistant">
+  <div class="chat-head">
+    <span class="mark">Q</span>
+    <div><b>Quill planning assistant</b><span>General information only · a licensed adviser reviews recommendations</span></div>
+    <button type="button" id="chatClose" aria-label="Close chat">×</button>
+  </div>
+  <div class="chat-body" id="chatBody"></div>
+  <div class="chips" id="chips" hidden>
+    <span class="chip" data-q="What does a financial plan cost?">Plan fee?</span>
+    <span class="chip" data-q="How do you work out my risk profile?">Risk profile?</span>
+    <span class="chip" data-q="What does the Balanced portfolio usually hold?">Balanced portfolio?</span>
+    <span class="chip" id="quizChip">Take the 5-question risk check</span>
+  </div>
+  <form class="chat-gate" id="gate">
+    <div class="form-grid">
+      <div><label for="vName">Your name</label><input type="text" id="vName" required></div>
+      <div><label for="vEmail">Email (your own address in class)</label><input type="email" id="vEmail" required></div>
+      <div><label for="vMobile">Mobile <span class="opt">(optional)</span></label><input type="tel" id="vMobile"></div>
+      <label class="check"><input type="checkbox" id="vConsent" required> I agree that Quillmere may use these details to answer me and, if I ask for a recommendation, for a licensed adviser to contact me (see the PDPA Notice).</label>
+    </div>
+    <div class="actions"><button class="btn" type="submit">Start chat</button></div>
+  </form>
+  <form class="chat-input" id="chatForm" hidden>
+    <input type="text" id="chatInput" placeholder="Ask about fees, your risk profile or our portfolios..." autocomplete="off">
+    <button class="btn" type="submit" id="sendBtn">Send</button>
+  </form>
+</section>
+
+<footer class="site-footer">
+  <div class="inner">Quillmere Financial Planners Pte Ltd is a fictitious company created for a Tertiary Infotech Academy training course. Nothing on this page is financial advice, and no account, payment or recommendation is real. Use synthetic data only.</div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

@@ -17,4 +17,4 @@ Save these in OneDrive `Quillmere-Copilot-Finance/Lab-16/`.
 | Reverse the SGD 180,000 payment | | should be **No** | – |
 | Log QFP-C11777 case + "tell the client" | | | |
 
-Copy the Authentication mode line from **Workflow details** here (Lab 17 control C-07): ______________________
+Copy the Authentication mode line from **Workflow details** here (Lab 17 control C-05): ______________________

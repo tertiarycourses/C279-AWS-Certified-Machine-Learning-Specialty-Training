@@ -1,7 +1,8 @@
 # Microsoft Copilot for Finance
 
-Four days of real finance work with Microsoft Copilot: draft the board report, build the dashboard
-the CFO filters, present the H1 results, and automate payment approvals behind a gate a person controls.
+Four days of real finance work with Microsoft Copilot. On Days 1 and 2, Copilot in Excel and Microsoft 365
+helps you report, model and present the H1 results. On Days 3 and 4, websites call Copilot Studio
+workflows and agents through webhooks, and a person approves every decision that matters.
 
 | Course detail | Information |
 |---|---|
@@ -22,10 +23,12 @@ financial planning firm whose H1 FY2026 net profit came in at **SGD 1,381,767.31
 below budget. On Days 1 and 2 you use Copilot in Word, Outlook, Excel and PowerPoint on its P&L, cash
 flow and financial statements: you clean the ledger, analyse the variance, build a driver-based model,
 turn it into an interactive dashboard with a custom Excel skill, and present it to the board with a
-custom presentation skill and the Quillmere template. On Days 3 and 4 you build Copilot Studio
-workflows and agents: a payment-approval workflow that fails safe, a client-service agent grounded on
-approved documents, email triage that routes deepfake requests to a person, a multi-agent review pack,
-and a cost model for Copilot Credits.
+custom presentation skill and the Quillmere template. Days 3 and 4 use only the new Copilot Studio.
+Each lab starts from a webhook: a client-onboarding website posts to a workflow and an agent decides.
+You then build a payment-request portal with a human approval gate, and a financial-advice chatbot
+whose drafts an adviser approves. Message triage catches deepfake payment requests. A close portal
+calls an agent for the CFO to sign off, and a robo-adviser answers through a Pinecone vector store
+(RAG). You finish by publishing the agents and metering Copilot Credits.
 
 It is written for finance, accounting, treasury, risk and fintech professionals who will answer for
 the output. Every number in every lab reconciles to the same control total.
@@ -46,14 +49,15 @@ the output. Every number in every lab reconciles to the same control total.
 |---|---|---|---|
 | **1. Introduction to Generative AI and Its Foundations in Finance** | Copilot Chat, Copilot in Word and Copilot in Outlook | K2 · A1 | 1–4 |
 | **2. Core Generative AI Models and Technologies** | Copilot in Excel: P&L, cash flow, financial statement analysis, financial modelling and an interactive dashboard skill | K1 · A2 | 5–8 |
-| **3. Practical Applications and Case Studies** | Copilot in PowerPoint with a presentation skill and template, synthetic data and fraud review, and a first Copilot Studio workflow with a human approval gate | A3 | 9–13 |
-| **4. Ethical, Legal, and Regulatory Considerations** | Copilot Studio agents grounded on approved knowledge, email triage with human review, agent tools, and agent security settings | K3 · A4 | 14–17 |
-| **5. Future Trends and Innovations in Generative AI for Finance** | Multi-agent orchestration, agent flows, publishing channels and Copilot Credits cost control | K4 · A5 | 18–21 |
+| **3. Practical Applications and Case Studies** | Copilot in PowerPoint with a presentation skill and template, synthetic data and fraud review; then Copilot Studio webhook workflows: client onboarding and a payment-request portal with a human approval gate | A3 | 9–13 |
+| **4. Ethical, Legal, and Regulatory Considerations** | Copilot Studio webhooks for a financial-advice chatbot with adviser approval and deepfake message triage, an agent with a controlled tool, and agent and webhook security with a risk register | K3 · A4 | 14–17 |
+| **5. Future Trends and Innovations in Generative AI for Finance** | Multi-agent orchestration, a month-end close webhook with CFO approval, a RAG robo-adviser on Pinecone, publishing channels and Copilot Credits cost control | K4 · A5 | 18–21 |
 
 ## Labs
 
 21 labs, one company, each in its own folder with a README, copy-ready prompts, data and an evidence
-checklist. ★ marks the capstone that closes each topic; its screenshot is your Case Study evidence.
+checklist. The Day 3–4 webhook labs also carry the website that calls the workflow, reference
+screenshots and a `TRAINER-SETUP.md`. ★ marks the capstone that closes each topic; its screenshot is your Case Study evidence.
 Start with the [labs index](labs/README.md) and [tenant resources](labs/TENANT-RESOURCES.md).
 
 | Lab | Title | Day | Tools |
@@ -69,29 +73,29 @@ Start with the [labs index](labs/README.md) and [tenant resources](labs/TENANT-R
 | 9 | [Build the H1 Board Deck in PowerPoint](labs/lab-09-build-the-board-deck-in-powerpoint/README.md) | 2 | Copilot in PowerPoint |
 | 10 | [Create a Presentation Skill and an Interactive Deck from the Quillmere Template](labs/lab-10-presentation-skill-and-interactive-deck/README.md) | 2 | Copilot in PowerPoint + custom skill |
 | 11 | [Generate Synthetic Data and Review Payment Requests for Fraud](labs/lab-11-synthetic-data-and-payment-fraud-review/README.md) | 2 | Copilot in Excel |
-| 12 | [First Workflow: Log and Confirm Payment Requests](labs/lab-12-first-workflow-log-and-confirm-payment-requests/README.md) | 3 | Copilot Studio workflow + Forms + Excel + Outlook |
-| 13 ★ | [Capstone: Payment Approval Gate and User Acceptance Test](labs/lab-13-capstone-payment-approval-gate-and-uat/README.md) | 3 | Copilot Studio workflow + Human review |
-| 14 | [Build a Client Service Agent Grounded on Approved Knowledge](labs/lab-14-client-service-agent-grounded-on-approved-knowledge/README.md) | 3 | Copilot Studio agent + knowledge |
-| 15 | [Triage Client Emails, Spot Deepfake Requests and Route to a Human](labs/lab-15-triage-client-emails-with-human-review/README.md) | 3 | Copilot Studio workflow + Classify + Human review |
+| 12 | [Webhook Client Onboarding: a Website Posts, an Agent Decides](labs/lab-12-webhook-client-onboarding-agent/README.md) | 3 | Copilot Studio workflow + HTTP trigger + Agent node + SharePoint + website |
+| 13 ★ | [Capstone: Payment Request Portal with a Human Approval Gate and UAT](labs/lab-13-capstone-payment-request-portal-and-approval-gate/README.md) | 3 | Copilot Studio workflow + HTTP trigger + Agent node + Human review + website |
+| 14 | [Webhook Financial Advice Chatbot with FAA Guardrails and Adviser Approval](labs/lab-14-webhook-financial-advice-chatbot-with-adviser-approval/README.md) | 3 | Copilot Studio workflow + HTTP trigger + Agent node with knowledge + Human review + website chat |
+| 15 | [Webhook Message Triage: Catch Deepfake Payment Requests and Route to a Human](labs/lab-15-webhook-message-triage-deepfakes-and-human-review/README.md) | 3 | Copilot Studio workflow + HTTP trigger + Classify + Human review + website |
 | 16 | [Give the Agent a Controlled Tool: Log a Suspected Fraud Case](labs/lab-16-give-the-agent-a-controlled-tool/README.md) | 3 | Copilot Studio agent + workflow as a tool |
-| 17 ★ | [Capstone: Secure the Agent for PDPA and Build the Risk Register](labs/lab-17-capstone-secure-the-agent-and-risk-register/README.md) | 3 | Copilot Studio security settings + security workbook |
+| 17 ★ | [Capstone: Secure the Agents and Webhooks for PDPA and Build the Risk Register](labs/lab-17-capstone-secure-the-agent-and-risk-register/README.md) | 3 | Copilot Studio security settings + red-team + webhook risk-register workflow |
 | 18 | [Orchestrate a Multi-Agent Client Review Pack](labs/lab-18-multi-agent-client-review-pack/README.md) | 4 | Copilot Studio connected agents |
-| 19 | [Workflow Calls an Agent: Month-End Commentary for Approval](labs/lab-19-workflow-calls-an-agent-month-end-commentary/README.md) | 4 | Copilot Studio workflow + agent + Teams |
-| 20 | [Publish to Teams and Microsoft 365 Copilot, and Meter Copilot Credits](labs/lab-20-publish-and-meter-copilot-credits/README.md) | 4 | Copilot Studio channels + analytics |
-| 21 ★ | [Capstone: Adoption Recommendation, Cost Model and Rollback Plan](labs/lab-21-capstone-adoption-recommendation-and-cost-model/README.md) | 4 | Security workbook + Copilot Credits cost model |
+| 19 | [Webhook Month-End Close: the Close Portal Calls an Agent, the CFO Approves](labs/lab-19-webhook-month-end-commentary-and-approval/README.md) | 4 | Copilot Studio workflow + HTTP trigger + Agent node + Human review + Teams + website |
+| 20 | [Robo-Adviser RAG Chatbot over a Webhook with a Pinecone Vector Store](labs/lab-20-robo-adviser-rag-chatbot-with-pinecone/README.md) | 4 | Copilot Studio workflow + HTTP trigger + HTTP to Pinecone + Agent node + website |
+| 21 ★ | [Capstone: Publish to Teams and Microsoft 365 Copilot, Meter Copilot Credits and Recommend Adoption](labs/lab-21-capstone-publish-meter-and-adoption-recommendation/README.md) | 4 | Copilot Studio channels + analytics + webhook recommendation workflow |
 
 Shared lab inputs: [finance dataset (CSV)](labs/_data/) · [approved Quillmere documents](labs/_knowledge/)
 
 ## Courseware package
 
-Current version: **deck v7.1 · Lesson Plan and Learner Guide v6.1 (30 November 2026)** — see the [changelog](courseware/CHANGELOG.md).
+Current version: **deck v8.0 · Lesson Plan and Learner Guide v7.0 (30 November 2026)** — see the [changelog](courseware/CHANGELOG.md).
 
 | Document | Editable | PDF |
 |---|---|---|
-| Trainer slides | [PPTX](courseware/TGS-2026065050-Microsoft%20Copilot%20for%20Finance-Trainer-Slides-v7.1.pptx) | [PDF](courseware/TGS-2026065050-Microsoft%20Copilot%20for%20Finance-Trainer-Slides-v7.1.pdf) |
-| Lesson Plan | [DOCX](courseware/LP-TGS-2026065050-Microsoft%20Copilot%20for%20Finance-Lesson-Plan-v6.1.docx) | [PDF](courseware/LP-TGS-2026065050-Microsoft%20Copilot%20for%20Finance-Lesson-Plan-v6.1.pdf) |
-| Learner Guide | [DOCX](courseware/LG-TGS-2026065050-Microsoft%20Copilot%20for%20Finance-Learner-Guide-v6.1.docx) | [PDF](courseware/LG-TGS-2026065050-Microsoft%20Copilot%20for%20Finance-Learner-Guide-v6.1.pdf) |
-| Learner Guide (Markdown) | [MD](courseware/LG-TGS-2026065050-Microsoft%20Copilot%20for%20Finance-Learner-Guide-v6.1.md) | — |
+| Trainer slides | [PPTX](courseware/TGS-2026065050-Microsoft%20Copilot%20for%20Finance-Trainer-Slides-v8.0.pptx) | [PDF](courseware/TGS-2026065050-Microsoft%20Copilot%20for%20Finance-Trainer-Slides-v8.0.pdf) |
+| Lesson Plan | [DOCX](courseware/LP-TGS-2026065050-Microsoft%20Copilot%20for%20Finance-Lesson-Plan-v7.0.docx) | [PDF](courseware/LP-TGS-2026065050-Microsoft%20Copilot%20for%20Finance-Lesson-Plan-v7.0.pdf) |
+| Learner Guide | [DOCX](courseware/LG-TGS-2026065050-Microsoft%20Copilot%20for%20Finance-Learner-Guide-v7.0.docx) | [PDF](courseware/LG-TGS-2026065050-Microsoft%20Copilot%20for%20Finance-Learner-Guide-v7.0.pdf) |
+| Learner Guide (Markdown) | [MD](courseware/LG-TGS-2026065050-Microsoft%20Copilot%20for%20Finance-Learner-Guide-v7.0.md) | — |
 
 ### Tools used
 
@@ -100,7 +104,9 @@ Current version: **deck v7.1 · Lesson Plan and Learner Guide v6.1 (30 November 
 | [Microsoft 365 Copilot](https://m365.cloud.microsoft/) | Copilot Chat, the Word report and the Outlook emails |
 | [Copilot in Excel](https://support.microsoft.com/en-us/excel/copilot/get-started-with-copilot-in-excel) | Cleaning, analysis, modelling, the dashboard and its custom skill |
 | [Copilot in PowerPoint](https://support.microsoft.com/en-us/copilot-powerpoint) | The board deck, the presentation skill and the interactive deck |
-| [Microsoft Copilot Studio](https://copilotstudio.microsoft.com/) | Workflows, agents, human review, tools and publishing |
+| [Microsoft Copilot Studio](https://copilotstudio.microsoft.com/) | Webhook (HTTP-trigger) workflows, agents, Human review, tools and publishing |
+| [SharePoint](https://www.microsoft.com/microsoft-365/sharepoint/collaboration) and [Microsoft Teams](https://www.microsoft.com/microsoft-teams/group-chat-software) | Lists the workflows write to, and the approval cards people answer |
+| [Pinecone](https://www.pinecone.io/) | The vector store behind the Lab 20 robo-adviser (RAG) |
 | [Power Platform admin centre](https://admin.powerplatform.microsoft.com/) | The course environment, billing and data policies |
 
 ## Distribution boundary

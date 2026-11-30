@@ -1,0 +1,18 @@
+Application ID: APP-@{formatDateTime(utcNow(),'yyyyMMddHHmmss')}
+Existing client found: @{greater(length(body('Get_client_by_NRIC')?['value']), 0)}
+Full Name: @{toUpper(trim(triggerBody()?['fullName']))}
+NRIC: @{toUpper(trim(triggerBody()?['nric']))}
+Date of Birth: @{triggerBody()?['dateOfBirth']}
+Age: @{div(sub(ticks(utcNow()), ticks(triggerBody()?['dateOfBirth'])), 315360000000000)}
+Nationality: @{triggerBody()?['nationality']}
+Residency Status: @{triggerBody()?['residencyStatus']}
+Account Type: @{triggerBody()?['accountType']}
+Employment Status: @{triggerBody()?['employmentStatus']}
+Occupation: @{triggerBody()?['occupation']}
+Annual Income (SGD): @{triggerBody()?['annualIncome']}
+Net Personal Assets (SGD): @{triggerBody()?['netPersonalAssets']}
+Accredited Investor opt-in: @{triggerBody()?['aiOptIn']}
+Source of Funds: @{triggerBody()?['sourceOfFunds']}
+Initial Investment (SGD): @{triggerBody()?['initialInvestment']}
+PEP: @{triggerBody()?['pep']}
+Tax Resident Outside Singapore: @{triggerBody()?['foreignTaxResident']}

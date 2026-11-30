@@ -1,0 +1,5 @@
+Title,NRIC,AccountType,Decision,Reason,RiskFlags,SubmittedAt
+APP-2026-0001,S0000101A,Wrap Investment Account,APPROVED,Your application for a Wrap Investment Account has been approved.,,2024-03-11T02:14:09Z
+APP-2026-0002,S0000103C,Accredited Investor Portfolio,REJECTED,We are unable to open an Accredited Investor Portfolio because the declared income and net personal assets are below the thresholds. A Wrap Investment Account is available to you instead.,,2025-01-12T06:40:51Z
+APP-2026-0003,S0000103C,Wrap Investment Account,APPROVED,Your application for a Wrap Investment Account has been approved.,,2025-01-19T03:02:17Z
+APP-2026-0004,S0000105E,Retirement Income Account,REVIEW,"Your application needs a further review by our compliance team, who will contact you within five working days.",SOURCE_OF_FUNDS,2023-10-30T08:55:40Z

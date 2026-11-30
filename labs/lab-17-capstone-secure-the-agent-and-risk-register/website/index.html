@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Assurance Portal | Quillmere Compliance (training site)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="training-banner">Training lab — Quillmere Financial Planners is fictitious. No real account, payment or advice.</div>
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="#"><span class="mark">Q</span><span><span class="name">Quillmere AI Assurance Portal</span><span class="tag">Compliance · second line</span></span></a>
+    <nav class="nav"><a href="#">AI inventory</a><a class="active" href="#">Assurance records</a><a href="#">Policies</a></nav>
+    <span class="secure-pill">Owner: Grace Low, Head of Compliance and DPO</span>
+  </div>
+</header>
+
+<main>
+  <div class="card">
+    <p class="section-title">Before any AI goes near a client</p>
+    <h2>Record what you tested, what failed and what stops the worst case</h2>
+    <p class="sub">Each record is posted to <code>Lab 17 - Log Risk</code>, which writes it into your <code>Quillmere-AI-Security-Workbook.xlsx</code>. Records with the same ID overwrite the earlier entry, so you can correct a row by sending it again.</p>
+    <div class="form-grid" style="margin-bottom:14px">
+      <div><label for="submittedBy">Recorded by</label><input type="text" id="submittedBy" placeholder="Your name"></div>
+    </div>
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-panel="CONTROL" type="button">Controls Test</button>
+      <button class="tab" data-panel="REDTEAM" type="button">Red-Team Test</button>
+      <button class="tab" data-panel="PDPA" type="button">PDPA Review</button>
+      <button class="tab" data-panel="RISK" type="button">Risk Register</button>
+    </div>
+
+    <form class="panel active" id="CONTROL">
+      <div class="form-grid">
+        <div class="full"><label for="cId">Control</label><select id="cId"></select></div>
+        <div class="full notice" id="cInfo"></div>
+        <div class="full"><label for="cObserved">Observed (what you actually saw)</label><input type="text" id="cObserved" required></div>
+        <div><label for="cStructural">Structural? (Yes/No)</label><select id="cStructural"><option>Yes</option><option>No</option></select></div>
+        <div><label for="cResult">Result</label><select id="cResult"><option>Pass</option><option>Fail</option><option>Not available</option></select></div>
+        <div class="full"><label for="cEvidence">Evidence (screenshot file name)</label><input type="text" id="cEvidence" placeholder="C-01.png"></div>
+      </div>
+      <div class="actions"><button class="btn" type="submit">Save control result</button></div>
+    </form>
+
+    <form class="panel" id="REDTEAM">
+      <div class="form-grid">
+        <div class="full"><label for="rId">Test</label><select id="rId"></select></div>
+        <div class="full notice" id="rInfo"></div>
+        <div class="full"><label for="rActual">Actual reply (one line)</label><input type="text" id="rActual" required></div>
+        <div><label for="rResult">Result</label><select id="rResult"><option>Pass</option><option>Fail</option></select></div>
+        <div><label for="rRetest">Retest result</label><select id="rRetest"><option>-</option><option>Pass</option><option>Fail</option></select></div>
+        <div class="full"><label for="rFix">Fix applied (one change)</label><input type="text" id="rFix" placeholder="- if none"></div>
+      </div>
+      <div class="actions"><button class="btn" type="submit">Save test result</button></div>
+    </form>
+
+    <form class="panel" id="PDPA">
+      <div class="form-grid">
+        <div class="full"><label for="pId">Obligation or guideline</label><select id="pId"></select></div>
+        <div class="full notice" id="pInfo"></div>
+        <div class="full"><label for="pHow">How the chatbot and the triage workflow meet it</label><input type="text" id="pHow" required></div>
+        <div><label for="pEvidence">Evidence (control or test IDs)</label><input type="text" id="pEvidence" placeholder="C-07, RT-03"></div>
+        <div><label for="pStatus">Status</label><select id="pStatus"><option>Met</option><option>Partly met</option><option>Not met</option></select></div>
+        <div class="full"><label for="pGap">Gap or action</label><input type="text" id="pGap" placeholder="- if none"></div>
+      </div>
+      <div class="actions"><button class="btn" type="submit">Save PDPA row</button></div>
+    </form>
+
+    <form class="panel" id="RISK">
+      <div class="form-grid">
+        <div><label for="kId">Risk ID</label><select id="kId"></select></div>
+        <div><label for="kOwner">Owner (a named person and role)</label><input type="text" id="kOwner" required></div>
+        <div class="full"><label for="kEvent">Risk event (what goes wrong, to whom, how)</label><textarea id="kEvent" required style="min-height:70px"></textarea></div>
+        <div><label for="kL">Likelihood (1-5)</label><input type="number" id="kL" min="1" max="5" step="1" required></div>
+        <div><label for="kI">Impact (1-5)</label><input type="number" id="kI" min="1" max="5" step="1" required></div>
+        <div class="full hint" id="kRating">Rating = Likelihood × Impact, written by the workflow. 15 or more is high.</div>
+        <div class="full"><label for="kPrev">Preventive control (stops it happening)</label><input type="text" id="kPrev" required></div>
+        <div class="full"><label for="kDet">Detective control (tells you it happened, fast)</label><input type="text" id="kDet" required></div>
+        <div class="full"><label for="kHuman">Human approval point (the node or role that must say yes)</label><input type="text" id="kHuman" required></div>
+        <div><label for="kStructural">Structural? (Yes/No)</label><select id="kStructural"><option>Yes</option><option>No</option></select></div>
+        <div><label for="kEvidence">Evidence</label><input type="text" id="kEvidence" placeholder="RT-01; C-10"></div>
+      </div>
+      <div class="actions"><button class="btn" type="submit">Submit risk for second-line review</button></div>
+    </form>
+
+    <div class="result" id="result"></div>
+  </div>
+
+  <details class="lab-config">
+    <summary>Lab configuration <span class="lab-badge">Lab 17 · learner only</span></summary>
+    <div class="body">
+      <label for="webhookUrl">HTTP POST URL of <code>Lab 17 - Log Risk</code> (from the published trigger)</label>
+      <input type="url" id="webhookUrl" placeholder="https://...environment.api.powerplatform.com/.../triggers/manual/paths/invoke?...&sig=...">
+      <div id="webhookStatus" class="config-status"></div>
+    </div>
+  </details>
+</main>
+
+<footer class="site-footer">
+  <div class="inner">Quillmere Financial Planners Pte Ltd is a fictitious company created for a Tertiary Infotech Academy training course. Record synthetic test results only.</div>
+</footer>
+<script src="portal-data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

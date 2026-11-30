@@ -1,0 +1,36 @@
+{
+  "type": "object",
+  "properties": {
+    "applicationId": {
+      "type": "string",
+      "description": "The application reference, e.g. APP-20261201093045"
+    },
+    "decision": {
+      "type": "string",
+      "enum": [
+        "APPROVED",
+        "REJECTED",
+        "DUPLICATE",
+        "REVIEW"
+      ],
+      "description": "The onboarding decision"
+    },
+    "reason": {
+      "type": "string",
+      "description": "One or two sentences stating the decision and the exact reason"
+    },
+    "riskFlags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Risk flags raised, empty when none"
+    }
+  },
+  "required": [
+    "applicationId",
+    "decision",
+    "reason",
+    "riskFlags"
+  ]
+}

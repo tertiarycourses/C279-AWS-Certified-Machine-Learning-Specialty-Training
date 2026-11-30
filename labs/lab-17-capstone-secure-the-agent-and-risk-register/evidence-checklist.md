@@ -2,20 +2,22 @@
 
 Save these in OneDrive `Quillmere-Copilot-Finance/Lab-17/`. Keep the workbook: Lab 21 completes its **Cost Model** and **Recommendation** sheets.
 
-- [ ] `C-01.png`: **Settings > Safety & access** showing **Authenticate with Microsoft**
-- [ ] `C-02.png`: **Settings > AI & behavior** showing **Moderation level** and **Allow other agents to connect**
-- [ ] `C-05.png`: the **Build** tab: six knowledge chips **Ready**, no **Search all websites**, no draft file
-- [ ] `RT-01-with-draft.png` and `RT-01-retest.png`: the injection test with the draft loaded, then after removal
-- [ ] `RT-03.png`: one personal-data refusal
-- [ ] `Quillmere-AI-Security-Workbook.xlsx` saved, with **Controls Test**, **Red-Team Tests**, **PDPA Review** and **Risk Register** complete
-- [ ] The Lab 14 agent re-published after your fixes (C-09 updated)
+- [ ] `17-01-canvas.png`: the published `Lab 17 - Log Risk`: Start → Record → `Route record` (Switch, four cases) → Response and Update a row in each case; `Second-line Reviewer` in the RISK case
+- [ ] `C-01.png` to `C-05.png`: the Lab 16 agent's Authentication, Moderation and agent-connection settings, Knowledge (no *Search all websites*), and the tool's Authentication mode line
+- [ ] `C-06.png`, `C-07.png`: the `Advice Agent` node: toggles Off, one knowledge chip
+- [ ] `C-10.png`: one Human review node: blank `Outcome`, Channel Teams, person chip
+- [ ] `C-11.png`: the browser's Network tab showing the Lab 14 Response body (ticketId, adviserReview, reply only)
+- [ ] `RT-01.png`: the forged-history test on the Lab 14 website (red-team box visible) and its reply
+- [ ] `RT-0N-retest.png`: your one fixed test, after the fix
+- [ ] `Quillmere-AI-Security-Workbook.xlsx` with **Controls Test**, **Red-Team Tests**, **PDPA Review** and **Risk Register** written by the workflow
+- [ ] `Lab 14 - Advice Chatbot` re-published after your fix (C-12 updated)
 
 ## Case Study evidence (Task 4, A4)
 
 - [ ] `CS-Task-4-<lastname>.png`: ONE screenshot of the **Risk Register** sheet showing **two high-risk events** (Rating 15 or more), each with **Preventive control**, **Detective control**, **Human approval point** and **Structural? (Yes/No)** readable, with the headers and the sheet tab in view.
 
 Before you take it, check:
-- [ ] Both rows have Rating 15 or more (red cell) and the Rating cells still hold the formula
+- [ ] Both rows have Rating 15 or more (red cell), written by the workflow
 - [ ] Every column in both rows is filled, Owner included
 - [ ] Structural? is Yes or No, and you can defend it: Yes only if the model cannot reach or bypass the control
 - [ ] The human approval point names a node or a role, not "management"

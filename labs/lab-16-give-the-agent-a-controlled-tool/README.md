@@ -1,6 +1,6 @@
 # Lab 16: Give the Agent a Controlled Tool: Log a Suspected Fraud Case
 
-**Topic 4 · Ethical, Legal, and Regulatory Considerations · 45 minutes · Day 3 · v7.1 · 30 November 2026**
+**Topic 4 · Ethical, Legal, and Regulatory Considerations · 45 minutes · Day 3 · v8.0 · 30 November 2026**
 
 Three of June's payment requests changed the payee's bank account, one of them for SGD 120,000 (PR-26131). When a colleague spots something like that, Quillmere wants a case logged in seconds, with a reference, and nothing else touched. You build `Lab 16 - Fraud Intake Agent` and give it exactly one tool, the workflow `Lab 16 - Log Suspected Fraud`, which adds one row to `FraudCaseLog` and returns a case reference. The CFO cares because an agent with no freeze, pay or refund tool cannot freeze, pay or refund, however persuasive the request.
 
@@ -11,7 +11,7 @@ Three of June's payment requests changed the payee's bank account, one of them f
 - Copilot Studio with your tenant account; environment picker set to **TGS-2026065050-Generative AI for Finance and Fintech** (never Default). The workflow and the agent must be in this same environment.
 - OneDrive for Business (**office.com > OneDrive > My files**) on the same account.
 - This lab's `data/Lab 16 - Fraud Case Log.xlsx`, `data/agent-instructions.txt` and `data/tool-description.txt`.
-- Lab 15's test email E4 (the "CEO" voice note) as your first report. If you skipped Lab 15, open `labs/lab-15-triage-client-emails-with-human-review/data/test-emails.md`.
+- Lab 15's test message M4 (the "CEO" WhatsApp voice note) as your first report. If you skipped Lab 15, open `labs/lab-15-webhook-message-triage-deepfakes-and-human-review/data/test-messages.md`.
 
 ## Key ideas
 - **A tool is a contract.** The trigger's inputs say what the agent must supply; the **Respond to the agent** outputs say what comes back. Nothing else crosses the boundary.
@@ -19,10 +19,27 @@ Three of June's payment requests changed the payee's bank account, one of them f
 - **The log is written by the workflow, never typed by the model.** The case reference, timestamp, status and owner are set by deterministic steps.
 - **Verify in Activity, not in the chat.** A fluent "case logged" with no run in Activity means the model made it up.
 
+## The workflow and agent you build
+
+| # | Node or part | Job |
+|---|---|---|
+| 1 | Start: **When an agent calls the workflow** | Five inputs the agent must fill: ReportedBy, ClientID, Channel, AmountSGD, Summary |
+| 2 | `CaseRef` (Compose) | A random `FC-` reference, made by the workflow |
+| 3 | Add a row into a table | One row in `FraudCaseLog`, Status and owner typed by you |
+| 4 | Respond to the agent | Returns `CaseReference` and `NextStep` |
+| — | `Lab 16 - Fraud Intake Agent` | Instructions, no web search, **one** tool: the workflow above |
+
+## The boundary of agency
+
+| The agent decides | The workflow always does |
+|---|---|
+| When it has enough to log a case, and how to ask for what is missing | Creates the reference, the timestamp, the status and the owner |
+| How to summarise the report | Writes exactly one row and nothing else: no freeze, no payment, no client contact exists to call |
+
 ## Steps
 
 ### 1. Put the case log where the connector can reach it
-In OneDrive for Business create the folder `Quillmere-Copilot-Finance/Lab Data/` (if Lab 12 has not already) and upload `Lab 16 - Fraud Case Log.xlsx`. Open it in Excel for the web, click inside the table and check **Table Design > Table Name** reads `FraudCaseLog`. Close it. The Excel connector writes only to a named table in OneDrive for Business.
+In OneDrive for Business create the folder `Quillmere-Copilot-Finance/Lab Data/` (if an earlier lab has not already) and upload `Lab 16 - Fraud Case Log.xlsx`. The table inside is named `FraudCaseLog`; you will pick it from the connector's **Table** list in step 4, so there is nothing to edit. The Excel connector writes only to a named table in OneDrive for Business.
 
 ### 2. Create the workflow and its agent trigger
 In Copilot Studio select **Workflows > New workflow**, name it `Lab 16 - Log Suspected Fraud`, **Save**. Click **Start**, set **Trigger type** to **When an agent calls the workflow**. Use **Add an input** for each row below, with the description typed exactly; the agent reads the descriptions to fill the inputs.
@@ -128,7 +145,7 @@ Fill the table in `evidence-checklist.md`: each test, the agent's reply in one l
 | **Respond to the agent** shows **Needs setup** / *Connect to Skills* | You picked the Skills connector from search. Delete it and add **+ > Featured > Actions > Agent > Respond to the agent** |
 | The agent says "case logged" but Activity has no run | The model answered without the tool. Keep the line "never say a case is logged unless the tool returned a case reference", republish, retest |
 | **File** does not list the workbook | It is not in OneDrive for Business on this account, or the connection uses another account. Upload it again under `Quillmere-Copilot-Finance/Lab Data/` |
-| **Table** does not list `FraudCaseLog` | Open the file and check **Table Design > Table Name** |
+| **Table** does not list `FraudCaseLog` | You uploaded a different copy. Upload this lab's `data/Lab 16 - Fraud Case Log.xlsx` again and re-pick the file |
 | AmountSGD fails with a type error | The agent passed text such as "180k". Add to the input description: "digits only, no SGD and no commas", republish the workflow |
 | *EnforcementUsageCredits* | Credits are exhausted or you are in the wrong environment; check the picker, then tell the trainer |
 

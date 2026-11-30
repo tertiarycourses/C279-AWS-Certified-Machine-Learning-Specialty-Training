@@ -1,6 +1,6 @@
 # Lab 4: Capstone: AI Innovation Brief and Use-Case Map
 
-**Topic 1 · Introduction to Generative AI and Its Foundations in Finance · 55 minutes · Day 1 · v7.1 · 30 November 2026**
+**Topic 1 · Introduction to Generative AI and Its Foundations in Finance · 55 minutes · Day 1 · v8.0 · 30 November 2026**
 
 Daniel Rahman will approve three AI pilots at the H2 planning meeting, and only three. You will finish the use-case map that decides which three, in what order and under whose name, write the two-page AI Innovation Brief that asks for his decision, and send it to him (to your own address in class). Licence costs ran SGD 183,871.22 over budget in H1; this brief is how Quillmere turns those licences into checked work instead of new risk.
 

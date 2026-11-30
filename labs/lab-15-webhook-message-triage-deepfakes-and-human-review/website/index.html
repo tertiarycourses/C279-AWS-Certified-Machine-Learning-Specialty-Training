@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Secure messages | Quillmere Client Portal (training site)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="training-banner">Training lab — Quillmere Financial Planners is fictitious. No real account, payment or advice.</div>
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="#"><span class="mark">Q</span><span><span class="name">Quillmere Client Portal</span><span class="tag">Secure messages</span></span></a>
+    <nav class="nav">
+      <a href="#">Portfolio</a><a href="#">Statements</a><a href="#">Withdrawals</a><a class="active" href="#">Messages</a><a href="#">Profile</a>
+    </nav>
+    <span class="secure-pill">🔒 Signed in (training)</span>
+  </div>
+</header>
+
+<main>
+  <div class="grid-2">
+    <div class="card">
+      <p class="section-title">New secure message</p>
+      <h2>Write to Quillmere</h2>
+      <p class="sub">Every message is logged and routed to the right team. Advisers also forward emails, WhatsApp voice-note transcripts and phone notes here, so nothing arrives outside the log.</p>
+      <form id="msgForm">
+        <div class="form-grid">
+          <div><label for="senderName">Your name</label><input type="text" id="senderName" required></div>
+          <div><label for="senderEmail">Email</label><input type="email" id="senderEmail" required></div>
+          <div><label for="clientId">Client ID <span class="opt">(e.g. QFP-C10009)</span></label><input type="text" id="clientId"></div>
+          <div><label for="channel">How it reached us</label>
+            <select id="channel">
+              <option>Portal message</option>
+              <option>Email forwarded by adviser</option>
+              <option>WhatsApp voice note transcript</option>
+              <option>Phone call note</option>
+            </select>
+          </div>
+          <div class="full"><label for="subject">Subject</label><input type="text" id="subject" required></div>
+          <div class="full"><label for="body">Message</label><textarea id="body" required></textarea></div>
+        </div>
+        <div class="actions">
+          <button class="btn" type="submit" id="sendBtn">Send securely</button>
+          <span class="timer" id="timer"></span>
+        </div>
+      </form>
+      <div class="result" id="result"></div>
+    </div>
+
+    <div class="card">
+      <p class="section-title">Your messages</p>
+      <h2>Sent from this browser</h2>
+      <table class="inbox">
+        <thead><tr><th>Reference</th><th>Subject</th><th>Status</th></tr></thead>
+        <tbody id="sent"><tr><td colspan="3" class="hint">Nothing sent yet.</td></tr></tbody>
+      </table>
+      <h3>Before you send money instructions</h3>
+      <ul class="info-list">
+        <li>We never act on a payment instruction for more than SGD 10,000 received only by message, email or phone.</li>
+        <li>Any change of payout bank account needs a call-back to the number already on file, whatever the amount.</li>
+        <li>We never ask for your password or one-time password.</li>
+      </ul>
+    </div>
+  </div>
+
+  <details class="lab-config">
+    <summary>Lab configuration <span class="lab-badge">Lab 15 · trainer and learner only</span></summary>
+    <div class="body">
+      <label for="webhookUrl">HTTP POST URL of <code>Lab 15 - Message Triage</code> (from the published trigger)</label>
+      <input type="url" id="webhookUrl" placeholder="https://...environment.api.powerplatform.com/.../triggers/manual/paths/invoke?...&sig=...">
+      <div id="webhookStatus" class="config-status"></div>
+      <div class="demo-row">
+        <label for="demoCase" style="margin:0;white-space:nowrap">Trainer demo data</label>
+        <select id="demoCase"><option value="">Choose a test message...</option></select>
+        <button class="btn secondary" type="button" id="loadDemo">Load into form</button>
+      </div>
+      <p class="hint">Loading a message fills the form; you still press Send. Put your own name in front of the subject if several learners share one log.</p>
+    </div>
+  </details>
+</main>
+
+<footer class="site-footer">
+  <div class="inner">Quillmere Financial Planners Pte Ltd is a fictitious company created for a Tertiary Infotech Academy training course. All names, client IDs, amounts and bank details are synthetic; the bank details are deliberately invalid.</div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

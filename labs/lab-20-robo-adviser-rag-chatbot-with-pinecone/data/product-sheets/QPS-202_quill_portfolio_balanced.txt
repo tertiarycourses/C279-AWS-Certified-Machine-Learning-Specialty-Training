@@ -1,0 +1,29 @@
+Product code: QPS-202
+Product name: Quill Portfolio Balanced
+Product type: Quill Digital managed portfolio (robo-advice)
+Provider: Quill Digital, Quillmere Financial Planners (fictitious)
+Risk class: 3 (Balanced)
+Product classification: Not a Specified Investment Product
+Distributed by: Quillmere Financial Planners Pte Ltd (fictitious), a licensed financial adviser
+
+Objective: Balanced growth and income through a portfolio of index funds rebalanced by algorithm.
+
+Key features:
+- Target allocation 50% equities, 45% bonds, 5% cash
+- Automatic rebalancing when any asset drifts 5 points
+- Quarterly portfolio report in the Quill app
+
+Minimum investment or premium: SGD 100 to start; no minimum top-up
+Fees and charges: Quill Digital fee 0.50% a year on the first SGD 100,000, 0.40% above; underlying fund expense ratio about 0.22% a year; no sales charge
+The Quillmere platform fee is charged separately on wrap-platform accounts; see the Quillmere Fee Schedule 2026.
+Dealing and liquidity: Withdrawals paid in 3 to 5 business days
+CPF Investment Scheme: Not included
+Supplementary Retirement Scheme (SRS): No
+
+Key risks: Equity and bond market risk; the value can fall over any period.
+May suit: Balanced investors with a horizon of 5 years or more.
+May not suit: Investors who need guaranteed capital.
+
+Before you invest: read the Product Highlights Sheet and prospectus (or policy contract and benefit illustration). Past performance is not indicative of future performance. This sheet is general information, not a recommendation; a Quillmere adviser must assess suitability before any recommendation.
+Last reviewed: 1 November 2026 by Quillmere Product Governance.
+SYNTHETIC TRAINING DOCUMENT - Quillmere and every product, provider and figure in this sheet are fictitious.

@@ -18,16 +18,22 @@ Add a slide after the cost slides titled "Cash held at SGD 6,824,283.24". Using 
 PROMPT 3
 ------------------------------------------------------------------------------
 POWERPOINT - COPILOT:
-Summarize this presentation in five bullet points. After each bullet, name the slide it comes from.
+Write a two-line caption for the chart on this slide: what it shows and the scope (all teams, H1 FY2026, as at 30 June 2026). Use only the chart's own values and the report. Do not describe a cause.
 
 
 PROMPT 4
 ------------------------------------------------------------------------------
 POWERPOINT - COPILOT:
-Add speaker notes to all slides. For each slide write 2 to 3 sentences the CFO can say aloud, then a final line "Source: Quillmere H1 FY2026 Board Report, section <n>, as at 30 June 2026." Use only facts on the slide or in the report.
+Summarize this presentation in five bullet points. After each bullet, name the slide it comes from.
 
 
 PROMPT 5
+------------------------------------------------------------------------------
+POWERPOINT - COPILOT:
+Add speaker notes to all slides. For each slide write 2 to 3 sentences the CFO can say aloud, then a final line "Source: Quillmere H1 FY2026 Board Report, section <n>, as at 30 June 2026." Use only facts on the slide or in the report.
+
+
+PROMPT 6
 ------------------------------------------------------------------------------
 POWERPOINT - COPILOT:
 Review every slide in this presentation. List any sentence that states or implies the board, a committee or a person approved, endorsed or decided something. For each, quote the sentence and propose wording that keeps it as a proposal.

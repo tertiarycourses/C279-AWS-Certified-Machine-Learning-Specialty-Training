@@ -33,10 +33,16 @@ Rewrite the selected paragraph for a board reader: lead with the net profit and 
 PROMPT 5
 ------------------------------------------------------------------------------
 WORD - COPILOT:
-List every number that appears in this document, in order, with the sentence or table it appears in. Then give a three-bullet summary of the report for the CFO. Do not change the document.
+Compare the two selected tables cell by cell. List every figure that differs between Copilot's table and the table pasted from Excel. Do not change either table.
 
 
 PROMPT 6
+------------------------------------------------------------------------------
+WORD - COPILOT:
+List every number that appears in this document, in order, with the sentence or table it appears in. Then give a three-bullet summary of the report for the CFO. Do not change the document.
+
+
+PROMPT 7
 ------------------------------------------------------------------------------
 WORD - COPILOT:
 Find every sentence in this document that claims a cause ("due to", "driven by", "because", "as a result of"). For each, say whether section 5 of /Quillmere-H1-FY2026-Results-Pack confirms that cause. Do not edit the document.

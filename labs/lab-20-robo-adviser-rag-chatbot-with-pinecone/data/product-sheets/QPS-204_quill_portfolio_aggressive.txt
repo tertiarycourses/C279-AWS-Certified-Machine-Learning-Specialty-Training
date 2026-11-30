@@ -1,0 +1,29 @@
+Product code: QPS-204
+Product name: Quill Portfolio Aggressive
+Product type: Quill Digital managed portfolio (robo-advice)
+Provider: Quill Digital, Quillmere Financial Planners (fictitious)
+Risk class: 5 (Aggressive)
+Product classification: Not a Specified Investment Product
+Distributed by: Quillmere Financial Planners Pte Ltd (fictitious), a licensed financial adviser
+
+Objective: Maximum long-term growth through an all-equity portfolio of index funds rebalanced by algorithm.
+
+Key features:
+- Target allocation 95% equities, 5% cash
+- Includes 15% emerging-market equities
+- Automatic rebalancing
+
+Minimum investment or premium: SGD 100 to start; no minimum top-up
+Fees and charges: Quill Digital fee 0.50% a year on the first SGD 100,000, 0.40% above; underlying fund expense ratio about 0.25% a year; no sales charge
+The Quillmere platform fee is charged separately on wrap-platform accounts; see the Quillmere Fee Schedule 2026.
+Dealing and liquidity: Withdrawals paid in 3 to 5 business days
+CPF Investment Scheme: Not included
+Supplementary Retirement Scheme (SRS): No
+
+Key risks: Equity and emerging-market risk; falls of 35% or more are possible.
+May suit: Aggressive investors with a horizon of 10 years or more.
+May not suit: Anyone who would sell after a large fall.
+
+Before you invest: read the Product Highlights Sheet and prospectus (or policy contract and benefit illustration). Past performance is not indicative of future performance. This sheet is general information, not a recommendation; a Quillmere adviser must assess suitability before any recommendation.
+Last reviewed: 1 November 2026 by Quillmere Product Governance.
+SYNTHETIC TRAINING DOCUMENT - Quillmere and every product, provider and figure in this sheet are fictitious.

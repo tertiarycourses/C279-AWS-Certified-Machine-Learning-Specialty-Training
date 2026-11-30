@@ -1,6 +1,6 @@
 # Lab 2: Draft the H1 FY2026 Management Report in Word
 
-**Topic 1 · Introduction to Generative AI and Its Foundations in Finance · 50 minutes · Day 1 · v7.1 · 30 November 2026**
+**Topic 1 · Introduction to Generative AI and Its Foundations in Finance · 50 minutes · Day 1 · v8.0 · 30 November 2026**
 
 Daniel Rahman needs the H1 FY2026 management report before the board pre-read goes out. You will draft it in Word with Copilot from the approved results pack, reshape it for a CFO, and then do the part no model does for you: tick every figure against the source workbook until net profit reads SGD 1,381,767.31 everywhere it appears.
 
@@ -20,6 +20,7 @@ Daniel Rahman needs the H1 FY2026 management report before the board pre-read go
 - **Rewrite**, **Visualize as a table** and the **Copilot** pane change the shape of text you have selected; they can still alter a number while reshaping a sentence.
 - A sentence with "driven by" is a claim of cause. The data shows what moved; only the CFO office notes say why.
 - Your verification duty: every figure in the report appears in Appendix A with its source cell, and matches to the cent.
+- Excel to Word: Copilot in Word drafts best from Word and PDF sources. The Excel workbook is your verification source; when you need its numbers in the report, copy the verified range and paste it, then let Copilot check the prose against it.
 
 ## Steps
 
@@ -60,9 +61,15 @@ Rewrite the selected paragraph for a board reader: lead with the net profit and 
 ```
 Compare every figure in the new version with the old one before you replace it.
 
-### 6. Turn the team paragraph into a table
-Select the team paragraph from Step 4. Select the Copilot icon in the margin and choose **Visualize as a table**. Review, then **Keep it**. If you want a variance column added, type the change in the Copilot box under the table.
-You should see four team rows with actual, budget and variance. Delete the paragraph the table replaces if Copilot left it in place.
+### 6. Turn the team paragraph into a table, then hand Excel's numbers to Word
+Select the team paragraph from Step 4. Select the Copilot icon in the margin and choose **Visualize as a table**. Review, then **Keep it**. You should see four team rows with actual, budget and variance. Delete the paragraph the table replaces if Copilot left it in place.
+
+Now bring the approved numbers across from Excel instead of trusting the redraw. In `Quillmere-H1-FY2026-Results-Summary.xlsx` open **By Team**, select the four team rows with their header and press **Ctrl+C**. In Word, put the cursor under Copilot's table and paste with **Paste Options > Keep Source Formatting**. Then select both tables and ask Copilot to compare them.
+```text
+WORD - COPILOT:
+Compare the two selected tables cell by cell. List every figure that differs between Copilot's table and the table pasted from Excel. Do not change either table.
+```
+Keep the Excel-pasted table, delete Copilot's version, and note in Appendix A that the team figures came from **By Team** in the workbook. A pasted range is a copy: if the workbook changes, the report does not.
 
 ### 7. Summarise the report and list every figure
 Open the **Copilot** pane (**Home > Copilot**). This chat sees the open document.
@@ -91,6 +98,7 @@ Draft **4. Cash flow and balance sheet** and **5. Drivers, open questions and ac
 - Revenue **SGD 12,187,878.64** against budget **SGD 12,347,463.36**; profit before tax **SGD 1,664,779.89**; tax **SGD 283,012.58**.
 - The three largest adverse line variances: technology and licences **SGD 183,871.22**, insurance commissions **SGD 140,729.60**, marketing **SGD 111,171.96**.
 - Operating cash flow **SGD 1,398,467.84**; closing cash **SGD 6,824,283.24**.
+- The team table in section 3 is the range pasted from **By Team**, and Copilot's comparison listed every difference (often none).
 - Appendix A has a row for every figure in the report, each with a Sheet!Cell source and **Match? Yes**.
 - Only the two confirmed causes are stated as causes; the insurance commissions shortfall is marked "cause to be confirmed".
 

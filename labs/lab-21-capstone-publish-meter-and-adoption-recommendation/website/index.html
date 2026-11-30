@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quillmere AI Steering Committee - Publish decision (Lab 21)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="bar">
+  <div class="logo"><div class="mark">Q</div><div>Quillmere Financial Planners<small>AI Steering Committee</small></div></div>
+  <nav class="top"><span>AI inventory</span><span>Risk register</span><span class="on">Publish decision</span><span>Rollback log</span></nav>
+</div></header>
+<section class="hero"><div class="in">
+  <h1>Publish, at what cost, with which cap, and how you switch it off.</h1>
+  <p>Daniel Rahman, CFO, signs one sheet. Record each Cost Model row and each of the ten Recommendation items here.
+     Your Copilot Studio workflow writes them into your security workbook; an agent reviews each recommendation
+     entry and tells you what is missing. The words stay yours.</p>
+</div></section>
+<main>
+  <details class="config" id="config">
+    <summary>Lab configuration (trainer and learner setup)</summary>
+    <label for="url">HTTP POST URL of your published workflow <code>Lab 21 - Record Decision</code></label>
+    <input type="url" id="url" placeholder="https://...environment.api.powerplatform.com/.../triggers/manual/paths/invoke?...&amp;sig=...">
+    <div class="row" style="margin-top:8px">
+      <button class="ghost" id="saveUrl" type="button">Save URL</button>
+      <div class="status" id="urlStatus"></div>
+    </div>
+    <label for="demo">Trainer demo data</label>
+    <select id="demo">
+      <option value="">Choose...</option>
+      <option value="COST">Cost row &middot; Lab 13 payment approval gate at planning credits</option>
+      <option value="RECO_VAGUE">Recommendation &middot; a vague Cost and capacity control entry (expect REVISE)</option>
+      <option value="RECO_GOOD">Recommendation &middot; a specific Decision entry (expect PASS)</option>
+    </select>
+    <p class="hint">Items in the dropdowns below come from your workbook's CostModel and Recommendation tables
+      (<code>items.js</code>). The workflow finds each row by its Item, so never retype an Item.</p>
+  </details>
+
+  <div class="grid2">
+    <div class="card">
+      <h2>1 &middot; Cost Model row</h2>
+      <p class="sub">Runs a month x credits per run. The workflow, not the model, does the arithmetic.</p>
+      <label for="costItem">Item (workload)</label><select id="costItem"></select>
+      <div class="row">
+        <div><label for="vol">Monthly volume</label><input type="number" id="vol" min="0" step="1"></div>
+        <div><label for="cpu">Credits per unit</label><input type="number" id="cpu" min="0" step="0.01"></div>
+      </div>
+      <p class="hint" id="basis"></p>
+      <label for="costNotes">Notes (source of the numbers: measured or planning)</label>
+      <input type="text" id="costNotes">
+      <p>Preview: <b id="preview">-</b></p>
+      <button class="primary" id="saveCost" type="button">Save Cost Model row</button>
+      <div id="costOut" class="result muted" style="margin-top:12px">Nothing saved yet.</div>
+    </div>
+    <div class="card">
+      <h2>2 &middot; Recommendation item</h2>
+      <p class="sub">One item at a time. The Decision Reviewer agent checks it against the test for that item.</p>
+      <label for="recoItem">Item</label><select id="recoItem"></select>
+      <p class="hint" id="test"></p>
+      <label for="entry">Your entry</label>
+      <textarea id="entry" style="min-height:150px"></textarea>
+      <button class="primary" id="saveReco" type="button">Save and review</button>
+      <div id="recoOut" class="result muted" style="margin-top:12px">Nothing saved yet.</div>
+    </div>
+  </div>
+</main>
+<footer class="lab"><strong>Training lab</strong> &mdash; Quillmere Financial Planners is fictitious. No real account, payment or advice.</footer>
+<script src="items.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

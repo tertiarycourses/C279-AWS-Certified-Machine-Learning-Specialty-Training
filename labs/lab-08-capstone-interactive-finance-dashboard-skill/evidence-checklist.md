@@ -10,7 +10,8 @@ Save everything in `Quillmere-Copilot-Finance/Lab-08/` on OneDrive.
 | 4 | Tiles at All/All: 12,187,878.64 / -10,523,098.75 / 1,381,767.31 / -389,922.33 | [ ] |
 | 5 | Selector tests: Quill Digital net profit -700,640.66; 2026-03 net profit 244,886.65 | [ ] |
 | 6 | `Variance` sheet: tblVariance with a SUMIFS variance formula per line; CHECK = PASS against 1,381,767.31 | [ ] |
-| 7 | `Checks` sheet all PASS, and the deliberate-failure test undone | [ ] |
+| 7 | `Checks` sheet all PASS on the real dashboard | [ ] |
+| 7a | Refresh sandbox `Quillmere-Dashboard-Refresh-Test.xlsx`: two late journals appended; net profit 1,374,878.31; Checks PASS; Variance CHECK FAIL (explained) | [ ] |
 | 8 | Improved SKILL.md saved, refreshed and rerun | [ ] |
 
 ## Case Study evidence (Task 2, A2)

@@ -1,0 +1,29 @@
+Product code: QPS-302
+Product name: Straitsview Critical Illness Cover
+Product type: Insurance - critical illness
+Provider: Straitsview Life Assurance (fictitious)
+Risk class: 1 (Conservative)
+Product classification: Not a Specified Investment Product
+Distributed by: Quillmere Financial Planners Pte Ltd (fictitious), a licensed financial adviser
+
+Objective: Pay a lump sum on diagnosis of one of 37 defined critical illnesses (Life Insurance Association of Singapore definitions).
+
+Key features:
+- Covers 37 critical illnesses, early to severe stage options
+- Sum assured SGD 50,000 to SGD 1,000,000
+- No cash value
+
+Minimum investment or premium: Premium depends on age, health and sum assured: it is set in the benefit illustration, not in this sheet
+Fees and charges: No fees deducted; premiums can be reviewed at each renewal
+The Quillmere platform fee is charged separately on wrap-platform accounts; see the Quillmere Fee Schedule 2026.
+Dealing and liquidity: Premiums payable monthly or yearly
+CPF Investment Scheme: Not applicable
+Supplementary Retirement Scheme (SRS): No
+
+Key risks: Only illnesses meeting the policy definitions are covered; a 90-day waiting period applies to some illnesses.
+May suit: People who want income replacement during a serious illness.
+May not suit: People seeking investment returns.
+
+Before you invest: read the Product Highlights Sheet and prospectus (or policy contract and benefit illustration). Past performance is not indicative of future performance. This sheet is general information, not a recommendation; a Quillmere adviser must assess suitability before any recommendation.
+Last reviewed: 1 November 2026 by Quillmere Product Governance.
+SYNTHETIC TRAINING DOCUMENT - Quillmere and every product, provider and figure in this sheet are fictitious.

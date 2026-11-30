@@ -1,0 +1,29 @@
+Product code: QPS-402
+Product name: Kestrel Bay CPF Balanced Portfolio Fund
+Product type: Unit trust - multi-asset (CPFIS)
+Provider: Kestrel Bay Asset Management (fictitious)
+Risk class: 3 (Balanced)
+Product classification: Excluded Investment Product (no Customer Knowledge Assessment needed)
+Distributed by: Quillmere Financial Planners Pte Ltd (fictitious), a licensed financial adviser
+
+Objective: Balanced long-term growth for CPF Ordinary Account savings invested under the CPF Investment Scheme.
+
+Key features:
+- Allocation 55% global equities, 40% global bonds, 5% cash
+- Meets the CPF Investment Scheme cost and performance criteria (fictitious product)
+- Rebalanced quarterly
+
+Minimum investment or premium: SGD 1,000 lump sum from CPF OA (above the first SGD 20,000 that must stay in the OA)
+Fees and charges: No sales charge for CPF investments; management fee 0.80% a year; total expense ratio 0.95% a year
+The Quillmere platform fee is charged separately on wrap-platform accounts; see the Quillmere Fee Schedule 2026.
+Dealing and liquidity: Daily dealing; proceeds return to the CPF OA
+CPF Investment Scheme: Included (OA)
+Supplementary Retirement Scheme (SRS): No
+
+Key risks: Equity and bond market risk; returns may be lower than the CPF OA interest rate of 2.5% a year.
+May suit: Balanced CPF members with a horizon of 5 years or more.
+May not suit: Members who want the guaranteed CPF OA interest.
+
+Before you invest: read the Product Highlights Sheet and prospectus (or policy contract and benefit illustration). Past performance is not indicative of future performance. This sheet is general information, not a recommendation; a Quillmere adviser must assess suitability before any recommendation.
+Last reviewed: 1 November 2026 by Quillmere Product Governance.
+SYNTHETIC TRAINING DOCUMENT - Quillmere and every product, provider and figure in this sheet are fictitious.

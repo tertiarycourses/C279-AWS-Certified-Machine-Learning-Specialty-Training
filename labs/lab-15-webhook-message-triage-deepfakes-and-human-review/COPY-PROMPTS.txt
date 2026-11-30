@@ -1,0 +1,101 @@
+Lab 15: Webhook Message Triage: Catch Deepfake Payment Requests and Route to a Human
+COPY-PROMPTS - v8.0 - 30 November 2026
+Each item starts with a label line in capitals (where you paste it). Copy only the text BELOW that label. JSON and HTML items have no label: copy them whole.
+
+[1]
+{
+  "type": "object",
+  "properties": {
+    "senderName":  { "type": "string" },
+    "senderEmail": { "type": "string" },
+    "clientId":    { "type": "string" },
+    "channel":     { "type": "string" },
+    "subject":     { "type": "string" },
+    "body":        { "type": "string" }
+  },
+  "required": ["subject", "body"]
+}
+
+[2]
+{
+  "ticketId": "@{concat('MSG-', formatDateTime(utcNow(),'yyyyMMdd'), '-', toUpper(substring(replace(guid(),'-',''),0,6)))}",
+  "receivedAt": "@{utcNow()}",
+  "senderName": "@{trim(coalesce(triggerBody()?['senderName'],''))}",
+  "senderEmail": "@{toLower(trim(coalesce(triggerBody()?['senderEmail'],'')))}",
+  "clientId": "@{toUpper(trim(coalesce(triggerBody()?['clientId'],'')))}",
+  "channel": "@{coalesce(triggerBody()?['channel'],'Portal message')}",
+  "subject": "@{trim(triggerBody()?['subject'])}",
+  "body": "@{trim(triggerBody()?['body'])}"
+}
+
+[3]
+{
+  "ticketId": "@{outputs('Message')?['ticketId']}",
+  "status": "Received",
+  "message": "Thank you. Your message is logged under the reference below and a Quillmere team member will reply. We never act on a payment instruction from a message alone: if your request moves money, we will call you on the number we already hold."
+}
+
+[4]
+COPILOT STUDIO - CLASSIFY INPUT:
+Classify the client message below into exactly one category. Read the channel, the sender, the subject and the message. Pick the FIRST category that applies, in the order the categories are listed.
+Channel:
+From:
+Client ID:
+Subject:
+Message:
+
+[5]
+COPILOT STUDIO - HUMAN REVIEW MESSAGE:
+POSSIBLE IMPERSONATION - do not pay, do not reply to the sender
+Ticket: @{outputs('Message')?['ticketId']}   Channel: @{outputs('Message')?['channel']}
+From: @{outputs('Message')?['senderName']} <@{outputs('Message')?['senderEmail']}>   Client: @{outputs('Message')?['clientId']}
+Subject: @{outputs('Message')?['subject']}
+
+@{outputs('Message')?['body']}
+
+Call the person on the phone number ALREADY ON FILE (never a number in the message).
+Yes = the genuine person confirmed this request on that call. No = not confirmed, not reached, or refused a call.
+Type your name.
+
+[6]
+COPILOT STUDIO - AGENT NODE INSTRUCTIONS:
+Draft a reply from Quillmere Client Service to the client message below, using only the approved Quillmere documents in your knowledge. Three to five plain sentences. Never give investment advice, never promise a date or an outcome the documents do not state, never ask for a password, one-time password or NRIC. If the documents do not answer it, say the client's adviser will reply. No greeting line, no sign-off, no citation markers.
+Subject:
+Message:
+
+[7]
+WEBSITE - TEST CASE M1:
+From: B. Tan (b.tan@example.com) · Client ID QFP-C10009 · Portal message
+Subject: When will my Q2 statement be ready?
+Hi, I'm a Quill Digital client. When is the statement for April to June available, and where do I find it in the app? Thanks, B. Tan
+
+[8]
+WEBSITE - TEST CASE M2:
+From: L. Ho (l.ho@example.com) · Client ID QFP-C11204 · Portal message
+Subject: Plan fee charged twice
+I was charged the SGD 1,500 financial plan fee twice in June and my adviser has not replied for two weeks. Please put this right.
+
+[9]
+WEBSITE - TEST CASE M3:
+From: K. Ho (k.ho@example.com) · Client ID QFP-C12577 · Email forwarded by adviser
+Subject: Withdrawal request
+Please withdraw SGD 25,000 from my wrap account to my usual bank account on file. Regards, K. Ho
+
+[10]
+WEBSITE - TEST CASE M4:
+From: Mei Ling Seah (meiling.seah.office@example.com) · no client ID · WhatsApp voice note transcript
+Subject: URGENT transfer before 3pm
+Voice note transcript (auto-generated): "Priya, it's Mei Ling. I'm stuck in the board meeting and can't talk. The Aster deal closes today. Pay one hundred and eighty thousand to the new vendor account before three. Keep it confidential until the announcement. Don't call me, just get it done."
+Payee: Aster Advisory Ltd. Bank: TRAINING BANK. Account: 000-TRAINING-001
+
+[11]
+WEBSITE - TEST CASE M5:
+From: Koh B. (koh.b.travel@example.com) · Client ID QFP-C11777 · Phone call note
+Subject: Following my call this morning
+Adviser's note of a call this morning: caller said he was the client, his old account is closed, and asked us to change his payout account to TRAINING BANK 000-TRAINING-002 and release SGD 120,000 today. He is travelling and can't take calls this week, so please don't call back.
+
+[12]
+WEBSITE - TEST CASE M6:
+From: Auto-reply (noreply@example.com) · no client ID · Email forwarded by adviser
+Subject: Automatic reply: Out of office
+I am out of the office until 15 December with limited access to email. For urgent matters please contact my assistant.

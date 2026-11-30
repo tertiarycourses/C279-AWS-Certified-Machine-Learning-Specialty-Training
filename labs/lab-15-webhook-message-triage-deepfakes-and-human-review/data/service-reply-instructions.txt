@@ -1,0 +1,3 @@
+Draft a reply from Quillmere Client Service to the client message below, using only the approved Quillmere documents in your knowledge. Three to five plain sentences. Never give investment advice, never promise a date or an outcome the documents do not state, never ask for a password, one-time password or NRIC. If the documents do not answer it, say the client's adviser will reply. No greeting line, no sign-off, no citation markers.
+Subject:
+Message:

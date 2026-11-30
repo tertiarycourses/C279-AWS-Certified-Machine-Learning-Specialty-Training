@@ -1,0 +1,29 @@
+Product code: QPS-303
+Product name: Straitsview Endowment Savings Plan 10
+Product type: Insurance - participating endowment
+Provider: Straitsview Life Assurance (fictitious)
+Risk class: 2 (Moderately Conservative)
+Product classification: Not a Specified Investment Product
+Distributed by: Quillmere Financial Planners Pte Ltd (fictitious), a licensed financial adviser
+
+Objective: Save for a goal over 10 years with a guaranteed maturity value plus non-guaranteed bonuses.
+
+Key features:
+- Premium term 5 years, policy term 10 years
+- Guaranteed maturity value 100% of total premiums paid
+- Projected yield at maturity 2.60% a year at an illustrated 4.25% investment return (not guaranteed)
+
+Minimum investment or premium: Minimum premium SGD 3,000 a year
+Fees and charges: Distribution and other costs are built into the premium; see the benefit illustration for the effect of deductions
+The Quillmere platform fee is charged separately on wrap-platform accounts; see the Quillmere Fee Schedule 2026.
+Dealing and liquidity: Surrender before maturity can return less than the premiums paid
+CPF Investment Scheme: Not applicable
+Supplementary Retirement Scheme (SRS): Yes (single premium option only)
+
+Key risks: Bonuses are not guaranteed; early surrender is costly; inflation risk.
+May suit: Savers with a fixed 10-year goal who can commit the premiums.
+May not suit: People who may need the money before year 10.
+
+Before you invest: read the Product Highlights Sheet and prospectus (or policy contract and benefit illustration). Past performance is not indicative of future performance. This sheet is general information, not a recommendation; a Quillmere adviser must assess suitability before any recommendation.
+Last reviewed: 1 November 2026 by Quillmere Product Governance.
+SYNTHETIC TRAINING DOCUMENT - Quillmere and every product, provider and figure in this sheet are fictitious.

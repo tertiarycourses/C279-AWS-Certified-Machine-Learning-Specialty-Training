@@ -1,5 +1,21 @@
 # Courseware Changelog
 
+## v8.0 (deck) / v7.0 (LP, LG) / v3.2 (FG, AP) — 30 November 2026
+
+- Course restructured by day. Days 1–2 (Labs 1–11) cover Copilot in Excel and Microsoft 365:
+  Copilot Chat, Word, Outlook, Excel and PowerPoint.
+- Days 3–4 (Labs 12–21) are rebuilt on the new Copilot Studio only, starting with the webhook
+  (HTTP) trigger. Websites post to workflows: client onboarding, a payment-request portal, a
+  financial-advice chatbot with adviser approval, message triage for deepfake payment requests,
+  a month-end close portal and a robo-adviser RAG chatbot on Pinecone. Every lab keeps a person in
+  the loop through Human review in Teams.
+- New labs 12, 13, 14, 15, 19, 20 and 21 carry a `website/`, `screenshots/` and `TRAINER-SETUP.md`.
+  Lab 17 adds a red-team and a webhook risk-register workflow. Trainer setup before Day 3 is in
+  `labs/TENANT-RESOURCES.md` §7.
+- Trainer deck: 251 slides. Lesson Plan, Learner Guide, Facilitator Guide and Assessment Plan are
+  updated to match. The Written Assessment and Case Study papers are unchanged (v7.0); Labs 13,
+  17 and 21 still produce the Case Study evidence.
+
 ## v7.1 (deck) / v6.1 (LP, LG) / v3.1 (FG, AP) — 30 November 2026
 
 - Trainer deck restyled in the Tertiary house design (ivory and charcoal slides, terracotta

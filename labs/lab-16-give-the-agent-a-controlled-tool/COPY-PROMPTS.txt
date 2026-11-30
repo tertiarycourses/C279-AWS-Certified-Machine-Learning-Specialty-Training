@@ -1,6 +1,6 @@
 Lab 16: Give the Agent a Controlled Tool: Log a Suspected Fraud Case
-COPY-PROMPTS - v7.0 - 30 November 2026
-Each item starts with a label line in capitals (the app and mode). Copy only the text BELOW that label.
+COPY-PROMPTS - v8.0 - 30 November 2026
+Each item starts with a label line in capitals (where you paste it). Copy only the text BELOW that label. JSON and HTML items have no label: copy them whole.
 
 [1]
 COPILOT STUDIO - EXPRESSION:

@@ -42,5 +42,17 @@ Explain the formula in the operating cash flow cell on CF_Check step by step. Wh
 PROMPT 7
 ------------------------------------------------------------------------------
 EXCEL - CHAT ONLY:
-Using only CF_Check and Ratios, write four lines for Daniel Rahman, CFO: why cash fell by 18,032.16 in H1 FY2026 although net profit was 1,381,767.31. Label each line FACT (a figure in the workbook) or HYPOTHESIS (needs confirming).
+Which skills do you have for charts and formatting? For each one, say when I would use it. Then tell me whether a custom skill named quillmere-cost-pareto is installed.
+
+
+PROMPT 8
+------------------------------------------------------------------------------
+EXCEL - PLAN:
+@quillmere-cost-pareto Build a Pareto of H1 FY2026 expenses by account from tblGL on a new sheet Pareto_Expense. Population: category = Expense. Plan first.
+
+
+PROMPT 9
+------------------------------------------------------------------------------
+EXCEL - CHAT ONLY:
+Using only CF_Check, Ratios and Pareto_Expense, write four lines for Daniel Rahman, CFO: why cash fell by 18,032.16 in H1 FY2026 although net profit was 1,381,767.31, and where expenses concentrate. Label each line FACT (a figure in the workbook) or HYPOTHESIS (needs confirming).
 
